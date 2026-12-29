@@ -41,6 +41,60 @@
               "karikaCount": 11,
               "dataFile": "data/ipk-vimarsini/1-2.json",
               "status": "published"
+            },
+            {
+              "id": "1-3",
+              "number": "३",
+              "title": "तृतीयाह्निकम् (परदर्शनानुपपत्तिः)",
+              "titleIast": "Tṛtīyam Āhnikam",
+              "karikaCount": 7,
+              "dataFile": "data/ipk-vimarsini/1-3.json",
+              "status": "published"
+            },
+            {
+              "id": "1-4",
+              "number": "४",
+              "title": "चतुर्थाह्निकम् (स्मृतिशक्तिः)",
+              "titleIast": "Caturtham Āhnikam",
+              "karikaCount": 8,
+              "dataFile": "data/ipk-vimarsini/1-4.json",
+              "status": "published"
+            },
+            {
+              "id": "1-5",
+              "number": "५",
+              "title": "पञ्चमाह्निकम् (ज्ञानशक्तिः)",
+              "titleIast": "Pañcamam Āhnikam",
+              "karikaCount": 21,
+              "dataFile": "data/ipk-vimarsini/1-5.json",
+              "status": "published"
+            },
+            {
+              "id": "1-6",
+              "number": "६",
+              "title": "षष्ठाह्निकम् (अपोहनशक्तिः)",
+              "titleIast": "Ṣaṣṭham Āhnikam",
+              "karikaCount": 11,
+              "dataFile": "data/ipk-vimarsini/1-6.json",
+              "status": "published"
+            },
+            {
+              "id": "1-7",
+              "number": "७",
+              "title": "सप्तमाह्निकम् (एकाश्रयनिरूपणम्)",
+              "titleIast": "Saptamam Āhnikam",
+              "karikaCount": 14,
+              "dataFile": "data/ipk-vimarsini/1-7.json",
+              "status": "published"
+            },
+            {
+              "id": "1-8",
+              "number": "८",
+              "title": "अष्टमाह्निकम् (माहेश्वर्यनिरूपणम्)",
+              "titleIast": "Aṣṭamam Āhnikam",
+              "karikaCount": 11,
+              "dataFile": "data/ipk-vimarsini/1-8.json",
+              "status": "published"
             }
           ]
         },

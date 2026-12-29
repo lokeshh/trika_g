@@ -609,7 +609,6 @@ function renderChapter(data) {
       <h1 class="hero-title">${escapeHtml(data.granthaTitle)}</h1>
       <p class="hero-adhikara">${escapeHtml(data.adhikaraTitle)}</p>
       <p class="hero-ahnika">${escapeHtml(data.ahnikaTitle)}</p>
-      <p class="hero-iast">${escapeHtml(data.granthaTitleIast)} — ${escapeHtml(data.ahnikaTitleIast)}</p>
       <div class="hero-authors">
         <span class="hero-author-item">मूलम् — <strong>${escapeHtml(data.authors.mula)}</strong></span>
         <span class="hero-author-item">विमर्शिनी — <strong>${escapeHtml(data.authors.vimarsini)}</strong></span>
@@ -868,7 +867,7 @@ function renderInfoModal(data) {
 
   els.infoModalBody.innerHTML = `
     <h3>Grantha &amp; Chapter</h3>
-    <p><strong>${escapeHtml(data.granthaTitle)}</strong> (${escapeHtml(data.granthaTitleIast)})<br/>
+    <p><strong>${escapeHtml(data.granthaTitle)}</strong><br/>
     ${escapeHtml(data.adhikaraTitle)} · ${escapeHtml(data.ahnikaTitle)}</p>
 
     <h3>Source Archive</h3>

@@ -644,14 +644,6 @@ mark.current {
   font-family: var(--font-body);
   font-size: 1.06rem;
   color: var(--ink-secondary);
-  margin: 0 0 14px;
-}
-
-.hero-iast {
-  font-family: var(--font-latin);
-  font-style: italic;
-  font-size: 0.95rem;
-  color: var(--ink-muted);
   margin: 0 0 18px;
 }
 
