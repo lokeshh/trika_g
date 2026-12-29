@@ -51,12 +51,39 @@
           "titleIast": "Kriyādhikāra",
           "ahnikas": [
             {
+              "id": "2-1",
+              "number": "१",
+              "title": "प्रथमाह्निकम् (क्रियाशक्तिः)",
+              "titleIast": "Prathamam Āhnikam",
+              "karikaCount": 8,
+              "dataFile": "data/ipk-vimarsini/2-1.json",
+              "status": "published"
+            },
+            {
+              "id": "2-2",
+              "number": "२",
+              "title": "द्वितीयाह्निकम् (भेदाभेदावमर्शनम्)",
+              "titleIast": "Dvitīyam Āhnikam",
+              "karikaCount": 7,
+              "dataFile": "data/ipk-vimarsini/2-2.json",
+              "status": "published"
+            },
+            {
               "id": "2-3",
               "number": "३",
               "title": "तृतीयाह्निकम् (मानतत्फलमेयम्)",
               "titleIast": "Tṛtīyam Āhnikam",
               "karikaCount": 17,
               "dataFile": "data/ipk-vimarsini/2-3.json",
+              "status": "published"
+            },
+            {
+              "id": "2-4",
+              "number": "४",
+              "title": "चतुर्थाह्निकम् (कार्यकारणतत्त्वम्)",
+              "titleIast": "Caturtham Āhnikam",
+              "karikaCount": 21,
+              "dataFile": "data/ipk-vimarsini/2-4.json",
               "status": "published"
             }
           ]
