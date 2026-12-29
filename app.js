@@ -18,6 +18,8 @@ const state = {
   translationItems: [],
   activeTranslationIdx: -1,
   activeDataFile: null,
+  activeSectionId: null,
+  suppressUrlSync: false,
   lineMap: {},
   expandedDrawers: new Set(),
   prefs: {
@@ -418,6 +420,84 @@ function renderTikaDrawer({ key, title, blocks, editHtml = '', isSubBar = false 
   });
 }
 
+// ==========================================================================
+// URL Hash Routing & State Persistence
+// Format: #/<granthaId>/<ahnikaId>[/<sectionId>][?tr=<idx>]
+// ==========================================================================
+function parseRouteHash(hash = location.hash) {
+  const raw = hash.replace(/^#/, '');
+  if (!raw || raw === 'top') return {};
+  if (raw.startsWith('sec-')) {
+    return { sectionId: decodeURIComponent(raw.slice(4)) };
+  }
+  const clean = raw.replace(/^\/+/, '');
+  const [pathPart, queryPart = ''] = clean.split('?');
+  const parts = pathPart.split('/').filter(Boolean).map((p) => {
+    try { return decodeURIComponent(p); } catch { return p; }
+  });
+  const params = new URLSearchParams(queryPart);
+  const trRaw = params.get('tr');
+  const trNum = trRaw !== null && /^\d+$/.test(trRaw) ? Number(trRaw) : null;
+  return {
+    granthaId: parts[0] || null,
+    ahnikaId: parts[1] || null,
+    sectionId: parts[2] || null,
+    trIdx: trNum,
+  };
+}
+
+function buildRouteHash({ granthaId, ahnikaId, sectionId = null, trIdx = null }) {
+  if (!granthaId || !ahnikaId) return '';
+  let path = `#/${encodeURIComponent(granthaId)}/${encodeURIComponent(ahnikaId)}`;
+  if (sectionId) path += `/${encodeURIComponent(sectionId)}`;
+  if (typeof trIdx === 'number' && trIdx >= 0) path += `?tr=${trIdx}`;
+  return path;
+}
+
+function syncUrl({ push = false } = {}) {
+  if (state.suppressUrlSync || !state.chapter) return;
+  const trIdx = state.activeTranslationIdx >= 0 ? state.activeTranslationIdx : null;
+  const nextHash = buildRouteHash({
+    granthaId: state.chapter.granthaId,
+    ahnikaId: state.chapter.ahnikaId,
+    sectionId: state.activeSectionId,
+    trIdx,
+  });
+  if (!nextHash || location.hash === nextHash) return;
+  if (push) {
+    history.pushState(null, '', nextHash);
+  } else {
+    history.replaceState(null, '', nextHash);
+  }
+}
+
+function findChapterFile(granthaId, ahnikaId) {
+  if (!state.catalog) return null;
+  const granthas = state.catalog.granthas || [];
+  if (granthaId && ahnikaId) {
+    for (const g of granthas) {
+      if (g.id !== granthaId) continue;
+      for (const ad of g.adhikaras || []) {
+        for (const ah of ad.ahnikas || []) {
+          if (ah.id === ahnikaId) return ah.dataFile;
+        }
+      }
+    }
+  }
+  if (granthaId && !ahnikaId) {
+    const g = granthas.find((x) => x.id === granthaId);
+    const first = g?.adhikaras?.[0]?.ahnikas?.[0]?.dataFile;
+    if (first) return first;
+  }
+  return granthas[0]?.adhikaras?.[0]?.ahnikas?.[0]?.dataFile || null;
+}
+
+function setActiveNavSection(sectionId) {
+  els.sectionNav.querySelectorAll('a').forEach((link) => {
+    link.classList.toggle('active', link.dataset.sectionId === sectionId);
+  });
+}
+
 function renderCatalog() {
   if (!state.catalog) return;
   els.siteTitle.textContent = state.catalog.siteTitle || 'त्रिकग्रन्थावली';
@@ -460,8 +540,7 @@ function renderCatalog() {
     btn.addEventListener('click', () => {
       const file = btn.dataset.file;
       if (file && file !== state.activeDataFile) {
-        if (location.hash) history.replaceState(null, '', location.pathname);
-        loadChapter(file);
+        loadChapter(file, { push: true });
       }
       if (window.innerWidth <= 1024) closeMobileSidebar();
     });
@@ -482,7 +561,15 @@ function renderSectionNav(sections) {
     .join('');
 
   els.sectionNav.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const secId = link.dataset.sectionId;
+      if (secId) {
+        state.activeSectionId = secId;
+        setActiveNavSection(secId);
+        syncUrl({ push: true });
+        document.getElementById(`sec-${secId}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
       if (window.innerWidth <= 1024) closeMobileSidebar();
     });
   });
@@ -599,6 +686,14 @@ function renderChapter(data) {
       const vimCount = hasVimarsini ? sec.vimarsini.filter((b) => b.type !== 'subheading').length : 0;
       const vimIsLong = hasVimarsini && sec.vimarsini.reduce((n, b) => n + blockTextLength(b), 0) > 1500;
       const vimTitle = sec.kind === 'mangala' ? 'विमर्शिनी — मङ्गलश्लोकाः' : 'विमर्शिनी';
+      const bhaskariHtml = renderTikaDrawer({
+        key: `tika-${sec.id}`,
+        title: 'भास्करीटीका',
+        blocks: sec.bhaskari,
+        editHtml: renderEditLink(sec.id, 'bhaskari', `${sec.number} भास्करीटीका`),
+        isSubBar: hasVimarsini,
+      });
+
       const vimTrCtx = hasVimarsini
         ? {
             layer: 'vimarsini',
@@ -619,18 +714,11 @@ function renderChapter(data) {
             iconChar: 'वि',
             collapseLabel: 'विमर्शिनीं बंद करें',
             bodyHtml: renderBlocks(sec.vimarsini, false, vimTrCtx),
+            extraHtml: bhaskariHtml,
             editHtml: renderEditLink(sec.id, 'vimarsini', `${sec.number} विमर्शिनी`),
             showBottomClose: vimIsLong,
           })
-        : '';
-
-      const bhaskariHtml = renderTikaDrawer({
-        key: `tika-${sec.id}`,
-        title: 'भास्करीटीका',
-        blocks: sec.bhaskari,
-        editHtml: renderEditLink(sec.id, 'bhaskari', `${sec.number} भास्करीटीका`),
-        isSubBar: false,
-      });
+        : bhaskariHtml;
 
       return `
         <section class="verse-card kind-${escapeHtml(sec.kind)}" id="sec-${escapeHtml(sec.id)}" data-section-card="${escapeHtml(sec.id)}">
@@ -654,7 +742,6 @@ function renderChapter(data) {
           ${avataranikaHtml}
           ${karikaHtml}
           ${vimarsiniHtml}
-          ${bhaskariHtml}
         </section>
       `;
     })
@@ -711,8 +798,14 @@ function renderChapter(data) {
   els.readerContent.querySelectorAll('[data-copy-anchor]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const secId = btn.dataset.copyAnchor;
-      const url = `${location.origin}${location.pathname}#sec-${secId}`;
-      history.replaceState(null, '', `#sec-${secId}`);
+      state.activeSectionId = secId;
+      const hash = buildRouteHash({
+        granthaId: data.granthaId,
+        ahnikaId: data.ahnikaId,
+        sectionId: secId,
+      });
+      const url = `${location.origin}${location.pathname}${hash}`;
+      history.replaceState(null, '', hash);
       try {
         await navigator.clipboard.writeText(url);
         showToast('लिङ्क् प्रतिलिपितम् (Link copied)');
@@ -727,14 +820,6 @@ function renderChapter(data) {
   renderSectionNav(data.sections);
   setupScrollSpy();
   renderInfoModal(data);
-
-  // Restore hash jump if present
-  if (location.hash && location.hash.startsWith('#sec-')) {
-    const target = document.getElementById(location.hash.slice(1));
-    if (target) {
-      setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
-    }
-  }
 }
 
 function setDrawerOpen(key, isOpen) {
@@ -745,9 +830,14 @@ function setDrawerOpen(key, isOpen) {
   panel.classList.toggle('open', isOpen);
   if (isOpen) {
     state.expandedDrawers.add(key);
-    // If opening a nested avataraṇikāṭīkā, also ensure its outer avataraṇikā drawer is open
+    // If opening a nested ṭīkā drawer, also ensure its outer commentary drawer is open
     if (key.startsWith('av-tika-')) {
       const outerKey = `av-${key.slice('av-tika-'.length)}`;
+      if (!state.expandedDrawers.has(outerKey)) {
+        setDrawerOpen(outerKey, true);
+      }
+    } else if (key.startsWith('tika-')) {
+      const outerKey = `vim-${key.slice('tika-'.length)}`;
       if (!state.expandedDrawers.has(outerKey)) {
         setDrawerOpen(outerKey, true);
       }
@@ -797,10 +887,15 @@ function closeInfoModal() {
 // ==========================================================================
 // Right-side Translation Panel
 // ==========================================================================
-function openTranslationAt(idx) {
+function openTranslationAt(idx, { scrollBehavior = 'smooth', skipUrl = false } = {}) {
   const item = state.translationItems[idx];
   if (!item) return;
   state.activeTranslationIdx = idx;
+  if (item.sectionId) {
+    state.activeSectionId = item.sectionId;
+    setActiveNavSection(item.sectionId);
+  }
+  if (!skipUrl) syncUrl({ replace: true });
 
   // Highlight active element
   els.readerContent.querySelectorAll('.active-translation').forEach((el) => {
@@ -816,7 +911,7 @@ function openTranslationAt(idx) {
     setTimeout(() => {
       const rect = el.getBoundingClientRect();
       if (rect.top < 76 || rect.bottom > window.innerHeight - 60) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.scrollIntoView({ behavior: scrollBehavior, block: 'center' });
       }
     }, 60);
   }
@@ -842,7 +937,8 @@ function openTranslationAt(idx) {
   });
 }
 
-function closeTranslationPanel() {
+function closeTranslationPanel({ skipUrl = false } = {}) {
+  const wasOpen = state.activeTranslationIdx >= 0;
   state.activeTranslationIdx = -1;
   els.body.classList.remove('translation-open');
   els.translationPanel.classList.remove('open');
@@ -855,6 +951,7 @@ function closeTranslationPanel() {
       els.translationPanel.hidden = true;
     }
   }, 240);
+  if (wasOpen && !skipUrl) syncUrl({ replace: true });
 }
 
 function stepTranslation(delta) {
@@ -888,11 +985,16 @@ function setupScrollSpy() {
 
   scrollSpyObserver = new IntersectionObserver(
     (entries) => {
+      if (state.suppressUrlSync) return;
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           const id = entry.target.dataset.sectionCard;
-          navLinks.forEach((link) => link.classList.remove('active'));
-          navLinks.get(id)?.classList.add('active');
+          state.activeSectionId = id;
+          setActiveNavSection(id);
+          // Keep URL locked to the open translation's section so reload restores it cleanly
+          if (state.activeTranslationIdx < 0) {
+            syncUrl({ replace: true });
+          }
         }
       });
     },
@@ -1015,10 +1117,14 @@ function closeSearch() {
   els.searchStatus.textContent = '';
 }
 
-async function loadChapter(dataFile) {
+let suppressUrlTimer = null;
+async function loadChapter(dataFile, { sectionId = null, trIdx = null, push = false, skipHistory = false } = {}) {
   state.activeDataFile = dataFile;
+  state.activeSectionId = sectionId;
+  state.suppressUrlSync = true;
+  clearTimeout(suppressUrlTimer);
   closeSearch();
-  closeTranslationPanel();
+  closeTranslationPanel({ skipUrl: true });
   els.readerContent.innerHTML = `<div class="loading-state"><div class="loading-om">ॐ</div><p>ग्रन्थः अवतरति…</p></div>`;
   renderCatalog();
   try {
@@ -1028,10 +1134,32 @@ async function loadChapter(dataFile) {
     const data = JSON.parse(rawText);
     state.lineMap = buildSectionLineMap(rawText);
     renderChapter(data);
-    if (!location.hash.startsWith('#sec-')) {
+
+    const hasValidTr = typeof trIdx === 'number' && trIdx >= 0 && trIdx < state.translationItems.length;
+    if (hasValidTr) {
+      openTranslationAt(trIdx, { scrollBehavior: 'auto', skipUrl: true });
+    } else if (sectionId && document.getElementById(`sec-${sectionId}`)) {
+      state.activeSectionId = sectionId;
+      setActiveNavSection(sectionId);
+      const target = document.getElementById(`sec-${sectionId}`);
+      requestAnimationFrame(() => {
+        target.scrollIntoView({ behavior: 'auto', block: 'start' });
+      });
+    } else {
+      state.activeSectionId = null;
       window.scrollTo({ top: 0, behavior: 'auto' });
     }
+
+    if (!skipHistory) {
+      state.suppressUrlSync = false;
+      syncUrl({ push });
+      state.suppressUrlSync = true;
+    }
+    suppressUrlTimer = setTimeout(() => {
+      state.suppressUrlSync = false;
+    }, 350);
   } catch (err) {
+    state.suppressUrlSync = false;
     els.readerContent.innerHTML = `
       <div class="loading-state">
         <div class="loading-om">!</div>
@@ -1056,6 +1184,38 @@ function bindEvents() {
   });
 
   els.sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+
+  document.getElementById('brandLink')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    state.activeSectionId = null;
+    closeTranslationPanel({ skipUrl: true });
+    setActiveNavSection(null);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    syncUrl({ push: true });
+  });
+
+  window.addEventListener('hashchange', () => {
+    if (!state.catalog) return;
+    const route = parseRouteHash();
+    const targetFile = findChapterFile(route.granthaId, route.ahnikaId);
+    if (targetFile && targetFile !== state.activeDataFile) {
+      loadChapter(targetFile, { sectionId: route.sectionId, trIdx: route.trIdx, skipHistory: true });
+      return;
+    }
+    if (typeof route.trIdx === 'number' && route.trIdx >= 0 && route.trIdx < state.translationItems.length) {
+      openTranslationAt(route.trIdx, { scrollBehavior: 'auto', skipUrl: true });
+    } else {
+      closeTranslationPanel({ skipUrl: true });
+      if (route.sectionId) {
+        state.activeSectionId = route.sectionId;
+        setActiveNavSection(route.sectionId);
+        document.getElementById(`sec-${route.sectionId}`)?.scrollIntoView({ behavior: 'auto', block: 'start' });
+      } else {
+        state.activeSectionId = null;
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
+    }
+  });
 
   els.fontDecBtn.addEventListener('click', () => {
     state.prefs.fontSize = Math.max(0.88, Number((state.prefs.fontSize - 0.08).toFixed(2)));
@@ -1161,9 +1321,14 @@ async function init() {
     const res = await fetch('data/catalog.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     state.catalog = await res.json();
-    const firstFile = state.catalog.granthas?.[0]?.adhikaras?.[0]?.ahnikas?.[0]?.dataFile;
-    if (firstFile) {
-      await loadChapter(firstFile);
+    const route = parseRouteHash();
+    const initialFile = findChapterFile(route.granthaId, route.ahnikaId);
+    if (initialFile) {
+      await loadChapter(initialFile, {
+        sectionId: route.sectionId,
+        trIdx: route.trIdx,
+        skipHistory: !location.hash,
+      });
     }
   } catch (err) {
     els.readerContent.innerHTML = `
