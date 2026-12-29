@@ -23,7 +23,6 @@ const state = {
   prefs: {
     theme: 'paper',
     fontSize: 1.08,
-    showVariants: false,
     sidebarCollapsed: window.innerWidth <= 1024,
   },
   search: {
@@ -46,7 +45,6 @@ const els = {
   catalogTree: document.getElementById('catalogTree'),
   sectionNav: document.getElementById('sectionNav'),
   readerContent: document.getElementById('readerContent'),
-  toggleVariantsBtn: document.getElementById('toggleVariantsBtn'),
   fontDecBtn: document.getElementById('fontDecBtn'),
   fontIncBtn: document.getElementById('fontIncBtn'),
   themeBtn: document.getElementById('themeBtn'),
@@ -100,9 +98,6 @@ function loadPrefs() {
     if (typeof saved.fontSize === 'number') {
       state.prefs.fontSize = Math.min(1.5, Math.max(0.88, saved.fontSize));
     }
-    if (typeof saved.showVariants === 'boolean') {
-      state.prefs.showVariants = saved.showVariants;
-    }
     if (window.innerWidth > 1024 && typeof saved.sidebarCollapsed === 'boolean') {
       state.prefs.sidebarCollapsed = saved.sidebarCollapsed;
     }
@@ -122,9 +117,6 @@ function savePrefs() {
 function applyPrefs() {
   els.html.setAttribute('data-theme', state.prefs.theme);
   els.html.style.setProperty('--reader-font-size', `${state.prefs.fontSize.toFixed(2)}rem`);
-  els.body.classList.toggle('hide-variants', !state.prefs.showVariants);
-  els.toggleVariantsBtn.classList.toggle('active', state.prefs.showVariants);
-  els.toggleVariantsBtn.setAttribute('aria-pressed', String(state.prefs.showVariants));
   updateThemeIcon();
 
   if (window.innerWidth > 1024) {
@@ -157,22 +149,6 @@ function showToast(msg) {
   }, 2000);
 }
 
-/**
- * Safely renders text while styling square-bracketed variant readings
- * ([पाठ – C./K.S.S.]) as subtle inline spans.
- */
-function formatInlineVariants(rawText) {
-  const parts = rawText.split(/(\[[^\]]+\])/g);
-  return parts
-    .map((part) => {
-      if (part.startsWith('[') && part.endsWith(']')) {
-        return `<span class="variant-note" title="पाठान्तरम् / Variant reading">${escapeHtml(part)}</span>`;
-      }
-      return escapeHtml(part);
-    })
-    .join('');
-}
-
 const PRATIKA_VERB_END =
   '(?:व्याचष्टे|व्याख्यातुमारभते|व्याख्यातुमाह|व्याख्यां करोति|व्याख्यास्यन्|' +
   'विवृणोति|करोति|कर्तुमाह|आह|प्रत्याह|कथयति|दर्शयति|सूचयति|साधयति|' +
@@ -192,90 +168,78 @@ const NON_PRATIKA_WORDS = new Set([
 
 /**
  * Formats Bhāskarī prose by highlighting pratīkas (quoted lemmas from the
- * kārikā or Vimarśinī) in dark orange, while preserving [variant] notes.
+ * kārikā or Vimarśinī) in dark orange.
  */
 function formatBhaskariProse(rawText) {
-  const parts = rawText.split(/(\[[^\]]+\])/g);
-  return parts
-    .map((part) => {
-      if (part.startsWith('[') && part.endsWith(']')) {
-        return `<span class="variant-note" title="पाठान्तरम् / Variant reading">${escapeHtml(part)}</span>`;
-      }
+  // Use private-use sentinels to avoid double-wrapping or escaping conflicts
+  const OPEN = '\uE000';
+  const CLOSE = '\uE001';
+  let s = rawText;
 
-      // Use private-use sentinels to avoid double-wrapping or escaping conflicts
-      const OPEN = '\uE000';
-      const CLOSE = '\uE001';
-      let s = part;
+  // 1. Explicitly single-quoted lemmas ‘...’
+  s = s.replace(/‘([^’]{1,90})’/g, `${OPEN}‘$1’${CLOSE}`);
 
-      // 1. Explicitly single-quoted lemmas ‘...’
-      s = s.replace(/‘([^’]{1,90})’/g, `${OPEN}‘$1’${CLOSE}`);
+  // 2. Commentary verb (including sandhi endings like अत्राह/समर्थयितुमाह) + lemma + इति / इत्यादि
+  const verbRe = new RegExp(
+    `(${PRATIKA_VERB_END})\\s+([\\u0900-\\u0963\\u0966-\\u097F\\s]{1,50}?)(\\s+इति(?:ादिना|ादि| पदम्| पदं| पदस्य| भागं| शब्देन| शब्दस्य| वाक्येन| वाक्यं| अवयवं)?)`,
+    'g'
+  );
+  s = s.replace(verbRe, (match, verb, lemma, suf) => {
+    const cleanLemma = lemma.trim();
+    if (!cleanLemma || cleanLemma.includes(OPEN) || cleanLemma.length > 48 || cleanLemma.split(/\s+/).length > 4) {
+      return match;
+    }
+    return `${verb} ${OPEN}${cleanLemma}${CLOSE}${suf}`;
+  });
 
-      // 2. Commentary verb (including sandhi endings like अत्राह/समर्थयितुमाह) + lemma + इति / इत्यादि
-      const verbRe = new RegExp(
-        `(${PRATIKA_VERB_END})\\s+([\\u0900-\\u0963\\u0966-\\u097F\\s]{1,50}?)(\\s+इति(?:ादिना|ादि| पदम्| पदं| पदस्य| भागं| शब्देन| शब्दस्य| वाक्येन| वाक्यं| अवयवं)?)`,
-        'g'
-      );
-      s = s.replace(verbRe, (match, verb, lemma, suf) => {
-        const cleanLemma = lemma.trim();
-        if (!cleanLemma || cleanLemma.includes(OPEN) || cleanLemma.length > 48 || cleanLemma.split(/\s+/).length > 4) {
-          return match;
-        }
-        return `${verb} ${OPEN}${cleanLemma}${CLOSE}${suf}`;
-      });
+  // 3. Lemma followed by इति पदं / इति पदस्य / इति भागं / इत्यस्य अर्थः etc.
+  const itiPadRe =
+    /(^|[।॥?,]\s*)([\u0900-\u0963\u0966-\u097F]+(?:\s+[\u0900-\u0963\u0966-\u097F]+){0,2})(\s+इति\s+(?:पदं|पदम्|पदस्य|पदेन|भागं|भागस्य|शब्दस्य|शब्देन|वाक्येन|वाक्यम्|अवयवं|अवयवस्य|अक्षरेण)|\s+इत्यस्यार्थः?|\s+इत्यस्य\s+(?:अर्थः|व्याख्यां?|अभिप्रायं|तात्पर्यं))/g;
+  s = s.replace(itiPadRe, (match, pre, lemma, suf) => {
+    const cleanLemma = lemma.trim();
+    if (!cleanLemma || cleanLemma.includes(OPEN) || NON_PRATIKA_WORDS.has(cleanLemma)) {
+      return match;
+    }
+    return `${pre}${OPEN}${cleanLemma}${CLOSE}${suf}`;
+  });
 
-      // 3. Lemma followed by इति पदं / इति पदस्य / इति भागं / इत्यस्य अर्थः etc.
-      const itiPadRe =
-        /(^|[।॥?,]\s*)([\u0900-\u0963\u0966-\u097F]+(?:\s+[\u0900-\u0963\u0966-\u097F]+){0,2})(\s+इति\s+(?:पदं|पदम्|पदस्य|पदेन|भागं|भागस्य|शब्दस्य|शब्देन|वाक्येन|वाक्यम्|अवयवं|अवयवस्य|अक्षरेण)|\s+इत्यस्यार्थः?|\s+इत्यस्य\s+(?:अर्थः|व्याख्यां?|अभिप्रायं|तात्पर्यं))/g;
-      s = s.replace(itiPadRe, (match, pre, lemma, suf) => {
-        const cleanLemma = lemma.trim();
-        if (!cleanLemma || cleanLemma.includes(OPEN) || NON_PRATIKA_WORDS.has(cleanLemma)) {
-          return match;
-        }
-        return `${pre}${OPEN}${cleanLemma}${CLOSE}${suf}`;
-      });
+  // 4. Gloss lemma immediately before em-dash ' — ' (at sentence/clause start)
+  const dashRe = /(^|[।॥?,]\s*)([\u0900-\u0963\u0966-\u097F]+(?:\s+[\u0900-\u0963\u0966-\u097F]+){0,2})\s+—\s+/g;
+  s = s.replace(dashRe, (match, pre, lemma) => {
+    const cleanLemma = lemma.trim();
+    if (
+      !cleanLemma ||
+      cleanLemma.includes(OPEN) ||
+      cleanLemma.length > 40 ||
+      NON_PRATIKA_WORDS.has(cleanLemma) ||
+      /(?:तथा|यथा|दर्शयति|वक्ष्यति|उदाहरति|उक्तम्|श्रुतिः|दत्तम्|तदुक्तम्|यथोक्तम्)$/.test(cleanLemma)
+    ) {
+      return match;
+    }
+    return `${pre}${OPEN}${cleanLemma}${CLOSE} — `;
+  });
 
-      // 4. Gloss lemma immediately before em-dash ' — ' (at sentence/clause start)
-      const dashRe = /(^|[।॥?,]\s*)([\u0900-\u0963\u0966-\u097F]+(?:\s+[\u0900-\u0963\u0966-\u097F]+){0,2})\s+—\s+/g;
-      s = s.replace(dashRe, (match, pre, lemma) => {
-        const cleanLemma = lemma.trim();
-        if (
-          !cleanLemma ||
-          cleanLemma.includes(OPEN) ||
-          cleanLemma.length > 40 ||
-          NON_PRATIKA_WORDS.has(cleanLemma) ||
-          /(?:तथा|यथा|दर्शयति|वक्ष्यति|उदाहरति|उक्तम्|श्रुतिः|दत्तम्|तदुक्तम्|यथोक्तम्)$/.test(cleanLemma)
-        ) {
-          return match;
-        }
-        return `${pre}${OPEN}${cleanLemma}${CLOSE} — `;
-      });
-
-      return escapeHtml(s)
-        .replaceAll(OPEN, '<span class="pratika">')
-        .replaceAll(CLOSE, '</span>');
-    })
-    .join('');
+  return escapeHtml(s)
+    .replaceAll(OPEN, '<span class="pratika">')
+    .replaceAll(CLOSE, '</span>');
 }
 
-/**
- * Splits a Sanskrit prose paragraph into sentences matching scripts/build_2_3_en.py.
- */
-function splitSanskritSentences(text) {
-  const parts = text.trim().split(/(?<=[।॥?])\s+/);
-  const out = [];
-  for (const raw of parts) {
-    const p = raw.trim();
-    if (!p) continue;
-    if (
-      out.length &&
-      (['इति ।', 'इति ॥', 'इति', '।', '॥', 'इत्यादि ।', 'इत्यादि', 'सत्यम्,', 'सत्यम् ।'].includes(p) || p.length <= 6)
-    ) {
-      out[out.length - 1] = `${out[out.length - 1]} ${p}`;
-    } else {
-      out.push(p);
+function blockTextLength(block) {
+  if (Array.isArray(block.sentences)) {
+    return block.sentences.reduce((sum, item) => sum + (item.text ? item.text.length : 0), 0);
+  }
+  return block.text ? block.text.length : 0;
+}
+
+function sectionHasTranslations(sec) {
+  if ((sec.verses || []).some((v) => v && typeof v === 'object' && v.en)) return true;
+  for (const field of ['avataranika', 'vimarsini']) {
+    for (const b of sec[field] || []) {
+      if (b.en) return true;
+      if (Array.isArray(b.sentences) && b.sentences.some((item) => item.en)) return true;
     }
   }
-  return out;
+  return false;
 }
 
 function renderBlocks(blocks, isBhaskari = false, trCtx = null) {
@@ -286,59 +250,58 @@ function renderBlocks(blocks, isBhaskari = false, trCtx = null) {
         return `<h4 class="commentary-subheading">${escapeHtml(block.text)}</h4>`;
       }
       if (block.type === 'verse') {
-        if (trCtx && trCtx.list[itemCursor] !== undefined) {
+        if (trCtx && block.en !== undefined) {
           const idx = trCtx.register({
             layer: trCtx.layer,
             layerLabel: trCtx.layerLabel,
             ref: `${trCtx.sectionNumber} · पद्यम्`,
             sa: block.text,
-            en: trCtx.list[itemCursor],
+            en: block.en,
             sectionId: trCtx.sectionId,
             drawerKeys: trCtx.drawerKeys,
           });
           itemCursor += 1;
-          return `<blockquote class="commentary-quote translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${formatInlineVariants(block.text)}</blockquote>`;
+          return `<blockquote class="commentary-quote translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(block.text)}</blockquote>`;
         }
-        return `<blockquote class="commentary-quote">${formatInlineVariants(block.text)}</blockquote>`;
+        return `<blockquote class="commentary-quote">${escapeHtml(block.text)}</blockquote>`;
       }
       if (block.type === 'colophon') {
-        if (trCtx && trCtx.list[itemCursor] !== undefined) {
+        if (trCtx && block.en !== undefined) {
           const idx = trCtx.register({
             layer: trCtx.layer,
             layerLabel: trCtx.layerLabel,
             ref: `${trCtx.sectionNumber} · पुष्पिका`,
             sa: block.text,
-            en: trCtx.list[itemCursor],
+            en: block.en,
             sectionId: trCtx.sectionId,
             drawerKeys: trCtx.drawerKeys,
           });
           itemCursor += 1;
-          return `<div class="commentary-colophon translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${formatInlineVariants(block.text)}</div>`;
+          return `<div class="commentary-colophon translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(block.text)}</div>`;
         }
-        return `<div class="commentary-colophon">${formatInlineVariants(block.text)}</div>`;
+        return `<div class="commentary-colophon">${escapeHtml(block.text)}</div>`;
       }
-      if (!isBhaskari && trCtx) {
-        const sents = splitSanskritSentences(block.text);
-        const html = sents
-          .map((sent) => {
-            const en = trCtx.list[itemCursor];
-            if (en === undefined) return formatInlineVariants(sent);
+      if (!isBhaskari && Array.isArray(block.sentences)) {
+        const html = block.sentences
+          .map((item) => {
+            const sent = item.text || '';
+            if (!trCtx || item.en === undefined) return escapeHtml(sent);
             const idx = trCtx.register({
               layer: trCtx.layer,
               layerLabel: trCtx.layerLabel,
               ref: `${trCtx.sectionNumber} · वाक्यम् ${toDevanagariDigits(itemCursor + 1)}`,
               sa: sent,
-              en,
+              en: item.en,
               sectionId: trCtx.sectionId,
               drawerKeys: trCtx.drawerKeys,
             });
             itemCursor += 1;
-            return `<span class="translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${formatInlineVariants(sent)}</span>`;
+            return `<span class="translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(sent)}</span>`;
           })
           .join(' ');
         return `<p class="commentary-prose">${html}</p>`;
       }
-      const html = isBhaskari ? formatBhaskariProse(block.text) : formatInlineVariants(block.text);
+      const html = isBhaskari ? formatBhaskariProse(block.text) : escapeHtml(block.text);
       return `<p class="commentary-prose">${html}</p>`;
     })
     .join('');
@@ -443,7 +406,7 @@ function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expand
 function renderTikaDrawer({ key, title, blocks, editHtml = '', isSubBar = false }) {
   if (!blocks || blocks.length === 0) return '';
   const count = blocks.filter((b) => b.type !== 'subheading').length;
-  const isLong = blocks.reduce((n, b) => n + b.text.length, 0) > 1500;
+  const isLong = blocks.reduce((n, b) => n + blockTextLength(b), 0) > 1500;
   return renderCollapsibleDrawer({
     key,
     layer: 'bhaskari',
@@ -540,7 +503,7 @@ function renderChapter(data) {
     state.translationItems.push({ ...item, idx });
     return idx;
   };
-  const hasTranslations = data.sections.some((sec) => Boolean(sec.translations && sec.translations.en));
+  const hasTranslations = data.sections.some(sectionHasTranslations);
 
   document.title = `${data.granthaTitle} — ${data.ahnikaTitle}`;
   els.topbarBreadcrumb.textContent = `${data.granthaTitle} · ${data.adhikaraTitle} ${data.ahnikaNumber}`;
@@ -569,8 +532,6 @@ function renderChapter(data) {
 
   const cardsHtml = data.sections
     .map((sec) => {
-      const secTr = sec.translations && sec.translations.en ? sec.translations.en : null;
-
       const hasAvataranika = sec.avataranika && sec.avataranika.length > 0;
       const avTikaHtml = renderTikaDrawer({
         key: `av-tika-${sec.id}`,
@@ -580,18 +541,16 @@ function renderChapter(data) {
         isSubBar: true,
       });
 
-      const avTrCtx =
-        secTr && secTr.avataranika && secTr.avataranika.length
-          ? {
-              layer: 'vimarsini',
-              layerLabel: 'अवतरणिका',
-              sectionId: sec.id,
-              sectionNumber: sec.number,
-              drawerKeys: [`av-${sec.id}`],
-              list: secTr.avataranika,
-              register: registerTr,
-            }
-          : null;
+      const avTrCtx = hasAvataranika
+        ? {
+            layer: 'vimarsini',
+            layerLabel: 'अवतरणिका',
+            sectionId: sec.id,
+            sectionNumber: sec.number,
+            drawerKeys: [`av-${sec.id}`],
+            register: registerTr,
+          }
+        : null;
 
       const avataranikaHtml = hasAvataranika
         ? renderCollapsibleDrawer({
@@ -620,20 +579,21 @@ function renderChapter(data) {
             </div>
             ${sec.verses
               .map((v, vIdx) => {
-                const en = secTr?.verses?.[vIdx];
+                const sa = typeof v === 'string' ? v : v.text;
+                const en = typeof v === 'string' ? undefined : v.en;
                 if (en !== undefined) {
                   const idx = registerTr({
                     layer: 'karika',
                     layerLabel: 'कारिका',
                     ref: sec.verses.length > 1 ? `${sec.number} · श्लोकः ${toDevanagariDigits(vIdx + 1)}` : sec.number,
-                    sa: v,
+                    sa,
                     en,
                     sectionId: sec.id,
                     drawerKeys: [],
                   });
-                  return `<p class="karika-verse translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${formatInlineVariants(v)}</p>`;
+                  return `<p class="karika-verse translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(sa)}</p>`;
                 }
-                return `<p class="karika-verse">${formatInlineVariants(v)}</p>`;
+                return `<p class="karika-verse">${escapeHtml(sa)}</p>`;
               })
               .join('')}
           </div>
@@ -642,20 +602,18 @@ function renderChapter(data) {
 
       const hasVimarsini = sec.vimarsini && sec.vimarsini.length > 0;
       const vimCount = hasVimarsini ? sec.vimarsini.filter((b) => b.type !== 'subheading').length : 0;
-      const vimIsLong = hasVimarsini && sec.vimarsini.reduce((n, b) => n + b.text.length, 0) > 1500;
+      const vimIsLong = hasVimarsini && sec.vimarsini.reduce((n, b) => n + blockTextLength(b), 0) > 1500;
       const vimTitle = sec.kind === 'mangala' ? 'विमर्शिनी — मङ्गलश्लोकाः' : 'विमर्शिनी';
-      const vimTrCtx =
-        secTr && secTr.vimarsini && secTr.vimarsini.length
-          ? {
-              layer: 'vimarsini',
-              layerLabel: 'विमर्शिनी',
-              sectionId: sec.id,
-              sectionNumber: sec.number,
-              drawerKeys: [`vim-${sec.id}`],
-              list: secTr.vimarsini,
-              register: registerTr,
-            }
-          : null;
+      const vimTrCtx = hasVimarsini
+        ? {
+            layer: 'vimarsini',
+            layerLabel: 'विमर्शिनी',
+            sectionId: sec.id,
+            sectionNumber: sec.number,
+            drawerKeys: [`vim-${sec.id}`],
+            register: registerTr,
+          }
+        : null;
 
       const vimarsiniHtml = hasVimarsini
         ? renderCollapsibleDrawer({
@@ -833,7 +791,7 @@ function renderInfoModal(data) {
     <ul>${notesList}</ul>
 
     <h3>Extending the Library</h3>
-    <p>Add new chapter JSON files under <code>data/&lt;grantha-id&gt;/</code> and register them in <code>data/catalog.json</code>. Each section supports <code>verses</code>, <code>vimarsini</code>, <code>bhaskari</code> (expandable bar), and optional inline <code>translations.en</code>.</p>
+    <p>Add new chapter JSON files under <code>data/&lt;grantha-id&gt;/</code> and register them in <code>data/catalog.json</code>. Each section supports <code>verses</code> (<code>{ text, en }</code>), <code>vimarsini</code> (<code>sentences</code> with <code>{ text, en }</code> for prose, or <code>{ type, text, en }</code> for verses/colophons), and <code>bhaskari</code> (expandable bar).</p>
   `;
 }
 
@@ -987,14 +945,7 @@ function performSearch(query) {
 
   const matches = [];
   searchableEls.forEach((container) => {
-    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, {
-      acceptNode(node) {
-        if (!state.prefs.showVariants && node.parentElement?.classList.contains('variant-note')) {
-          return NodeFilter.FILTER_REJECT;
-        }
-        return NodeFilter.FILTER_ACCEPT;
-      },
-    });
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
     const textNodes = [];
     while (walker.nextNode()) textNodes.push(walker.currentNode);
 
@@ -1115,13 +1066,6 @@ function bindEvents() {
   });
 
   els.sidebarBackdrop.addEventListener('click', closeMobileSidebar);
-
-  els.toggleVariantsBtn.addEventListener('click', () => {
-    state.prefs.showVariants = !state.prefs.showVariants;
-    savePrefs();
-    applyPrefs();
-    if (state.search.query) performSearch(state.search.query);
-  });
 
   els.fontDecBtn.addEventListener('click', () => {
     state.prefs.fontSize = Math.max(0.88, Number((state.prefs.fontSize - 0.08).toFixed(2)));

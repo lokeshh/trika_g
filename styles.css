@@ -939,23 +939,6 @@ mark.current {
   color: var(--accent);
 }
 
-/* Variant reading pills [… – K.S.S./C.] */
-.variant-note {
-  font-size: 0.8em;
-  color: var(--ink-muted);
-  background: var(--bg-subtle);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 0 5px;
-  margin: 0 2px;
-  font-family: var(--font-body);
-  white-space: normal;
-}
-
-body.hide-variants .variant-note {
-  display: none;
-}
-
 /* ==========================================================================
    Expandable Bhāskarī Ṭīkā Bar
    ========================================================================== */
@@ -1581,21 +1564,41 @@ body.hide-variants .variant-note {
 
 @media (max-width: 720px) {
   .topbar {
-    padding: 0 10px;
-    gap: 8px;
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+  .topbar-left {
+    gap: 6px;
+  }
+
+  .brand {
+    gap: 6px;
   }
 
   .brand-sub {
     display: none;
   }
 
-  .pill-btn {
-    padding: 0 9px;
-    font-size: 0.78rem;
+  .topbar-actions {
+    gap: 3px;
   }
 
-  .font-controls {
-    display: none;
+  .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+
+  .pill-btn {
+    height: 30px;
+    padding: 0 8px;
+    font-size: 0.76rem;
+  }
+
+  .font-controls .icon-btn.compact {
+    width: 28px;
+    height: 28px;
+    font-size: 0.8rem;
   }
 
   .reader {
@@ -1636,6 +1639,12 @@ body.hide-variants .variant-note {
 
   .commentary-prose {
     text-align: left;
+  }
+}
+
+@media (max-width: 520px) {
+  .brand-mark {
+    display: none;
   }
 }
 
