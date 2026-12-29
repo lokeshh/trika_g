@@ -350,7 +350,7 @@ function renderEditLink(secId, field, label) {
   return `<a class="edit-link-btn" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" title="Edit ${escapeHtml(label)} on GitHub${lineHint}" aria-label="Edit ${escapeHtml(label)} on GitHub${lineHint}"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></a>`;
 }
 
-function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expandLabel, collapseLabel, bodyHtml, extraHtml = '', editHtml = '', isSubBar = false, showBottomClose = false }) {
+function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, collapseLabel, bodyHtml, extraHtml = '', editHtml = '', isSubBar = false, showBottomClose = false }) {
   const cls = [
     'tika-section',
     `layer-${layer}`,
@@ -367,8 +367,6 @@ function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expand
           aria-expanded="false"
           aria-controls="drawer-panel-${escapeHtml(key)}"
           data-drawer-toggle="${escapeHtml(key)}"
-          data-expand-label="${escapeHtml(expandLabel)}"
-          data-collapse-label="${escapeHtml(collapseLabel)}"
         >
           <span class="tika-bar-left">
             <span class="tika-bar-icon" aria-hidden="true">${escapeHtml(iconChar)}</span>
@@ -378,7 +376,6 @@ function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expand
             </span>
           </span>
           <span class="tika-bar-right">
-            <span class="tika-action-text">${escapeHtml(expandLabel)}</span>
             <svg class="tika-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M6 9l6 6 6-6" />
             </svg>
@@ -394,7 +391,7 @@ function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expand
           ${extraHtml}
           ${
             showBottomClose
-              ? `<button type="button" class="tika-collapse-footer" data-drawer-close="${escapeHtml(key)}">▲ ${escapeHtml(collapseLabel)}</button>`
+              ? `<button type="button" class="tika-collapse-footer" data-drawer-close="${escapeHtml(key)}" aria-label="${escapeHtml(collapseLabel)}" title="${escapeHtml(collapseLabel)}">▲</button>`
               : ''
           }
         </div>
@@ -413,7 +410,6 @@ function renderTikaDrawer({ key, title, blocks, editHtml = '', isSubBar = false 
     title,
     subtitle: `श्रीभास्करकण्ठविरचिता · ${toDevanagariDigits(count)} खण्डाः`,
     iconChar: isSubBar ? 'टी' : 'भा',
-    expandLabel: isSubBar ? 'अवतरणिकाटीकां खोलें' : 'टीकां खोलें',
     collapseLabel: isSubBar ? 'अवतरणिकाटीकां बंद करें' : 'टीकां बंद करें',
     bodyHtml: renderBlocks(blocks, true),
     editHtml,
@@ -559,7 +555,6 @@ function renderChapter(data) {
             title: 'अवतरणिका',
             subtitle: 'विमर्शिनी · कारिकापूर्वपीठिका',
             iconChar: 'अ',
-            expandLabel: 'अवतरणिकां खोलें',
             collapseLabel: 'अवतरणिकां बंद करें',
             bodyHtml: renderBlocks(sec.avataranika, false, avTrCtx),
             extraHtml: avTikaHtml,
@@ -622,7 +617,6 @@ function renderChapter(data) {
             title: vimTitle,
             subtitle: `श्रीमदाचार्याभिनवगुप्तकृता · ${toDevanagariDigits(vimCount)} खण्डाः`,
             iconChar: 'वि',
-            expandLabel: 'विमर्शिनीं खोलें',
             collapseLabel: 'विमर्शिनीं बंद करें',
             bodyHtml: renderBlocks(sec.vimarsini, false, vimTrCtx),
             editHtml: renderEditLink(sec.id, 'vimarsini', `${sec.number} विमर्शिनी`),
@@ -749,10 +743,6 @@ function setDrawerOpen(key, isOpen) {
   if (!btn || !panel) return;
   btn.setAttribute('aria-expanded', String(isOpen));
   panel.classList.toggle('open', isOpen);
-  const labelEl = btn.querySelector('.tika-action-text');
-  if (labelEl) {
-    labelEl.textContent = isOpen ? btn.dataset.collapseLabel : btn.dataset.expandLabel;
-  }
   if (isOpen) {
     state.expandedDrawers.add(key);
     // If opening a nested avataraṇikāṭīkā, also ensure its outer avataraṇikā drawer is open
