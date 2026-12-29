@@ -27,10 +27,19 @@
             {
               "id": "1-1",
               "number": "१",
-              "title": "प्रथममाह्निकम् (उपोद्घातः)",
+              "title": "प्रथमाह्निकम् (उपोद्घातः)",
               "titleIast": "Prathamam Āhnikam",
               "karikaCount": 5,
               "dataFile": "data/ipk-vimarsini/1-1.json",
+              "status": "published"
+            },
+            {
+              "id": "1-2",
+              "number": "२",
+              "title": "द्वितीयाह्निकम् (पूर्वपक्षविवृतिः)",
+              "titleIast": "Dvitīyam Āhnikam",
+              "karikaCount": 11,
+              "dataFile": "data/ipk-vimarsini/1-2.json",
               "status": "published"
             }
           ]
@@ -44,7 +53,7 @@
             {
               "id": "2-3",
               "number": "३",
-              "title": "तृतीयमाह्निकम् (मानतत्फलमेयनिरूपणम्)",
+              "title": "तृतीयाह्निकम् (मानतत्फलमेयम्)",
               "titleIast": "Tṛtīyam Āhnikam",
               "karikaCount": 17,
               "dataFile": "data/ipk-vimarsini/2-3.json",

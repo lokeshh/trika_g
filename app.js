@@ -511,7 +511,6 @@ function renderCatalog() {
               return `
                 <button type="button" class="catalog-ahnika-btn ${isActive ? 'active' : ''}" data-file="${escapeHtml(ah.dataFile)}">
                   <span>${escapeHtml(ah.title)}</span>
-                  <span class="catalog-ahnika-meta">${escapeHtml(ah.titleIast)} · ${toDevanagariDigits(ah.karikaCount)} कारिकाः</span>
                 </button>
               `;
             })
