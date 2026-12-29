@@ -14,7 +14,6 @@ const THEME_LABELS = {
 const state = {
   catalog: null,
   chapter: null,
-  translations: null,
   translationItems: [],
   activeTranslationIdx: -1,
   activeDataFile: null,
@@ -22,7 +21,7 @@ const state = {
   prefs: {
     theme: 'paper',
     fontSize: 1.08,
-    showVariants: true,
+    showVariants: false,
     sidebarCollapsed: window.innerWidth <= 1024,
   },
   search: {
@@ -45,10 +44,6 @@ const els = {
   catalogTree: document.getElementById('catalogTree'),
   sectionNav: document.getElementById('sectionNav'),
   readerContent: document.getElementById('readerContent'),
-  toggleAllVimBtn: document.getElementById('toggleAllVimBtn'),
-  toggleAllVimLabel: document.getElementById('toggleAllVimLabel'),
-  toggleAllTikaBtn: document.getElementById('toggleAllTikaBtn'),
-  toggleAllTikaLabel: document.getElementById('toggleAllTikaLabel'),
   toggleVariantsBtn: document.getElementById('toggleVariantsBtn'),
   fontDecBtn: document.getElementById('fontDecBtn'),
   fontIncBtn: document.getElementById('fontIncBtn'),
@@ -496,7 +491,7 @@ function renderChapter(data) {
     state.translationItems.push({ ...item, idx });
     return idx;
   };
-  const hasTranslations = Boolean(state.translations && state.translations.sections);
+  const hasTranslations = data.sections.some((sec) => Boolean(sec.translations && sec.translations.en));
 
   document.title = `${data.granthaTitle} — ${data.ahnikaTitle}`;
   els.topbarBreadcrumb.textContent = `${data.granthaTitle} · ${data.adhikaraTitle} ${data.ahnikaNumber}`;
@@ -525,7 +520,7 @@ function renderChapter(data) {
 
   const cardsHtml = data.sections
     .map((sec) => {
-      const secTr = hasTranslations ? state.translations.sections[sec.id] : null;
+      const secTr = sec.translations && sec.translations.en ? sec.translations.en : null;
 
       const hasAvataranika = sec.avataranika && sec.avataranika.length > 0;
       const avTikaHtml = renderTikaDrawer({
@@ -722,7 +717,6 @@ function renderChapter(data) {
   document.getElementById('footerEditorialBtn')?.addEventListener('click', openInfoModal);
 
   renderSectionNav(data.sections);
-  updateMasterToggleButtons();
   setupScrollSpy();
   renderInfoModal(data);
 
@@ -733,12 +727,6 @@ function renderChapter(data) {
       setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
     }
   }
-}
-
-function getDrawerKeysByLayer(layer) {
-  return Array.from(els.readerContent.querySelectorAll(`[data-drawer-layer="${layer}"]`)).map(
-    (el) => el.dataset.drawerSection
-  );
 }
 
 function setDrawerOpen(key, isOpen) {
@@ -763,35 +751,10 @@ function setDrawerOpen(key, isOpen) {
   } else {
     state.expandedDrawers.delete(key);
   }
-  updateMasterToggleButtons();
 }
 
 function toggleDrawer(key) {
   setDrawerOpen(key, !state.expandedDrawers.has(key));
-}
-
-function updateMasterToggleButtons() {
-  const vimKeys = getDrawerKeysByLayer('vimarsini');
-  const allVimOpen = vimKeys.length > 0 && vimKeys.every((k) => state.expandedDrawers.has(k));
-  els.toggleAllVimBtn.classList.toggle('active', allVimOpen);
-  els.toggleAllVimLabel.textContent = allVimOpen ? 'विमर्शिनी बंद करें' : 'विमर्शिनी खोलें';
-
-  const tikaKeys = getDrawerKeysByLayer('bhaskari');
-  const allTikaOpen = tikaKeys.length > 0 && tikaKeys.every((k) => state.expandedDrawers.has(k));
-  els.toggleAllTikaBtn.classList.toggle('active', allTikaOpen);
-  els.toggleAllTikaLabel.textContent = allTikaOpen ? 'भास्करी बंद करें' : 'भास्करी खोलें';
-}
-
-function toggleAllVim() {
-  const keys = getDrawerKeysByLayer('vimarsini');
-  const allOpen = keys.length > 0 && keys.every((k) => state.expandedDrawers.has(k));
-  keys.forEach((k) => setDrawerOpen(k, !allOpen));
-}
-
-function toggleAllTika() {
-  const keys = getDrawerKeysByLayer('bhaskari');
-  const allOpen = keys.length > 0 && keys.every((k) => state.expandedDrawers.has(k));
-  keys.forEach((k) => setDrawerOpen(k, !allOpen));
 }
 
 function renderInfoModal(data) {
@@ -814,7 +777,7 @@ function renderInfoModal(data) {
     <ul>${notesList}</ul>
 
     <h3>Extending the Library</h3>
-    <p>Add new chapter JSON files under <code>data/&lt;grantha-id&gt;/</code> and register them in <code>data/catalog.json</code>. Each section supports <code>verses</code>, <code>vimarsini</code> (shown inline), and <code>bhaskari</code> (expandable bar).</p>
+    <p>Add new chapter JSON files under <code>data/&lt;grantha-id&gt;/</code> and register them in <code>data/catalog.json</code>. Each section supports <code>verses</code>, <code>vimarsini</code>, <code>bhaskari</code> (expandable bar), and optional inline <code>translations.en</code>.</p>
   `;
 }
 
@@ -896,18 +859,6 @@ function stepTranslation(delta) {
   if (next >= 0 && next < state.translationItems.length) {
     openTranslationAt(next);
   }
-}
-
-function findTranslationsFile(dataFile) {
-  if (!state.catalog) return null;
-  for (const g of state.catalog.granthas || []) {
-    for (const ad of g.adhikaras || []) {
-      for (const ah of ad.ahnikas || []) {
-        if (ah.dataFile === dataFile) return ah.translationsFile || null;
-      }
-    }
-  }
-  return null;
 }
 
 // Sidebar mobile helpers
@@ -1069,22 +1020,14 @@ function closeSearch() {
 
 async function loadChapter(dataFile) {
   state.activeDataFile = dataFile;
-  state.translations = null;
   closeSearch();
   closeTranslationPanel();
   els.readerContent.innerHTML = `<div class="loading-state"><div class="loading-om">ॐ</div><p>ग्रन्थः अवतरति…</p></div>`;
   renderCatalog();
   try {
-    const trFile = findTranslationsFile(dataFile);
-    const [res, trRes] = await Promise.all([
-      fetch(dataFile),
-      trFile ? fetch(trFile).catch(() => null) : Promise.resolve(null),
-    ]);
+    const res = await fetch(dataFile);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
-    if (trRes && trRes.ok) {
-      state.translations = await trRes.json();
-    }
     renderChapter(data);
     if (!location.hash.startsWith('#sec-')) {
       window.scrollTo({ top: 0, behavior: 'auto' });
@@ -1114,9 +1057,6 @@ function bindEvents() {
   });
 
   els.sidebarBackdrop.addEventListener('click', closeMobileSidebar);
-
-  els.toggleAllVimBtn.addEventListener('click', toggleAllVim);
-  els.toggleAllTikaBtn.addEventListener('click', toggleAllTika);
 
   els.toggleVariantsBtn.addEventListener('click', () => {
     state.prefs.showVariants = !state.prefs.showVariants;

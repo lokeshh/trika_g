@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Generate data/ipk-vimarsini/1-1-en.json with sentence-by-sentence English
-translations enriched with exact Sanskrit equivalents in parentheses
-(Devanagari) for all 5 karikas, 12 avataranika sentences, and 213 vimarsini
+Embed sentence-by-sentence English translations directly inside
+data/ipk-vimarsini/1-1.json (under each section's translations.en),
+enriched with exact Sanskrit equivalents in parentheses (Devanagari)
+for all 5 karikas, 12 avataranika sentences, and 213 vimarsini
 sentences/verses in Chapter 1.1 (Jnanadhikara, 1st Ahnika — Upodghata).
 
 Verifies exact 1-to-1 count matching against data/ipk-vimarsini/1-1.json.
@@ -15,7 +16,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CH_FILE = ROOT / "data" / "ipk-vimarsini" / "1-1.json"
-OUT_FILE = ROOT / "data" / "ipk-vimarsini" / "1-1-en.json"
 
 
 def split_sentences(text: str):
@@ -350,19 +350,19 @@ def main():
             f"{sid}: vimarsini mismatch {len(tr['vimarsini'])} != {len(vim_items)}"
         )
 
-    out = {
-        "granthaId": ch["granthaId"],
-        "ahnikaId": ch["ahnikaId"],
-        "language": "en",
-        "note": "Faithful sentence-by-sentence English translation of the kārikās, avataraṇikās, and Vimarśinī of Jñānādhikāra 1st Āhnika (1.1), with equivalent Sanskrit terms in parentheses.",
-        "sections": TRANSLATIONS,
-    }
-    OUT_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+        tr = TRANSLATIONS[sid]
+        s.setdefault("translations", {})["en"] = tr
+
+    ch.setdefault("translationNotes", {})["en"] = (
+        "Faithful sentence-by-sentence English translation of the kārikās, avataraṇikās, and Vimarśinī "
+        "of Jñānādhikāra 1st Āhnika (1.1), with equivalent Sanskrit terms in parentheses."
+    )
+    CH_FILE.write_text(json.dumps(ch, ensure_ascii=False, indent=2), encoding="utf-8")
     total_v = sum(len(t["verses"]) for t in TRANSLATIONS.values())
     total_a = sum(len(t["avataranika"]) for t in TRANSLATIONS.values())
     total_vim = sum(len(t["vimarsini"]) for t in TRANSLATIONS.values())
     paren_count = len(re.findall(r"\([^)]*[\u0900-\u097F][^)]*\)", json.dumps(TRANSLATIONS, ensure_ascii=False)))
-    print(f"Wrote {OUT_FILE}")
+    print(f"Updated {CH_FILE} with embedded translations.en")
     print(f"1-to-1 VERIFIED: {total_v} kārikās, {total_a} avataraṇikā sentences, {total_vim} vimarśinī items ({total_v+total_a+total_vim} total)")
     print(f"Parenthetical Sanskrit glosses added: {paren_count}")
 

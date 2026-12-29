@@ -1088,12 +1088,6 @@ body.hide-variants .variant-note {
   border-top: 1px solid var(--border);
 }
 
-.pill-btn.vimarsini-pill.active {
-  border-color: color-mix(in srgb, var(--vimarsini-color) 40%, transparent);
-  color: var(--vimarsini-color);
-  background: color-mix(in srgb, var(--vimarsini-color) 10%, transparent);
-}
-
 .card-header + .tika-section.layer-vimarsini {
   border-top: 0;
 }

@@ -13,7 +13,7 @@
 
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="hide-variants">
   <!-- Sticky Top Toolbar -->
   <header class="topbar" id="topbar">
     <div class="topbar-left">
@@ -32,21 +32,7 @@
     </div>
 
     <div class="topbar-actions" role="toolbar" aria-label="Reading controls">
-      <button type="button" class="pill-btn vimarsini-pill" id="toggleAllVimBtn" title="Expand or collapse all Vimarśinī and Avataraṇikā bars">
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6 9l6 6 6-6" />
-        </svg>
-        <span class="pill-label" id="toggleAllVimLabel">विमर्शिनी खोलें</span>
-      </button>
-
-      <button type="button" class="pill-btn" id="toggleAllTikaBtn" title="Expand or collapse all Bhāskarī commentary bars">
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6 9l6 6 6-6" />
-        </svg>
-        <span class="pill-label" id="toggleAllTikaLabel">भास्करी खोलें</span>
-      </button>
-
-      <button type="button" class="pill-btn active" id="toggleVariantsBtn" aria-pressed="true" title="Show or hide manuscript variant notes [पाठान्तर]">
+      <button type="button" class="pill-btn" id="toggleVariantsBtn" aria-pressed="false" title="Show or hide manuscript variant notes [पाठान्तर]">
         <span class="pill-label">पाठान्तर</span>
       </button>
 

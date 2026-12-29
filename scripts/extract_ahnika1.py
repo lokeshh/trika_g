@@ -885,7 +885,6 @@ def build():
                                 "titleIast": "Prathamam Āhnikam",
                                 "karikaCount": 5,
                                 "dataFile": "data/ipk-vimarsini/1-1.json",
-                                "translationsFile": "data/ipk-vimarsini/1-1-en.json",
                                 "status": "published"
                             }
                         ]
@@ -894,6 +893,20 @@ def build():
             }
         ]
     }
+
+    # Preserve any embedded translations already saved in OUT_AHNIKA
+    if OUT_AHNIKA.exists():
+        prev = json.loads(OUT_AHNIKA.read_text(encoding="utf-8"))
+        if prev.get("translationNotes"):
+            chapter_data["translationNotes"] = prev["translationNotes"]
+        prev_tr = {
+            s["id"]: s["translations"]
+            for s in prev.get("sections", [])
+            if s.get("translations")
+        }
+        for s in chapter_data["sections"]:
+            if s["id"] in prev_tr:
+                s["translations"] = prev_tr[s["id"]]
 
     OUT_AHNIKA.write_text(json.dumps(chapter_data, ensure_ascii=False, indent=2), encoding="utf-8")
     OUT_CATALOG.write_text(json.dumps(catalog_data, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -31,7 +31,6 @@
               "titleIast": "Prathamam Āhnikam",
               "karikaCount": 5,
               "dataFile": "data/ipk-vimarsini/1-1.json",
-              "translationsFile": "data/ipk-vimarsini/1-1-en.json",
               "status": "published"
             }
           ]
@@ -49,7 +48,6 @@
               "titleIast": "Tṛtīyam Āhnikam",
               "karikaCount": 17,
               "dataFile": "data/ipk-vimarsini/2-3.json",
-              "translationsFile": "data/ipk-vimarsini/2-3-en.json",
               "status": "published"
             }
           ]
