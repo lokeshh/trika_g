@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="sa" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>त्रिकग्रन्थावली — ईश्वरप्रत्यभिज्ञाविमर्शिनी (भास्करीटीकासमेता)</title>
+  <meta name="description" content="A chapter-wise reader for Trika granthas. Currently featuring Īśvarapratyabhijñāvimarśinī of Abhinavagupta with expandable Bhāskarī ṭīkā of Bhāskarakaṇṭha." />
+
+  <!-- Fonts: Tiro Devanagari Sanskrit for headings/karikas, Noto Serif Devanagari for prose, Inter for compact UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Toolbar -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-left">
+      <button type="button" class="icon-btn" id="sidebarToggle" aria-label="सूची दर्शयन्तु" aria-expanded="true" title="Toggle library & chapter index">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M4 6h16M4 12h16M4 18h10" />
+        </svg>
+      </button>
+      <a href="#top" class="brand" id="brandLink">
+        <span class="brand-mark" aria-hidden="true">ॐ</span>
+        <span class="brand-text">
+          <span class="brand-title" id="siteTitle">त्रिकग्रन्थावली</span>
+          <span class="brand-sub" id="topbarBreadcrumb">ईश्वरप्रत्यभिज्ञाविमर्शिनी · ज्ञानाधिकारः १</span>
+        </span>
+      </a>
+    </div>
+
+    <div class="topbar-actions" role="toolbar" aria-label="Reading controls">
+      <button type="button" class="pill-btn vimarsini-pill" id="toggleAllVimBtn" title="Expand or collapse all Vimarśinī and Avataraṇikā bars">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+        <span class="pill-label" id="toggleAllVimLabel">विमर्शिनी खोलें</span>
+      </button>
+
+      <button type="button" class="pill-btn" id="toggleAllTikaBtn" title="Expand or collapse all Bhāskarī commentary bars">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+        <span class="pill-label" id="toggleAllTikaLabel">भास्करी खोलें</span>
+      </button>
+
+      <button type="button" class="pill-btn active" id="toggleVariantsBtn" aria-pressed="true" title="Show or hide manuscript variant notes [पाठान्तर]">
+        <span class="pill-label">पाठान्तर</span>
+      </button>
+
+      <div class="font-controls" role="group" aria-label="Font size">
+        <button type="button" class="icon-btn compact" id="fontDecBtn" title="Decrease font size" aria-label="Decrease font size">अ−</button>
+        <button type="button" class="icon-btn compact" id="fontIncBtn" title="Increase font size" aria-label="Increase font size">अ+</button>
+      </div>
+
+      <button type="button" class="icon-btn" id="searchToggleBtn" title="Search within chapter (/)" aria-label="Search within chapter" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20l-3.5-3.5" />
+        </svg>
+      </button>
+
+      <button type="button" class="icon-btn" id="themeBtn" title="Switch reading theme (Paper / Sepia / Night)" aria-label="Switch reading theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+        </svg>
+      </button>
+
+      <button type="button" class="icon-btn" id="infoBtn" title="Source & editorial notes" aria-label="Source and editorial notes">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 10v6M12 7h.01" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </header>
+
+  <!-- Search Strip (hidden by default) -->
+  <div class="search-strip" id="searchStrip" hidden>
+    <div class="search-inner">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" />
+        <path d="M20 20l-3.5-3.5" />
+      </svg>
+      <input type="search" id="searchInput" placeholder="अस्मिन् आह्निके अन्विष्याताम्… (e.g. विमर्श, प्रकाश, स्वातन्त्र्य, प्रत्यभिज्ञा)" autocomplete="off" />
+      <span class="search-status" id="searchStatus"></span>
+      <button type="button" class="icon-btn compact" id="searchPrevBtn" aria-label="Previous match" title="Previous match (Shift+Enter)">↑</button>
+      <button type="button" class="icon-btn compact" id="searchNextBtn" aria-label="Next match" title="Next match (Enter)">↓</button>
+      <button type="button" class="icon-btn compact" id="searchCloseBtn" aria-label="Close search" title="Close search (Esc)">✕</button>
+    </div>
+  </div>
+
+  <!-- Sidebar Overlay (Mobile) -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+  <!-- Main Workspace Layout -->
+  <div class="layout" id="layout">
+    <!-- Left Navigation Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Library and chapter navigation">
+      <div class="sidebar-section">
+        <h2 class="sidebar-heading">ग्रन्थाः <span class="latin-hint">Library</span></h2>
+        <div id="catalogTree" class="catalog-tree"></div>
+        <p class="sidebar-note">
+          अधिक-ग्रन्थानि आह्निकानि च <code>data/catalog.json</code> द्वारा योजयितुं शक्यन्ते ।
+        </p>
+      </div>
+
+      <div class="sidebar-divider"></div>
+
+      <div class="sidebar-section">
+        <h2 class="sidebar-heading">अस्मिन् आह्निके <span class="latin-hint">Sections</span></h2>
+        <nav id="sectionNav" class="section-nav" aria-label="Sections in current chapter"></nav>
+      </div>
+    </aside>
+
+    <!-- Main Reading Surface -->
+    <main class="reader" id="top">
+      <article class="reader-article" id="readerContent">
+        <div class="loading-state" id="loadingState">
+          <div class="loading-om">ॐ</div>
+          <p>ग्रन्थः अवतरति…</p>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <!-- Editorial Info Modal -->
+  <div class="modal-backdrop" id="infoModal" hidden role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="infoModalTitle">स्रोत एवं सम्पादन-विवरणम्</h2>
+          <p class="modal-subtitle">Source Attribution &amp; Editorial Notes</p>
+        </div>
+        <button type="button" class="icon-btn compact" id="infoCloseBtn" aria-label="Close dialog">✕</button>
+      </div>
+      <div class="modal-body" id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Right-side Translation Popup Panel -->
+  <aside class="translation-panel" id="translationPanel" aria-label="English translation" aria-hidden="true" hidden>
+    <div class="tp-header">
+      <div class="tp-meta">
+        <span class="tp-layer-badge" id="tpLayerBadge">कारिका</span>
+        <span class="tp-ref" id="tpRef">२.३.१</span>
+      </div>
+      <div class="tp-header-actions">
+        <button type="button" class="icon-btn compact" id="tpPrevBtn" title="Previous sentence (←)" aria-label="Previous translation">←</button>
+        <span class="tp-counter" id="tpCounter">1 / 1</span>
+        <button type="button" class="icon-btn compact" id="tpNextBtn" title="Next sentence (→)" aria-label="Next translation">→</button>
+        <button type="button" class="icon-btn compact" id="tpCloseBtn" title="Close (Esc)" aria-label="Close translation panel">✕</button>
+      </div>
+    </div>
+    <div class="tp-body">
+      <div class="tp-section-label">संस्कृतम् · Sanskrit</div>
+      <div class="tp-sanskrit" id="tpSanskrit"></div>
+      <div class="tp-divider"></div>
+      <div class="tp-section-label">आङ्ग्लानुवादः · English</div>
+      <div class="tp-english" id="tpEnglish"></div>
+    </div>
+    <div class="tp-footer">
+      <span class="tp-hint">Click any śloka or Vimarśinī sentence · Use ← / → to step</span>
+    </div>
+  </aside>
+
+  <!-- Subtle Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

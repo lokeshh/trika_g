@@ -1,0 +1,60 @@
+{
+  "siteTitle": "त्रिकग्रन्थावली",
+  "siteSubtitle": "Trika Grantha Library",
+  "granthas": [
+    {
+      "id": "ipk-vimarsini",
+      "title": "ईश्वरप्रत्यभिज्ञाविमर्शिनी",
+      "titleIast": "Īśvarapratyabhijñāvimarśinī",
+      "subtitle": "भास्करीटीकासमेता",
+      "authors": {
+        "mula": "उत्पलदेवः",
+        "commentary": "अभिनवगुप्तः (विमर्शिनी)",
+        "subcommentary": "भास्करकण्ठः (भास्करी)"
+      },
+      "layers": {
+        "mulaLabel": "कारिका",
+        "commentaryLabel": "विमर्शिनी",
+        "subcommentaryLabel": "भास्करीटीका"
+      },
+      "adhikaras": [
+        {
+          "id": "jnanadhikara",
+          "number": "१",
+          "title": "ज्ञानाधिकारः",
+          "titleIast": "Jñānādhikāra",
+          "ahnikas": [
+            {
+              "id": "1-1",
+              "number": "१",
+              "title": "प्रथममाह्निकम् (उपोद्घातः)",
+              "titleIast": "Prathamam Āhnikam",
+              "karikaCount": 5,
+              "dataFile": "data/ipk-vimarsini/1-1.json",
+              "translationsFile": "data/ipk-vimarsini/1-1-en.json",
+              "status": "published"
+            }
+          ]
+        },
+        {
+          "id": "kriyadhikara",
+          "number": "२",
+          "title": "क्रियाधिकारः",
+          "titleIast": "Kriyādhikāra",
+          "ahnikas": [
+            {
+              "id": "2-3",
+              "number": "३",
+              "title": "तृतीयमाह्निकम् (मानतत्फलमेयनिरूपणम्)",
+              "titleIast": "Tṛtīyam Āhnikam",
+              "karikaCount": 17,
+              "dataFile": "data/ipk-vimarsini/2-3.json",
+              "translationsFile": "data/ipk-vimarsini/2-3-en.json",
+              "status": "published"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
