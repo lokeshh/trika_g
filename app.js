@@ -3,6 +3,7 @@
    Zero-build ES Module reader driven by data/catalog.json & chapter JSONs
    ========================================================================== */
 
+const GITHUB_BLOB_BASE = 'https://github.com/lokeshh/trika_g/blob/main/';
 const STORAGE_KEY = 'trika-reader-prefs-v1';
 const THEMES = ['paper', 'sepia', 'night'];
 const THEME_LABELS = {
@@ -17,6 +18,7 @@ const state = {
   translationItems: [],
   activeTranslationIdx: -1,
   activeDataFile: null,
+  lineMap: {},
   expandedDrawers: new Set(),
   prefs: {
     theme: 'paper',
@@ -342,7 +344,50 @@ function renderBlocks(blocks, isBhaskari = false, trCtx = null) {
     .join('');
 }
 
-function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expandLabel, collapseLabel, bodyHtml, extraHtml = '', isSubBar = false, showBottomClose = false }) {
+function buildSectionLineMap(rawText) {
+  const map = {};
+  const lines = rawText.split('\n');
+  let inSections = false;
+  let sectionIndent = null;
+  let currentId = null;
+  const fieldRe = /^(\s*)"(id|avataranika|avataranikaTika|verses|vimarsini|bhaskari)":\s*/;
+
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    if (!inSections) {
+      if (/^\s*"sections":\s*\[/.test(line)) inSections = true;
+      continue;
+    }
+    const m = line.match(fieldRe);
+    if (!m) continue;
+    const indent = m[1].length;
+    const key = m[2];
+    if (key === 'id') {
+      if (sectionIndent === null) sectionIndent = indent;
+      if (indent === sectionIndent) {
+        const idMatch = line.match(/"id":\s*"([^"]+)"/);
+        if (idMatch) {
+          currentId = idMatch[1];
+          map[currentId] = { _section: i + 1 };
+        }
+      }
+    } else if (currentId && indent === sectionIndent) {
+      map[currentId][key] = i + 1;
+    }
+  }
+  return map;
+}
+
+function renderEditLink(secId, field, label) {
+  if (!state.activeDataFile) return '';
+  const secLines = state.lineMap[secId] || {};
+  const line = secLines[field] || secLines._section;
+  const url = `${GITHUB_BLOB_BASE}${state.activeDataFile}${line ? `#L${line}` : ''}`;
+  const lineHint = line ? ` (line ${line})` : '';
+  return `<a class="edit-link-btn" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" title="Edit ${escapeHtml(label)} on GitHub${lineHint}" aria-label="Edit ${escapeHtml(label)} on GitHub${lineHint}"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></a>`;
+}
+
+function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expandLabel, collapseLabel, bodyHtml, extraHtml = '', editHtml = '', isSubBar = false, showBottomClose = false }) {
   const cls = [
     'tika-section',
     `layer-${layer}`,
@@ -351,30 +396,33 @@ function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expand
 
   return `
     <div class="${cls}" data-drawer-section="${escapeHtml(key)}" data-drawer-layer="${escapeHtml(layer)}">
-      <button
-        type="button"
-        class="tika-toggle-bar"
-        id="drawer-btn-${escapeHtml(key)}"
-        aria-expanded="false"
-        aria-controls="drawer-panel-${escapeHtml(key)}"
-        data-drawer-toggle="${escapeHtml(key)}"
-        data-expand-label="${escapeHtml(expandLabel)}"
-        data-collapse-label="${escapeHtml(collapseLabel)}"
-      >
-        <span class="tika-bar-left">
-          <span class="tika-bar-icon" aria-hidden="true">${escapeHtml(iconChar)}</span>
-          <span class="tika-bar-titles">
-            <span class="tika-bar-title">${escapeHtml(title)}</span>
-            <span class="tika-bar-meta">${escapeHtml(subtitle)}</span>
+      <div class="tika-bar-row">
+        <button
+          type="button"
+          class="tika-toggle-bar"
+          id="drawer-btn-${escapeHtml(key)}"
+          aria-expanded="false"
+          aria-controls="drawer-panel-${escapeHtml(key)}"
+          data-drawer-toggle="${escapeHtml(key)}"
+          data-expand-label="${escapeHtml(expandLabel)}"
+          data-collapse-label="${escapeHtml(collapseLabel)}"
+        >
+          <span class="tika-bar-left">
+            <span class="tika-bar-icon" aria-hidden="true">${escapeHtml(iconChar)}</span>
+            <span class="tika-bar-titles">
+              <span class="tika-bar-title">${escapeHtml(title)}</span>
+              <span class="tika-bar-meta">${escapeHtml(subtitle)}</span>
+            </span>
           </span>
-        </span>
-        <span class="tika-bar-right">
-          <span class="tika-action-text">${escapeHtml(expandLabel)}</span>
-          <svg class="tika-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M6 9l6 6 6-6" />
-          </svg>
-        </span>
-      </button>
+          <span class="tika-bar-right">
+            <span class="tika-action-text">${escapeHtml(expandLabel)}</span>
+            <svg class="tika-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </span>
+        </button>
+        ${editHtml}
+      </div>
       <div class="tika-panel" id="drawer-panel-${escapeHtml(key)}" role="region" aria-labelledby="drawer-btn-${escapeHtml(key)}">
         <div class="tika-panel-inner">
           <div class="tika-content ${layer === 'bhaskari' ? 'bhaskari-text' : 'vimarsini-text'}">
@@ -392,7 +440,7 @@ function renderCollapsibleDrawer({ key, layer, title, subtitle, iconChar, expand
   `;
 }
 
-function renderTikaDrawer({ key, title, blocks, isSubBar = false }) {
+function renderTikaDrawer({ key, title, blocks, editHtml = '', isSubBar = false }) {
   if (!blocks || blocks.length === 0) return '';
   const count = blocks.filter((b) => b.type !== 'subheading').length;
   const isLong = blocks.reduce((n, b) => n + b.text.length, 0) > 1500;
@@ -405,6 +453,7 @@ function renderTikaDrawer({ key, title, blocks, isSubBar = false }) {
     expandLabel: isSubBar ? 'अवतरणिकाटीकां खोलें' : 'टीकां खोलें',
     collapseLabel: isSubBar ? 'अवतरणिकाटीकां बंद करें' : 'टीकां बंद करें',
     bodyHtml: renderBlocks(blocks, true),
+    editHtml,
     isSubBar,
     showBottomClose: isLong,
   });
@@ -527,6 +576,7 @@ function renderChapter(data) {
         key: `av-tika-${sec.id}`,
         title: 'भास्करी — अवतरणिकाटीका',
         blocks: sec.avataranikaTika,
+        editHtml: renderEditLink(sec.id, 'avataranikaTika', `${sec.number} अवतरणिकाटीका`),
         isSubBar: true,
       });
 
@@ -554,6 +604,7 @@ function renderChapter(data) {
             collapseLabel: 'अवतरणिकां बंद करें',
             bodyHtml: renderBlocks(sec.avataranika, false, avTrCtx),
             extraHtml: avTikaHtml,
+            editHtml: renderEditLink(sec.id, 'avataranika', `${sec.number} अवतरणिका`),
             isSubBar: true,
             showBottomClose: false,
           })
@@ -563,7 +614,10 @@ function renderChapter(data) {
       const karikaHtml = hasKarika
         ? `
           <div class="karika-block">
-            <div class="layer-label">कारिका</div>
+            <div class="karika-label-row">
+              <div class="layer-label">कारिका</div>
+              ${renderEditLink(sec.id, 'verses', `${sec.number} कारिका`)}
+            </div>
             ${sec.verses
               .map((v, vIdx) => {
                 const en = secTr?.verses?.[vIdx];
@@ -613,6 +667,7 @@ function renderChapter(data) {
             expandLabel: 'विमर्शिनीं खोलें',
             collapseLabel: 'विमर्शिनीं बंद करें',
             bodyHtml: renderBlocks(sec.vimarsini, false, vimTrCtx),
+            editHtml: renderEditLink(sec.id, 'vimarsini', `${sec.number} विमर्शिनी`),
             showBottomClose: vimIsLong,
           })
         : '';
@@ -621,6 +676,7 @@ function renderChapter(data) {
         key: `tika-${sec.id}`,
         title: 'भास्करीटीका',
         blocks: sec.bhaskari,
+        editHtml: renderEditLink(sec.id, 'bhaskari', `${sec.number} भास्करीटीका`),
         isSubBar: false,
       });
 
@@ -1027,7 +1083,9 @@ async function loadChapter(dataFile) {
   try {
     const res = await fetch(dataFile);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
+    const rawText = await res.text();
+    const data = JSON.parse(rawText);
+    state.lineMap = buildSectionLineMap(rawText);
     renderChapter(data);
     if (!location.hash.startsWith('#sec-')) {
       window.scrollTo({ top: 0, behavior: 'auto' });

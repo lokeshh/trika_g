@@ -766,9 +766,12 @@ mark.current {
   border-top: 1px solid var(--border);
 }
 
-.tika-subbar .tika-toggle-bar {
+.tika-subbar > .tika-bar-row {
   border-top: 1px solid var(--border);
-  padding: 11px 26px;
+}
+
+.tika-subbar .tika-toggle-bar {
+  padding: 11px 10px 11px 26px;
 }
 
 .tika-subbar .tika-bar-icon {
@@ -960,36 +963,86 @@ body.hide-variants .variant-note {
   background: var(--bg-tika-panel);
 }
 
+.karika-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.karika-label-row .layer-label {
+  margin-bottom: 0;
+}
+
+.edit-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: var(--ink-muted);
+  text-decoration: none;
+  opacity: 0.65;
+  flex-shrink: 0;
+  transition: color var(--transition), background-color var(--transition), opacity var(--transition);
+}
+
+.edit-link-btn:hover,
+.edit-link-btn:focus-visible {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  opacity: 1;
+}
+
+.edit-link-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.tika-bar-row {
+  display: flex;
+  align-items: stretch;
+  background: var(--bg-tika-bar);
+  border-left: 4px solid var(--gold);
+  transition: background-color var(--transition), border-left-color var(--transition);
+}
+
+.tika-bar-row:hover {
+  background: var(--bg-tika-bar-hover);
+  border-left-color: var(--accent);
+}
+
+.tika-bar-row:has(> .tika-toggle-bar[aria-expanded="true"]) {
+  border-left-color: var(--accent);
+  border-bottom: 1px solid var(--border);
+}
+
+.tika-bar-row > .edit-link-btn {
+  align-self: center;
+  margin-right: 12px;
+}
+
 .tika-toggle-bar {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 14px 26px;
+  padding: 14px 10px 14px 26px;
   border: 0;
-  border-left: 4px solid var(--gold);
-  background: var(--bg-tika-bar);
+  background: transparent;
   color: var(--ink);
   cursor: pointer;
   text-align: left;
   font-family: var(--font-body);
-  transition: background-color var(--transition), border-left-color var(--transition);
-}
-
-.tika-toggle-bar:hover {
-  background: var(--bg-tika-bar-hover);
-  border-left-color: var(--accent);
 }
 
 .tika-toggle-bar:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
-}
-
-.tika-toggle-bar[aria-expanded="true"] {
-  border-left-color: var(--accent);
-  border-bottom: 1px solid var(--border);
 }
 
 .tika-bar-left {
@@ -1055,19 +1108,25 @@ body.hide-variants .variant-note {
   border-top: 1px solid var(--border);
 }
 
-.tika-section.layer-vimarsini > .tika-toggle-bar {
+.tika-section.layer-vimarsini > .tika-bar-row {
   background: color-mix(in srgb, var(--vimarsini-color) 6%, var(--bg-elev));
   border-left-color: var(--vimarsini-color);
   border-top: 0;
 }
 
-.tika-section.layer-vimarsini > .tika-toggle-bar:hover {
+.tika-section.layer-vimarsini > .tika-bar-row:hover {
   background: color-mix(in srgb, var(--vimarsini-color) 11%, var(--bg-elev));
 }
 
-.tika-section.layer-vimarsini > .tika-toggle-bar .tika-bar-icon,
-.tika-section.layer-vimarsini > .tika-toggle-bar .tika-bar-right {
+.tika-section.layer-vimarsini > .tika-bar-row .tika-bar-icon,
+.tika-section.layer-vimarsini > .tika-bar-row .tika-bar-right {
   color: var(--vimarsini-color);
+}
+
+.tika-section.layer-vimarsini > .tika-bar-row > .edit-link-btn:hover,
+.tika-section.layer-vimarsini > .tika-bar-row > .edit-link-btn:focus-visible {
+  color: var(--vimarsini-color);
+  background: color-mix(in srgb, var(--vimarsini-color) 12%, transparent);
 }
 
 .tika-section.layer-vimarsini > .tika-panel > .tika-panel-inner > .tika-content {
@@ -1552,7 +1611,7 @@ body.hide-variants .variant-note {
   }
 
   .tika-subbar .tika-toggle-bar {
-    padding: 10px 14px;
+    padding: 10px 6px 10px 14px;
   }
 
   .karika-block {
@@ -1564,7 +1623,11 @@ body.hide-variants .variant-note {
   }
 
   .tika-toggle-bar {
-    padding: 12px 14px;
+    padding: 12px 6px 12px 14px;
+  }
+
+  .tika-bar-row > .edit-link-btn {
+    margin-right: 6px;
   }
 
   .tika-content {
@@ -1577,7 +1640,7 @@ body.hide-variants .variant-note {
 }
 
 @media print {
-  .topbar, .sidebar, .search-strip, .tika-collapse-footer, .anchor-btn {
+  .topbar, .sidebar, .search-strip, .tika-collapse-footer, .anchor-btn, .edit-link-btn {
     display: none !important;
   }
   .layout {
