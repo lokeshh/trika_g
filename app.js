@@ -25,6 +25,7 @@ const state = {
   prefs: {
     theme: 'paper',
     fontSize: 1.08,
+    trLang: 'en',
     sidebarCollapsed: window.innerWidth <= 1024,
   },
   search: {
@@ -71,6 +72,8 @@ const els = {
   tpNextBtn: document.getElementById('tpNextBtn'),
   tpCloseBtn: document.getElementById('tpCloseBtn'),
   tpSanskrit: document.getElementById('tpSanskrit'),
+  tpTrLabel: document.getElementById('tpTrLabel'),
+  tpLangSwitch: document.getElementById('tpLangSwitch'),
   tpEnglish: document.getElementById('tpEnglish'),
   toast: document.getElementById('toast'),
 };
@@ -99,6 +102,9 @@ function loadPrefs() {
     if (THEMES.includes(saved.theme)) state.prefs.theme = saved.theme;
     if (typeof saved.fontSize === 'number') {
       state.prefs.fontSize = Math.min(1.5, Math.max(0.88, saved.fontSize));
+    }
+    if (saved.trLang === 'en' || saved.trLang === 'hi') {
+      state.prefs.trLang = saved.trLang;
     }
     if (window.innerWidth > 1024 && typeof saved.sidebarCollapsed === 'boolean') {
       state.prefs.sidebarCollapsed = saved.sidebarCollapsed;
@@ -234,11 +240,11 @@ function blockTextLength(block) {
 }
 
 function sectionHasTranslations(sec) {
-  if ((sec.verses || []).some((v) => v && typeof v === 'object' && v.en)) return true;
+  if ((sec.verses || []).some((v) => v && typeof v === 'object' && (v.en || v.hi))) return true;
   for (const field of ['avataranika', 'vimarsini']) {
     for (const b of sec[field] || []) {
-      if (b.en) return true;
-      if (Array.isArray(b.sentences) && b.sentences.some((item) => item.en)) return true;
+      if (b.en || b.hi) return true;
+      if (Array.isArray(b.sentences) && b.sentences.some((item) => item.en || item.hi)) return true;
     }
   }
   return false;
@@ -252,34 +258,36 @@ function renderBlocks(blocks, isBhaskari = false, trCtx = null) {
         return `<h4 class="commentary-subheading">${escapeHtml(block.text)}</h4>`;
       }
       if (block.type === 'verse') {
-        if (trCtx && block.en !== undefined) {
+        if (trCtx && (block.en !== undefined || block.hi !== undefined)) {
           const idx = trCtx.register({
             layer: trCtx.layer,
             layerLabel: trCtx.layerLabel,
             ref: `${trCtx.sectionNumber} · पद्यम्`,
             sa: block.text,
             en: block.en,
+            hi: block.hi,
             sectionId: trCtx.sectionId,
             drawerKeys: trCtx.drawerKeys,
           });
           itemCursor += 1;
-          return `<blockquote class="commentary-quote translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(block.text)}</blockquote>`;
+          return `<blockquote class="commentary-quote translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for translation">${escapeHtml(block.text)}</blockquote>`;
         }
         return `<blockquote class="commentary-quote">${escapeHtml(block.text)}</blockquote>`;
       }
       if (block.type === 'colophon') {
-        if (trCtx && block.en !== undefined) {
+        if (trCtx && (block.en !== undefined || block.hi !== undefined)) {
           const idx = trCtx.register({
             layer: trCtx.layer,
             layerLabel: trCtx.layerLabel,
             ref: `${trCtx.sectionNumber} · पुष्पिका`,
             sa: block.text,
             en: block.en,
+            hi: block.hi,
             sectionId: trCtx.sectionId,
             drawerKeys: trCtx.drawerKeys,
           });
           itemCursor += 1;
-          return `<div class="commentary-colophon translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(block.text)}</div>`;
+          return `<div class="commentary-colophon translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for translation">${escapeHtml(block.text)}</div>`;
         }
         return `<div class="commentary-colophon">${escapeHtml(block.text)}</div>`;
       }
@@ -287,18 +295,19 @@ function renderBlocks(blocks, isBhaskari = false, trCtx = null) {
         const html = block.sentences
           .map((item) => {
             const sent = item.text || '';
-            if (!trCtx || item.en === undefined) return escapeHtml(sent);
+            if (!trCtx || (item.en === undefined && item.hi === undefined)) return escapeHtml(sent);
             const idx = trCtx.register({
               layer: trCtx.layer,
               layerLabel: trCtx.layerLabel,
               ref: `${trCtx.sectionNumber} · वाक्यम् ${toDevanagariDigits(itemCursor + 1)}`,
               sa: sent,
               en: item.en,
+              hi: item.hi,
               sectionId: trCtx.sectionId,
               drawerKeys: trCtx.drawerKeys,
             });
             itemCursor += 1;
-            return `<span class="translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(sent)}</span>`;
+            return `<span class="translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for translation">${escapeHtml(sent)}</span>`;
           })
           .join(' ');
         return `<p class="commentary-prose">${html}</p>`;
@@ -662,17 +671,19 @@ function renderChapter(data) {
               .map((v, vIdx) => {
                 const sa = typeof v === 'string' ? v : v.text;
                 const en = typeof v === 'string' ? undefined : v.en;
-                if (en !== undefined) {
+                const hi = typeof v === 'string' ? undefined : v.hi;
+                if (en !== undefined || hi !== undefined) {
                   const idx = registerTr({
                     layer: 'karika',
                     layerLabel: 'कारिका',
                     ref: sec.verses.length > 1 ? `${sec.number} · श्लोकः ${toDevanagariDigits(vIdx + 1)}` : sec.number,
                     sa,
                     en,
+                    hi,
                     sectionId: sec.id,
                     drawerKeys: [],
                   });
-                  return `<p class="karika-verse translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for English translation">${escapeHtml(sa)}</p>`;
+                  return `<p class="karika-verse translatable" role="button" tabindex="0" data-tr-idx="${idx}" title="Click for translation">${escapeHtml(sa)}</p>`;
                 }
                 return `<p class="karika-verse">${escapeHtml(sa)}</p>`;
               })
@@ -886,6 +897,34 @@ function closeInfoModal() {
 // ==========================================================================
 // Right-side Translation Panel
 // ==========================================================================
+function renderTranslationText(item) {
+  const hasEn = Boolean(item.en);
+  const hasHi = Boolean(item.hi);
+  const showSwitch = hasEn && hasHi;
+  if (els.tpLangSwitch) {
+    els.tpLangSwitch.hidden = !showSwitch;
+  }
+  const activeLang =
+    state.prefs.trLang === 'hi' && hasHi ? 'hi' : hasEn ? 'en' : 'hi';
+  if (els.tpLangSwitch) {
+    els.tpLangSwitch.querySelectorAll('[data-tr-lang]').forEach((btn) => {
+      const isActive = btn.dataset.trLang === activeLang;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', String(isActive));
+    });
+  }
+  if (els.tpTrLabel) {
+    els.tpTrLabel.textContent =
+      activeLang === 'hi' ? 'हिन्दी अनुवादः · Hindi' : 'आङ्ग्लानुवादः · English';
+  }
+  const raw = activeLang === 'hi' ? item.hi || '' : item.en || '';
+  els.tpEnglish.className = `tp-english ${activeLang === 'hi' ? 'lang-hi' : ''}`;
+  els.tpEnglish.innerHTML = escapeHtml(raw).replace(
+    /\(([^)]*[\u0900-\u097F][^)]*)\)/g,
+    '<span class="tp-sa-gloss">($1)</span>'
+  );
+}
+
 function openTranslationAt(idx, { scrollBehavior = 'smooth', skipUrl = false } = {}) {
   const item = state.translationItems[idx];
   if (!item) return;
@@ -921,10 +960,7 @@ function openTranslationAt(idx, { scrollBehavior = 'smooth', skipUrl = false } =
   els.tpCounter.textContent = `${idx + 1} / ${state.translationItems.length}`;
   els.tpSanskrit.textContent = item.sa;
   els.tpSanskrit.className = `tp-sanskrit ${item.layer === 'vimarsini' ? 'layer-vimarsini' : ''}`;
-  els.tpEnglish.innerHTML = escapeHtml(item.en).replace(
-    /\(([^)]*[\u0900-\u097F][^)]*)\)/g,
-    '<span class="tp-sa-gloss">($1)</span>'
-  );
+  renderTranslationText(item);
   els.tpPrevBtn.disabled = idx <= 0;
   els.tpNextBtn.disabled = idx >= state.translationItems.length - 1;
 
@@ -1283,6 +1319,16 @@ function bindEvents() {
   els.tpCloseBtn.addEventListener('click', closeTranslationPanel);
   els.tpPrevBtn.addEventListener('click', () => stepTranslation(-1));
   els.tpNextBtn.addEventListener('click', () => stepTranslation(1));
+  els.tpLangSwitch?.querySelectorAll('[data-tr-lang]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const lang = btn.dataset.trLang;
+      if (lang !== 'en' && lang !== 'hi') return;
+      state.prefs.trLang = lang;
+      savePrefs();
+      const item = state.translationItems[state.activeTranslationIdx];
+      if (item) renderTranslationText(item);
+    });
+  });
 
   window.addEventListener('scroll', updateProgress, { passive: true });
   window.addEventListener('resize', () => {

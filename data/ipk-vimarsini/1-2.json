@@ -40,64 +40,77 @@
         {
           "type": "verse",
           "text": "पूर्वपक्षतया येन विश्वमाभास्य भेदतः ।\nअभेदोत्तरपक्षान्तं नीयते तं स्तुमः शिवम् ॥",
-          "en": "We praise (स्तुमः) that Śiva (शिवम्) by whom (येन), after causing the entire universe to shine (विश्वमाभास्य) in difference (भेदतः) as a prima facie view (पूर्वपक्षतया), it is led (नीयते) to the conclusion of the established teaching—non-duality (अभेदोत्तरपक्षान्तम्)."
+          "en": "We praise (स्तुमः) that Śiva (शिवम्) by whom (येन), after causing the entire universe to shine (विश्वमाभास्य) in difference (भेदतः) as a prima facie view (पूर्वपक्षतया), it is led (नीयते) to the conclusion of the established teaching—non-duality (अभेदोत्तरपक्षान्तम्).",
+          "hi": "हम उस शिव की (तं शिवम्) स्तुति करते हैं (स्तुमः), जिनके द्वारा (येन) सम्पूर्ण विश्व को (विश्वम्) पूर्वपक्ष के रूप में (पूर्वपक्षतया) भेद से प्रकाशित करके (भेदतः आभास्य), अद्वैतरूपी उत्तरपक्ष के अन्त तक (अभेदोत्तरपक्षान्तम्) ले जाया जाता है (नीयते)।"
         },
         {
           "type": "prose",
           "sentences": [
             {
               "text": "इह यत् परमार्थरूपं तद् आशङ्क्यमानप्रतिपक्षप्रतिक्षेपेण निरूपयिष्यमाणं सुष्ठुतमां स्पष्टीकृतं भवति ।",
-              "en": "Here (इह), the ultimate reality (परमार्थरूपम्) about to be expounded (निरूपयिष्यमाणम्) becomes thoroughly clarified (सुष्ठुतमां स्पष्टीकृतं भवति) through refuting the anticipated counter-positions (आशङ्क्यमानप्रतिपक्षप्रतिक्षेपेण)."
+              "en": "Here (इह), the ultimate reality (परमार्थरूपम्) about to be expounded (निरूपयिष्यमाणम्) becomes thoroughly clarified (सुष्ठुतमां स्पष्टीकृतं भवति) through refuting the anticipated counter-positions (आशङ्क्यमानप्रतिपक्षप्रतिक्षेपेण).",
+              "hi": "यहाँ (इह) जो परमार्थ रूप (यत् परमार्थरूपम्) निरूपित किया जाने वाला है (निरूपयिष्यमाणम्), वह आशङ्कित प्रतिपक्षों के प्रतिक्षेप द्वारा (आशङ्क्यमानप्रतिपक्षप्रतिक्षेपेण) भली-भाँति स्पष्ट हो जाता है (सुष्ठुतमां स्पष्टीकृतं भवति)।"
             },
             {
               "text": "यदाह भट्टनारायणः —",
-              "en": "As Bhaṭṭa Nārāyaṇa says (यदाह भट्टनारायणः)—"
+              "en": "As Bhaṭṭa Nārāyaṇa says (यदाह भट्टनारायणः)—",
+              "hi": "जैसा कि भट्टनारायण ने कहा है (यदाह भट्टनारायणः)—"
             }
           ]
         },
         {
           "type": "verse",
           "text": "‘नमस्ते भवसंभ्रान्तभ्रान्तिमुद्भाव्य भिन्दते ।\nज्ञानानन्दं च निर्द्वन्द्वं देव वृत्वा विवृण्वते ॥’",
-          "en": "“Salutation to You (नमस्ते), O Lord (देव), who—after stirring up (उद्भाव्य) the delusion of those bewildered in worldly existence (भवसंभ्रान्तभ्रान्तिम्)—shatter it (भिन्दते), and who—after veiling (वृत्वा) the bliss of consciousness free from duality (निर्द्वन्द्वं ज्ञानानन्दम्)—reveal it (विवृण्वते)!”"
+          "en": "“Salutation to You (नमस्ते), O Lord (देव), who—after stirring up (उद्भाव्य) the delusion of those bewildered in worldly existence (भवसंभ्रान्तभ्रान्तिम्)—shatter it (भिन्दते), and who—after veiling (वृत्वा) the bliss of consciousness free from duality (निर्द्वन्द्वं ज्ञानानन्दम्)—reveal it (विवृण्वते)!”",
+          "hi": "“हे देव (देव)! संसार में संभ्रान्त जीवों की भ्रान्ति को (भवसंभ्रान्तभ्रान्तिम्) उद्भावित करके (उद्भाव्य) विदीर्ण करने वाले (भिन्दते), तथा द्वन्द्व-रहित ज्ञानानन्द को (निर्द्वन्द्वं ज्ञानानन्दम्) ढककर (वृत्वा) पुनः प्रकट करने वाले (विवृण्वते) आपको नमस्कार है (नमस्ते)!”"
         },
         {
           "type": "prose",
           "sentences": [
             {
               "text": "तत्रेह अनात्मानीश्वरवादिनां भ्रान्तिभेदनपूर्वकं परमार्थं विवरीष्यन् तदुद्भावनं तावत् एकादशभिः श्लोकैः करोति ‘ननु स्वलक्षणाभासम्…’ इत्यादिभिः ‘…टेन कर्तापि कल्पितः ॥’ इत्यन्तैः ।",
-              "en": "Accordingly (तत्रेह), intending to unfold the ultimate reality (परमार्थं विवरीष्यन्) after shattering the delusion of those who deny the Self and the Lord (अनात्मानीश्वरवादिनां भ्रान्तिभेदनपूर्वकम्), the author first sets forth their view (तदुद्भावनं करोति) in eleven verses (एकादशभिः श्लोकैः) beginning with “Is it not that the appearance of a unique particular…” (ननु स्वलक्षणाभासम्…) and ending with “…hence even the agent is merely imagined” (…टेन कर्तापि कल्पितः ॥)."
+              "en": "Accordingly (तत्रेह), intending to unfold the ultimate reality (परमार्थं विवरीष्यन्) after shattering the delusion of those who deny the Self and the Lord (अनात्मानीश्वरवादिनां भ्रान्तिभेदनपूर्वकम्), the author first sets forth their view (तदुद्भावनं करोति) in eleven verses (एकादशभिः श्लोकैः) beginning with “Is it not that the appearance of a unique particular…” (ननु स्वलक्षणाभासम्…) and ending with “…hence even the agent is merely imagined” (…टेन कर्तापि कल्पितः ॥).",
+              "hi": "इसी प्रसंग में (तत्रेह) अनात्मवादी और अनीश्वरवादियों की भ्रान्ति के भेदनपूर्वक (अनात्मानीश्वरवादिनां भ्रान्तिभेदनपूर्वकम्) परमार्थ को खोलने की इच्छा से (परमार्थं विवरीष्यन्), ग्रन्थकार पहले उसका उद्भावन (तदुद्भावनम्) ‘ननु स्वलक्षणाभासम्…’ से लेकर ‘…टेन कर्तापि कल्पितः ॥’ तक ग्यारह श्लोकों द्वारा (एकादशभिः श्लोकैः) करते हैं (करोति)।"
             },
             {
               "text": "तत्र श्लोकद्वयेन आत्मनो ध्रुवस्य दृश्यानुपलब्ध्या अभाव उक्तः प्रत्यक्षात्मवादिनः प्रति ।",
-              "en": "Among these (तत्र), in two verses (श्लोकद्वयेन) the non-existence of a permanent Self (ध्रुवस्य आत्मनोऽभावः) is stated through the non-apprehension of a perceptible entity (दृश्यानुपलब्ध्या), against those who hold the Self to be directly perceived (प्रत्यक्षात्मवादिनः प्रति)."
+              "en": "Among these (तत्र), in two verses (श्लोकद्वयेन) the non-existence of a permanent Self (ध्रुवस्य आत्मनोऽभावः) is stated through the non-apprehension of a perceptible entity (दृश्यानुपलब्ध्या), against those who hold the Self to be directly perceived (प्रत्यक्षात्मवादिनः प्रति).",
+              "hi": "इनमें (तत्र) दो श्लोकों द्वारा (श्लोकद्वयेन) प्रत्यक्षात्मवादियों के प्रति (प्रत्यक्षात्मवादिनः प्रति) दृश्यानुपलब्धि से (दृश्यानुपलब्ध्या) नित्य आत्मा का अभाव (ध्रुवस्य आत्मनः अभावः) कहा गया है (उक्तः)।"
             },
             {
               "text": "तत्र श्लोकत्रयेण स्मृत्यनुसंधानं संस्कारात् सिद्धम् इति अन्यथासिद्धत्वात् आत्मानुमानाय न पर्याप्तम् — इति प्रोक्तम् अनुमेयात्मवादिनः प्रति ।",
-              "en": "Then in three verses (श्लोकत्रयेन), it is argued against those who hold the Self to be inferred (अनुमेयात्मवादिनः प्रति) that since memory-synthesis (स्मृत्यनुसंधानम्) is already established from latent impressions (संस्कारात् सिद्धम्), it is otherwise accounted for (अन्यथासिद्धत्वात्) and hence insufficient to infer a Self (आत्मानुमानाय न पर्याप्तम्)."
+              "en": "Then in three verses (श्लोकत्रयेन), it is argued against those who hold the Self to be inferred (अनुमेयात्मवादिनः प्रति) that since memory-synthesis (स्मृत्यनुसंधानम्) is already established from latent impressions (संस्कारात् सिद्धम्), it is otherwise accounted for (अन्यथासिद्धत्वात्) and hence insufficient to infer a Self (आत्मानुमानाय न पर्याप्तम्).",
+              "hi": "फिर तीन श्लोकों द्वारा (श्लोकत्रयेण) अनुमेयात्मवादियों के प्रति (अनुमेयात्मवादिनः प्रति) यह कहा गया है (प्रोक्तम्) कि स्मृत्यनुसन्धान (स्मृत्यनुसंधानम्) संस्कार से ही सिद्ध है (संस्कारात् सिद्धम्), अतः अन्यथासिद्ध होने से (अन्यथासिद्धत्वात्) आत्मा के अनुमान के लिए पर्याप्त नहीं है (आत्मानुमानाय न पर्याप्तम्)।"
             },
             {
               "text": "तत्र श्लोकेन ज्ञानादिगुणैर्गुणिनि प्रतिपत्तिः — इति अनुमानं निरस्तम् ।",
-              "en": "Then in one verse (श्लोकेन), the inference (अनुमानम्) to a possessor of qualities from qualities such as knowledge (ज्ञानादिगुणैर्गुणिनि प्रतिपत्तिः) is refuted (निरस्तम्)."
+              "en": "Then in one verse (श्लोकेन), the inference (अनुमानम्) to a possessor of qualities from qualities such as knowledge (ज्ञानादिगुणैर्गुणिनि प्रतिपत्तिः) is refuted (निरस्तम्).",
+              "hi": "फिर एक श्लोक द्वारा (श्लोकेन) ज्ञान आदि गुणों से गुणी (आत्मा) की प्रतीति (ज्ञानादिगुणैर्गुणिनि प्रतिपत्तिः) रूप अनुमान (अनुमानम्) निरस्त किया गया है (निरस्तम्)।"
             },
             {
               "text": "एवम् आत्मानं निराकृत्य, ततो ज्ञानक्रियाशक्तिसंबन्धरूपमैश्वर्यं निराकर्तुं ज्ञानस्य स्वरूपमेव व्यतिरिक्तं वाद्यन्तरमते, सांख्यमते च अयुज्यमानम् — इति निरूपितं श्लोकद्वयेन ।",
-              "en": "Having thus negated the Self (आत्मानं निराकृत्य), in order to refute sovereignty consisting in the relation to powers of knowledge and action (ज्ञानक्रियाशक्तिसंबन्धरूपमैश्वर्यम्), two verses (श्लोकद्वयेन) show that the very nature of knowledge (ज्ञानस्य स्वरूपमेव) as a distinct entity is untenable both in other rival systems (वाद्यन्तरमते) and in the Sāṃkhya system (सांख्यमते)."
+              "en": "Having thus negated the Self (आत्मानं निराकृत्य), in order to refute sovereignty consisting in the relation to powers of knowledge and action (ज्ञानक्रियाशक्तिसंबन्धरूपमैश्वर्यम्), two verses (श्लोकद्वयेन) show that the very nature of knowledge (ज्ञानस्य स्वरूपमेव) as a distinct entity is untenable both in other rival systems (वाद्यन्तरमते) and in the Sāṃkhya system (सांख्यमते).",
+              "hi": "इस प्रकार आत्मा का निराकरण करके (आत्मानं निराकृत्य), उसके बाद ज्ञान-क्रियाशक्ति-सम्बन्धरूप ऐश्वर्य का निराकरण करने के लिए (ज्ञानक्रियाशक्तिसंबन्धरूपमैश्वर्यं निराकर्तुम्), दो श्लोकों द्वारा (श्लोकद्वयेन) यह निरूपित किया गया है कि व्यतिरिक्त ज्ञान का स्वरूप ही (ज्ञानस्य स्वरूपमेव व्यतिरिक्तम्) अन्य वादियों के मत में (वाद्यन्तरमते) और सांख्य मत में (सांख्यमते च) अयुक्त है (अयुज्यमानम्)।"
             },
             {
               "text": "तत एकेन क्रिया नाम न काचित् क्वचिदपि अस्ति — इति कथितम् ।",
-              "en": "Then in one verse (एकेन), it is stated that nothing called “action” exists anywhere at all (क्रिया नाम न काचित् क्वचिदपि अस्ति)."
+              "en": "Then in one verse (एकेन), it is stated that nothing called “action” exists anywhere at all (क्रिया नाम न काचित् क्वचिदपि अस्ति).",
+              "hi": "फिर एक श्लोक से (एकेन) यह कहा गया है कि ‘क्रिया’ नाम की कोई वस्तु कहीं भी नहीं है (क्रिया नाम न काचित् क्वचिदपि अस्ति)।"
             },
             {
               "text": "तत्र साधकं प्रतिक्षिप्य बाधकं च उपन्यस्यति ।",
-              "en": "There (तत्र), he rejects the establishing proof (साधकं प्रतिक्षिप्य) and presents the sublating proof (बाधकं उपन्यस्यति)."
+              "en": "There (तत्र), he rejects the establishing proof (साधकं प्रतिक्षिप्य) and presents the sublating proof (बाधकं उपन्यस्यति).",
+              "hi": "वहाँ (तत्र) वे साधक प्रमाण को खण्डित करके (साधकं प्रतिक्षिप्य) बाधक प्रमाण को भी प्रस्तुत करते हैं (बाधकं च उपन्यस्यति)।"
             },
             {
               "text": "ततः संबन्धस्य श्लोकेन नास्तित्वं प्रतिपादितं प्रमाणाभावं वदता ।",
-              "en": "Next, in one verse (श्लोकेन), the non-existence of relation (संबन्धस्य नास्तित्वम्) is demonstrated by pointing out the absence of any valid proof (प्रमाणाभावं वदता)."
+              "en": "Next, in one verse (श्लोकेन), the non-existence of relation (संबन्धस्य नास्तित्वम्) is demonstrated by pointing out the absence of any valid proof (प्रमाणाभावं वदता).",
+              "hi": "तत्पश्चात् प्रमाणाभाव कहते हुए (प्रमाणाभावं वदता) एक श्लोक द्वारा (श्लोकेन) सम्बन्ध का नास्तित्व (संबन्धस्य नास्तित्वम्) प्रतिपादित किया गया है (प्रतिपादितम्)।"
             },
             {
               "text": "श्लोकेनैव तत्र बाधकं प्रमाणमुक्त्वा, न आत्मा स्थिरो नापि ज्ञातृत्वकर्तृत्वलक्षणम् अस्य ऐश्वर्यम् — इति स्वपक्ष उपसंहृतः — इति पूर्वपक्षस्य पिण्डार्थः ।",
-              "en": "In a single verse stating the sublating proof against it (तत्र बाधकं प्रमाणमुक्त्वा), the opponent concludes his position (स्वपक्ष उपसंहृतः): there is no permanent Self (न आत्मा स्थिरः), nor any sovereignty characterized by being a knower and an agent (नापि ज्ञातृत्वकर्तृत्वलक्षणम् अस्य ऐश्वर्यम्)—such is the summary purport of the prima facie view (पूर्वपक्षस्य पिण्डार्थः)."
+              "en": "In a single verse stating the sublating proof against it (तत्र बाधकं प्रमाणमुक्त्वा), the opponent concludes his position (स्वपक्ष उपसंहृतः): there is no permanent Self (न आत्मा स्थिरः), nor any sovereignty characterized by being a knower and an agent (नापि ज्ञातृत्वकर्तृत्वलक्षणम् अस्य ऐश्वर्यम्)—such is the summary purport of the prima facie view (पूर्वपक्षस्य पिण्डार्थः).",
+              "hi": "एक ही श्लोक से उसमें बाधक प्रमाण कहकर (तत्र बाधकं प्रमाणमुक्त्वा) ‘न आत्मा स्थिर है (न आत्मा स्थिरः) और न ही ज्ञातृत्व-कर्तृत्वलक्षण इसका ऐश्वर्य है (नापि ज्ञातृत्वकर्तृत्वलक्षणम् अस्य ऐश्वर्यम्)’—इस प्रकार स्वपक्ष का उपसंहार किया गया है (स्वपक्ष उपसंहृतः)—यही पूर्वपक्ष का पिण्डार्थ है (पूर्वपक्षस्य पिण्डार्थः)।"
             }
           ]
         }
@@ -150,7 +163,8 @@
           "sentences": [
             {
               "text": "अथ ग्रन्थार्थो व्याख्यायते —",
-              "en": "Now the meaning of the treatise is explained (अथ ग्रन्थार्थो व्याख्यायते)—"
+              "en": "Now the meaning of the treatise is explained (अथ ग्रन्थार्थो व्याख्यायते)—",
+              "hi": "अब ग्रन्थार्थ की व्याख्या की जाती है (अथ ग्रन्थार्थो व्याख्यायते)—"
             }
           ]
         }
@@ -164,11 +178,13 @@
       "verses": [
         {
           "text": "ननु स्वलक्षणाभासं ज्ञानमेकं परं पुनः ।\nसाभिलापं विकल्पाख्यं बहुधा नापि तद्द्वयम् ॥ १ ॥",
-          "en": "Objection (ननु): “There is one cognition whose appearance is the unique particular (स्वलक्षणाभासं ज्ञानमेकम्), and another (परं पुनः) called conceptual thought (विकल्पाख्यम्), accompanied by verbal expression (साभिलापम्), which is manifold (बहुधा). Nor does that pair (नापि तद्द्वयम्)—” (१.२.१)"
+          "en": "Objection (ननु): “There is one cognition whose appearance is the unique particular (स्वलक्षणाभासं ज्ञानमेकम्), and another (परं पुनः) called conceptual thought (विकल्पाख्यम्), accompanied by verbal expression (साभिलापम्), which is manifold (बहुधा). Nor does that pair (नापि तद्द्वयम्)—” (१.२.१)",
+          "hi": "शङ्का (ननु)—एक ज्ञान तो स्वलक्षण के आभास वाला होता है (स्वलक्षणाभासं ज्ञानमेकम्), और दूसरा (परं पुनः) अभिलाप (शब्द) से युक्त (साभिलापम्) ‘विकल्प’ नामक (विकल्पाख्यम्) अनेक प्रकार का होता है (बहुधा); और ये दोनों (नापि तद्द्वयम्)— (१.२.१)"
         },
         {
           "text": "नित्यस्य कस्यचिद् द्रष्टुस्तस्यात्रानवभासतः ।\nअहंप्रतीतिरप्येषा शरीराद्यवसायिनी ॥ २ ॥",
-          "en": "“—belong to any permanent seer (नित्यस्य कस्यचिद् द्रष्टुः), because such a one does not shine here (तस्यात्रानवभासतः). And even this awareness ‘I’ (अहंप्रतीतिरप्येषा) simply determines the body and the like (शरीराद्यवसायिनी).” (१.२.२)"
+          "en": "“—belong to any permanent seer (नित्यस्य कस्यचिद् द्रष्टुः), because such a one does not shine here (तस्यात्रानवभासतः). And even this awareness ‘I’ (अहंप्रतीतिरप्येषा) simply determines the body and the like (शरीराद्यवसायिनी).” (१.२.२)",
+          "hi": "—किसी नित्य द्रष्टा के (नित्यस्य कस्यचिद् द्रष्टुः) नहीं होते, क्योंकि उसका यहाँ अवभास नहीं होता (तस्यात्रानवभासतः); और यह ‘अहम्’ (मैं) की प्रतीति भी (अहंप्रतीतिरप्येषा) शरीर आदि का ही अध्यवसाय करने वाली है (शरीराद्यवसायिनी)। (१.२.२)"
         }
       ],
       "vimarsini": [
@@ -177,19 +193,23 @@
           "sentences": [
             {
               "text": "‘ननु’ इति आक्षेपे; इह आत्मा संवित्स्वभावः स्थिरः इति तावदयुक्तम्, स्थिरस्य स्वप्रकाशस्य अप्रकाशनात् ।",
-              "en": "“Objection” (ननु) is used in the sense of challenge (आक्षेपे): here (इह), to claim that there is a permanent Self whose nature is consciousness (आत्मा संवित्स्वभावः स्थिरः इति) is untenable to begin with (तावदयुक्तम्), because no permanent self-luminous entity shines forth (स्थिरस्य स्वप्रकाशस्य अप्रकाशनात्)."
+              "en": "“Objection” (ननु) is used in the sense of challenge (आक्षेपे): here (इह), to claim that there is a permanent Self whose nature is consciousness (आत्मा संवित्स्वभावः स्थिरः इति) is untenable to begin with (तावदयुक्तम्), because no permanent self-luminous entity shines forth (स्थिरस्य स्वप्रकाशस्य अप्रकाशनात्).",
+              "hi": "‘ननु’ शब्द आक्षेप के अर्थ में है (आक्षेपे)—यहाँ संवित्स्वभाव स्थिर आत्मा की सत्ता (आत्मा संवित्स्वभावः स्थिरः इति) तो पहले ही अयुक्त है (तावदयुक्तम्), क्योंकि स्थिर स्वप्रकाश का कहीं प्रकाशन नहीं होता (स्थिरस्य स्वप्रकाशस्य अप्रकाशनात्)।"
             },
             {
               "text": "तथा हि — घटप्रकाशो घटविकल्पो घटप्रत्यभिज्ञा घटस्मृतिः घटोत्प्रेक्षा — इत्यादिरूपेण ज्ञानान्येव प्रकाशन्ते भिन्नकालानि भिन्नविषयाणि भिन्नाकाराणि च ।",
-              "en": "Indeed (तथा हि), only cognitions shine forth (ज्ञानान्येव प्रकाशन्ते)—in the form of direct perception of a pot (घटप्रकाशः), conceptual thought of a pot (घटविकल्पः), recognition of a pot (घटप्रत्यभिज्ञा), memory of a pot (घटस्मृतिः), conjecture of a pot (घटोत्प्रेक्षा), and so forth—differing in time (भिन्नकालानि), differing in object (भिन्नविषयाणि), and differing in form (भिन्नाकाराणि)."
+              "en": "Indeed (तथा हि), only cognitions shine forth (ज्ञानान्येव प्रकाशन्ते)—in the form of direct perception of a pot (घटप्रकाशः), conceptual thought of a pot (घटविकल्पः), recognition of a pot (घटप्रत्यभिज्ञा), memory of a pot (घटस्मृतिः), conjecture of a pot (घटोत्प्रेक्षा), and so forth—differing in time (भिन्नकालानि), differing in object (भिन्नविषयाणि), and differing in form (भिन्नाकाराणि).",
+              "hi": "क्योंकि (तथा हि) घटप्रकाश (घटप्रकाशः), घटविकल्प (घटविकल्पः), घटप्रत्यभिज्ञा (घटप्रत्यभिज्ञा), घटस्मृति (घटस्मृतिः), घटोत्प्रेक्षा (घटोत्प्रेक्षा)—इत्यादि रूप से भिन्न-भिन्न काल (भिन्नकालानि), भिन्न-भिन्न विषय (भिन्नविषयाणि) और भिन्न-भिन्न आकार वाले (भिन्नाकाराणि) केवल ज्ञान ही प्रकाशित होते हैं (ज्ञानान्येव प्रकाशन्ते)।"
             },
             {
               "text": "तत्र नीलस्य प्रकाशः ‘स्वलक्षणाभासं ज्ञानम्’ स्वम् अन्याननुयायि स्वरूपसंकोचभाजि, ‘लक्षणम्’ देशकालाकाररूपं यस्य तस्य ‘आभासः’ प्रकाशनम् अन्तर्मुखं यस्मिन् बहिर्मुखीनस्वरूपधारिणि ज्ञाने तत् अविकल्पकम् विषयभेदेऽपि एकजातीयम्, स्वरूपवैचित्र्येऽपि कारणाभावात् ।",
-              "en": "Among these (तत्र), the illumination of blue (नीलस्य प्रकाशः) is “the cognition whose appearance is the unique particular” (स्वलक्षणाभासं ज्ञानम्): that cognition—bearing an outward-facing form (बहिर्मुखीनस्वरूपधारिणि ज्ञाने)—in which there shines inward (अन्तर्मुखं प्रकाशनम्) the appearance (आभासः) of that whose defining character (लक्षणम्) is place, time, and form (देशकालाकाररूपम्) resting in a contracted own-nature that shares nothing with anything else (अन्याननुयायि स्वरूपसंकोचभाजि स्वम्). That non-conceptual cognition (तत् अविकल्पकम्) is of a single kind even amid differences of object (विषयभेदेऽपि एकजातीयम्), because there is no cause for variety within its own nature (स्वरूपवैचित्र्येऽपि कारणाभावात्)."
+              "en": "Among these (तत्र), the illumination of blue (नीलस्य प्रकाशः) is “the cognition whose appearance is the unique particular” (स्वलक्षणाभासं ज्ञानम्): that cognition—bearing an outward-facing form (बहिर्मुखीनस्वरूपधारिणि ज्ञाने)—in which there shines inward (अन्तर्मुखं प्रकाशनम्) the appearance (आभासः) of that whose defining character (लक्षणम्) is place, time, and form (देशकालाकाररूपम्) resting in a contracted own-nature that shares nothing with anything else (अन्याननुयायि स्वरूपसंकोचभाजि स्वम्). That non-conceptual cognition (तत् अविकल्पकम्) is of a single kind even amid differences of object (विषयभेदेऽपि एकजातीयम्), because there is no cause for variety within its own nature (स्वरूपवैचित्र्येऽपि कारणाभावात्).",
+              "hi": "इनमें (तत्र) नील का प्रकाश (नीलस्य प्रकाशः) ‘स्वलक्षणाभास ज्ञान’ है (स्वलक्षणाभासं ज्ञानम्)—जिस बहिर्मुखीन स्वरूप वाले ज्ञान में (बहिर्मुखीनस्वरूपधारिणि ज्ञाने) अन्यत्र अनुगत न होने वाले, स्वरूप-संकोच से युक्त ‘स्व’ (अन्याननुयायि स्वरूपसंकोचभाजि स्वम्) तथा देश-काल-आकाररूप ‘लक्षण’ (देशकालाकाररूपं लक्षणम्) वाले पदार्थ का अन्तर्मुख प्रकाशन ‘आभास’ (अन्तर्मुखं प्रकाशनम् आभासः) होता है। वह अविकल्पक ज्ञान (तत् अविकल्पकम्) विषय-भेद होने पर भी (विषयभेदेऽपि) एक ही जाति का होता है (एकजातीयम्), क्योंकि उसके स्वरूप में वैचित्र्य का कोई कारण नहीं है (स्वरूपवैचित्र्येऽपि कारणाभावात्)।"
             },
             {
               "text": "विकल्पे हि वैचित्र्यकारणम् अभिलापः, स च अत्र नास्ति; न हि अभिलापो नीलस्य धर्मः, न च चक्षुर्ग्राह्यः, ततोऽसौ प्राच्यः स्मर्तव्यः, अप्रबुद्धे च संस्कारे न स्मृतिः, तत्प्रबोधश्च वस्तुदर्शनोत्थितः इति वस्तुदर्शनसमयेऽभिलापस्मृतिर्नास्ति ।",
-              "en": "For in conceptual thought (विकल्पे हि), the cause of variety (वैचित्र्यकारणम्) is verbal expression (अभिलापः), and that is absent here (स च अत्र नास्ति): verbal expression is neither a property of blue (न हि अभिलापो नीलस्य धर्मः) nor grasped by the eye (न च चक्षुर्ग्राह्यः); therefore it must be recalled from earlier convention (ततोऽसौ प्राच्यः स्मर्तव्यः). And without an awakened latent impression there is no memory (अप्रबुद्धे च संस्कारे न स्मृतिः), while its awakening arises from perceiving the object (तत्प्रबोधश्च वस्तुदर्शनोत्थितः); hence at the moment of perceiving the object there is no memory of verbal expression (वस्तुदर्शनसमयेऽभिलापस्मृतिर्नास्ति)."
+              "en": "For in conceptual thought (विकल्पे हि), the cause of variety (वैचित्र्यकारणम्) is verbal expression (अभिलापः), and that is absent here (स च अत्र नास्ति): verbal expression is neither a property of blue (न हि अभिलापो नीलस्य धर्मः) nor grasped by the eye (न च चक्षुर्ग्राह्यः); therefore it must be recalled from earlier convention (ततोऽसौ प्राच्यः स्मर्तव्यः). And without an awakened latent impression there is no memory (अप्रबुद्धे च संस्कारे न स्मृतिः), while its awakening arises from perceiving the object (तत्प्रबोधश्च वस्तुदर्शनोत्थितः); hence at the moment of perceiving the object there is no memory of verbal expression (वस्तुदर्शनसमयेऽभिलापस्मृतिर्नास्ति).",
+              "hi": "क्योंकि विकल्प में (विकल्पे हि) वैचित्र्य का कारण अभिलाप (शब्द) है (वैचित्र्यकारणम् अभिलापः), और वह यहाँ नहीं है (स च अत्र नास्ति)—न अभिलाप नील का धर्म है (न हि अभिलापो नीलस्य धर्मः) और न नेत्र से ग्राह्य है (न च चक्षुर्ग्राह्यः); अतः उसे पूर्वकालीन संकेत से स्मरण करना पड़ता है (ततोऽसौ प्राच्यः स्मर्तव्यः)। संस्कार के प्रबुद्ध न होने पर स्मृति नहीं होती (अप्रबुद्धे च संस्कारे न स्मृतिः), और उसका प्रबोध वस्तु-दर्शन से उत्पन्न होता है (तत्प्रबोधश्च वस्तुदर्शनोत्थितः)—इसलिए वस्तु-दर्शन के समय अभिलाप-स्मृति नहीं होती (वस्तुदर्शनसमयेऽभिलापस्मृतिर्नास्ति)।"
             }
           ]
         },
@@ -198,27 +218,33 @@
           "sentences": [
             {
               "text": "ततः ‘परं’ विकल्पकं ज्ञानम्, सर्वस्य विकल्पस्य साक्षात् पारम्पर्येण वा निर्विकल्पकमूलत्वात् ।",
-              "en": "Thereafter (ततः) arises “the other” (परम्), conceptual cognition (विकल्पकं ज्ञानम्), because every conceptual thought is rooted in non-conceptual perception either directly or indirectly (साक्षात् पारम्पर्येण वा निर्विकल्पकमूलत्वात्)."
+              "en": "Thereafter (ततः) arises “the other” (परम्), conceptual cognition (विकल्पकं ज्ञानम्), because every conceptual thought is rooted in non-conceptual perception either directly or indirectly (साक्षात् पारम्पर्येण वा निर्विकल्पकमूलत्वात्).",
+              "hi": "उसके अनन्तर (ततः) ‘दूसरा’ विकल्पक ज्ञान होता है (परं विकल्पकं ज्ञानम्), क्योंकि हर विकल्प (सर्वस्य विकल्पस्य) साक्षात् या परम्परा से (साक्षात् पारम्पर्येण वा) निर्विकल्पक-मूल वाला होता है (निर्विकल्पकमूलत्वात्)।"
             },
             {
               "text": "‘परम्’ इति च अन्यरूपं सामान्यलक्षणं तस्य विषयः, स्वलक्षणेऽतिसंकोचिनि विततविकल्पसाध्यस्य वृद्धव्यावहारिकस्य, औपदेशिकस्य वा संकेतस्य कर्तुम् अशक्यत्वात्, कृतस्यापि वैयर्थ्यात्, तेन हि अननुयायिना न पुनर्व्यवहारः ।",
-              "en": "“Other” (परम्) means of a different nature: its object is the universal (सामान्यलक्षणं तस्य विषयः), because with respect to an utterly contracted unique particular (स्वलक्षणेऽतिसंकोचिनि) it is impossible to establish a linguistic convention—whether through the usage of elders (वृद्धव्यावहारिकस्य) or explicit instruction (औपदेशिकस्य वा)—which requires broad conceptual thought (विततविकल्पसाध्यस्य). Even if made, it would be futile (कृतस्यापि वैयर्थ्यात्), because that non-recurring unique particular allows no subsequent conventional usage (तेन हि अननुयायिना न पुनर्व्यवहारः)."
+              "en": "“Other” (परम्) means of a different nature: its object is the universal (सामान्यलक्षणं तस्य विषयः), because with respect to an utterly contracted unique particular (स्वलक्षणेऽतिसंकोचिनि) it is impossible to establish a linguistic convention—whether through the usage of elders (वृद्धव्यावहारिकस्य) or explicit instruction (औपदेशिकस्य वा)—which requires broad conceptual thought (विततविकल्पसाध्यस्य). Even if made, it would be futile (कृतस्यापि वैयर्थ्यात्), because that non-recurring unique particular allows no subsequent conventional usage (तेन हि अननुयायिना न पुनर्व्यवहारः).",
+              "hi": "‘परम्’ (परम्) अर्थात् भिन्न रूप वाला—उसका विषय सामान्यलक्षण है (सामान्यलक्षणं तस्य विषयः), क्योंकि अतिसंकोचयुक्त स्वलक्षण में (स्वलक्षणेऽतिसंकोचिनि) विस्तृत विकल्प से साध्य वृद्धव्यावहारिक (वृद्धव्यावहारिकस्य) या औपदेशिक (औपदेशिकस्य वा) संकेत का कर पाना असम्भव है (कर्तुम् अशक्यत्वात्); और कर भी लिया जाए तो व्यर्थ है (कृतस्यापि वैयर्थ्यात्), क्योंकि उस अननुयायी (पुनः न मिलने वाले) से दुबारा व्यवहार नहीं हो सकता (तेन हि अननुयायिना न पुनर्व्यवहारः)।"
             },
             {
               "text": "तच्च बहुभेदम्, यतस्तत् अभिलापेन संजल्पात्मना शब्दनरूपेण सह वर्तते ।",
-              "en": "And that conceptual cognition is manifold (तच्च बहुभेदम्), because it exists together with verbal expression (अभिलापेन सह वर्तते), whose nature is inner verbalization (संजल्पात्मना शब्दनरूपेण)."
+              "en": "And that conceptual cognition is manifold (तच्च बहुभेदम्), because it exists together with verbal expression (अभिलापेन सह वर्तते), whose nature is inner verbalization (संजल्पात्मना शब्दनरूपेण).",
+              "hi": "और वह बहुभेद वाला है (तच्च बहुभेदम्), क्योंकि वह संजल्परूप शब्दन-स्वभाव अभिलाप के साथ रहता है (अभिलापेन संजल्पात्मना शब्दनरूपेण सह वर्तते)।"
             },
             {
               "text": "शब्दनं च इदम् — इति, तत् — इति, तदिदम् — इति, भवेदिदम् — इति, इदं वा इदम् — इत्यादि बहुधा भिद्यते ।",
-              "en": "And that verbalization (शब्दनं च) divides manifoldly as “this” (इदम्), “that” (तत्), “this is that” (तदिदम्), “this might be” (भवेदिदम्), “is it this or that?” (इदं वा इदम्), and so on (इत्यादि बहुधा भिद्यते)."
+              "en": "And that verbalization (शब्दनं च) divides manifoldly as “this” (इदम्), “that” (तत्), “this is that” (तदिदम्), “this might be” (भवेदिदम्), “is it this or that?” (इदं वा इदम्), and so on (इत्यादि बहुधा भिद्यते).",
+              "hi": "और वह शब्दन (शब्दनं च) ‘यह’ (इदम्), ‘वह’ (तत्), ‘यह वही है’ (तदिदम्), ‘यह हो सकता है’ (भवेदिदम्), ‘यह है या वह?’ (इदं वा इदम्)—इत्यादि अनेक प्रकार से बँटता है (बहुधा भिद्यते)।"
             },
             {
               "text": "तच्च न विषयपक्षे वर्तते, अपि तु तस्य विकल्पस्य स्वरूपमेव विचित्रीकुर्वत् प्रतिभाति इति विकल्पो बहुभेदः ।",
-              "en": "And that does not reside on the side of the object (न विषयपक्षे वर्तते), but rather shines as diversifying the very nature of that conceptual thought itself (विकल्पस्य स्वरूपमेव विचित्रीकुर्वत् प्रतिभाति)—hence conceptual thought is manifold (विकल्पो बहुभेदः)."
+              "en": "And that does not reside on the side of the object (न विषयपक्षे वर्तते), but rather shines as diversifying the very nature of that conceptual thought itself (विकल्पस्य स्वरूपमेव विचित्रीकुर्वत् प्रतिभाति)—hence conceptual thought is manifold (विकल्पो बहुभेदः).",
+              "hi": "और वह विषय के पक्ष में नहीं रहता (न विषयपक्षे वर्तते), बल्कि उसी विकल्प के स्वरूप को विचित्र करता हुआ भासता है (विकल्पस्य स्वरूपमेव विचित्रीकुर्वत् प्रतिभाति)—इसलिए विकल्प बहुभेद वाला है (विकल्पो बहुभेदः)।"
             },
             {
               "text": "एवम् अनुभवविकल्पपरम्परा तावत् स्वप्रकाशत्वेन भाति ।",
-              "en": "Thus (एवम्), the sequence of direct experience and conceptual thought (अनुभवविकल्पपरम्परा) shines forth as self-luminous (स्वप्रकाशत्वेन भाति)."
+              "en": "Thus (एवम्), the sequence of direct experience and conceptual thought (अनुभवविकल्पपरम्परा) shines forth as self-luminous (स्वप्रकाशत्वेन भाति).",
+              "hi": "इस प्रकार (एवम्) अनुभव और विकल्प की परम्परा (अनुभवविकल्पपरम्परा) स्वप्रकाश के रूप में भासती है (स्वप्रकाशत्वेन भाति)।"
             }
           ]
         },
@@ -227,55 +253,68 @@
           "sentences": [
             {
               "text": "स्यादेतत्, यल्लग्नासौ परम्परा सोऽपि आभाति — इति; तन्न, यतो द्वयमपि एतद् अविकल्पेतररूपं न अन्यस्य ‘कस्यचित्’ एतदतिरिक्तस्य द्रष्टुः अनुभवितुः संबन्धि, दृश्यस्य तु भवतु बाह्यार्थवादे ।",
-              "en": "It may be said (स्यादेतत्): “That to which this sequence clings also shines forth!” That is wrong (तन्न): for this entire pair—both non-conceptual and conceptual (द्वयमपि एतद् अविकल्पेतररूपम्)—does not belong to “any” other seer or experiencer distinct from it (एतदतिरिक्तस्य द्रष्टुः अनुभवितुः न संबन्धि)—though in the external-object doctrine it may belong to the visible body (दृश्यस्य तु भवतु बाह्यार्थवादे)."
+              "en": "It may be said (स्यादेतत्): “That to which this sequence clings also shines forth!” That is wrong (तन्न): for this entire pair—both non-conceptual and conceptual (द्वयमपि एतद् अविकल्पेतररूपम्)—does not belong to “any” other seer or experiencer distinct from it (एतदतिरिक्तस्य द्रष्टुः अनुभवितुः न संबन्धि)—though in the external-object doctrine it may belong to the visible body (दृश्यस्य तु भवतु बाह्यार्थवादे).",
+              "hi": "यदि कहें (स्यादेतत्)—जिस पर यह परम्परा टिकी है वह भी भासता है (यल्लग्नासौ परम्परा सोऽपि आभाति)—तो यह ठीक नहीं (तन्न), क्योंकि अविकल्प और सविकल्प दोनों ही (द्वयमपि एतद् अविकल्पेतररूपम्) इससे अतिरिक्त किसी अन्य द्रष्टा या अनुभवकर्ता के सम्बन्धी नहीं हैं (एतदतिरिक्तस्य द्रष्टुः अनुभवितुः न संबन्धि)—बाह्यार्थवाद में दृश्य देह के भले ही हों (दृश्यस्य तु भवतु बाह्यार्थवादे)।"
             },
             {
               "text": "अत्र हेतुः — यतः ‘तस्य’ द्रष्टुः, अत एव संवित्स्वभावतोपगमात् स्वप्रकाशतायोग्यत्वात् आपन्नोपलब्धिलक्षणप्राप्तेः, ‘अत्र’ एतद्बोधद्वयमध्ये नास्ति अवभासः ।",
-              "en": "The reason for this is (अत्र हेतुः): because “that” seer (तस्य द्रष्टुः)—precisely from being admitted to have the nature of consciousness (संवित्स्वभावतोपगमात्) and thus fit for self-luminosity (स्वप्रकाशतायोग्यत्वात्)—fulfills all conditions of perceptibility (आपन्नोपलब्धिलक्षणप्राप्तेः), yet “here” within this pair of cognitions (एतद्बोधद्वयमध्ये) there is no manifestation of him (नास्ति अवभासः)."
+              "en": "The reason for this is (अत्र हेतुः): because “that” seer (तस्य द्रष्टुः)—precisely from being admitted to have the nature of consciousness (संवित्स्वभावतोपगमात्) and thus fit for self-luminosity (स्वप्रकाशतायोग्यत्वात्)—fulfills all conditions of perceptibility (आपन्नोपलब्धिलक्षणप्राप्तेः), yet “here” within this pair of cognitions (एतद्बोधद्वयमध्ये) there is no manifestation of him (नास्ति अवभासः).",
+              "hi": "इसमें हेतु यह है (अत्र हेतुः)—उस द्रष्टा के (तस्य द्रष्टुः) संवित्स्वभाव स्वीकार किए जाने से स्वप्रकाशता की योग्यता होने के कारण (संवित्स्वभावतोपगमात् स्वप्रकाशतायोग्यत्वात्) उपलब्धि-लक्षण की प्राप्ति रहते हुए भी (आपन्नोपलब्धिलक्षणप्राप्तेः), इस बोध-द्वय के मध्य (अत्र एतद्बोधद्वयमध्ये) उसका अवभास नहीं होता (नास्ति अवभासः)।"
             },
             {
               "text": "ननु अस्त्येव अवभासः — इति असिद्धा दृश्यानुपलब्धिः ।",
-              "en": "Objection (ननु): “There certainly is a manifestation of him (अस्त्येव अवभासः), so the non-apprehension of a perceptible entity is unestablished (असिद्धा दृश्यानुपलब्धिः)!"
+              "en": "Objection (ननु): “There certainly is a manifestation of him (अस्त्येव अवभासः), so the non-apprehension of a perceptible entity is unestablished (असिद्धा दृश्यानुपलब्धिः)!",
+              "hi": "शङ्का (ननु)—उसका अवभास होता ही है (अस्त्येव अवभासः), अतः दृश्यानुपलब्धि असिद्ध है (असिद्धा दृश्यानुपलब्धिः)।"
             },
             {
               "text": "तथा हि — अहं वेद्मि, निश्चिनोमि, स्मरामि इदम् — इति विदादिप्रकृत्यर्थरूपात् ज्ञानस्मृत्यादेः इदम् — इति च कर्मरूपात् विषयात् अतिरिक्तमेव अहम् — इति अनुयायिनि प्रकाशे अनुयायिरूपं भाति ।",
-              "en": "Indeed (तथा हि), in ‘I know, I ascertain, I remember this’ (अहं वेद्मि, निश्चिनोमि, स्मरामि इदम्), the ‘I’ (अहम्) shines as a persistent form within persistent luminosity (अनुयायिनि प्रकाशे अनुयायिरूपं भाति), quite distinct from knowledge, memory, and the like denoted by the verbal roots (विदादिप्रकृत्यर्थरूपात् ज्ञानस्मृत्यादेः) and from the object ‘this’ denoted by the accusative (कर्मरूपात् विषयात्).”"
+              "en": "Indeed (तथा हि), in ‘I know, I ascertain, I remember this’ (अहं वेद्मि, निश्चिनोमि, स्मरामि इदम्), the ‘I’ (अहम्) shines as a persistent form within persistent luminosity (अनुयायिनि प्रकाशे अनुयायिरूपं भाति), quite distinct from knowledge, memory, and the like denoted by the verbal roots (विदादिप्रकृत्यर्थरूपात् ज्ञानस्मृत्यादेः) and from the object ‘this’ denoted by the accusative (कर्मरूपात् विषयात्).”",
+              "hi": "क्योंकि (तथा हि) ‘मैं जानता हूँ, निश्चय करता हूँ, इसे स्मरण करता हूँ’ (अहं वेद्मि, निश्चिनोमि, स्मरामि इदम्)—इनमें धातु-अर्थरूप ज्ञान-स्मृति आदि (विदादिप्रकृत्यर्थरूपात् ज्ञानस्मृत्यादेः) तथा कर्मरूप ‘इदम्’ विषय से अतिरिक्त ही (कर्मरूपात् विषयात् अतिरिक्तमेव) ‘अहम्’ रूप अनुयायी प्रकाश में अनुयायी रूप से भासता है (अनुयायिनि प्रकाशे अनुयायिरूपं भाति)।"
             },
             {
               "text": "क एवमाह भाति — इति ?",
-              "en": "Who says it shines (क एवमाह भाति)?"
+              "en": "Who says it shines (क एवमाह भाति)?",
+              "hi": "भला कौन कहता है कि वह भासता है (क एवमाह भाति इति)?"
             },
             {
               "text": "भानं हि अविकल्पकम्, अहम् — इति शब्दानुविद्धो विकल्पप्रत्ययः ।",
-              "en": "For shining is non-conceptual (भानं हि अविकल्पकम्), whereas “I” is a conceptual idea interwoven with words (शब्दानुविद्धो विकल्पप्रत्ययः)!"
+              "en": "For shining is non-conceptual (भानं हि अविकल्पकम्), whereas “I” is a conceptual idea interwoven with words (शब्दानुविद्धो विकल्पप्रत्ययः)!",
+              "hi": "भान (प्रत्यक्ष प्रकाश) तो अविकल्पक होता है (भानं हि अविकल्पकम्), जबकि ‘अहम्’ शब्द से विद्ध विकल्प-प्रत्यय है (अहम् इति शब्दानुविद्धो विकल्पप्रत्ययः)!"
             },
             {
               "text": "ननु तथापि किम् अनेन विकल्प्यते, शरीरसन्तानो वा कृशोऽहम् — इत्यादिप्रत्ययात्, ज्ञानसन्तानो वा सुख्यहम् — इति प्रतीतेः ?",
-              "en": "Even so, what is determined conceptually by it (किम् अनेन विकल्प्यते)—either the continuum of the body (शरीरसन्तानः), from cognitions such as “I am thin” (कृशोऽहम्), or the continuum of cognitions (ज्ञानसन्तानः), from perceptions such as “I am happy” (सुख्यहम्)?"
+              "en": "Even so, what is determined conceptually by it (किम् अनेन विकल्प्यते)—either the continuum of the body (शरीरसन्तानः), from cognitions such as “I am thin” (कृशोऽहम्), or the continuum of cognitions (ज्ञानसन्तानः), from perceptions such as “I am happy” (सुख्यहम्)?",
+              "hi": "शङ्का—फिर भी इसके द्वारा क्या विकल्पित होता है (किम् अनेन विकल्प्यते)? ‘मैं कृश हूँ’ (कृशोऽहम्) आदि प्रतीति से शरीर-सन्तान (शरीरसन्तानः), अथवा ‘मैं सुखी हूँ’ (सुख्यहम्) प्रतीति से ज्ञान-सन्तान (ज्ञानसन्तानः)?"
             },
             {
               "text": "मत्वर्थीयश्च सन्तानमेव स्पृशति नातिरिक्तम् ।",
-              "en": "And the possessive suffix (मत्वर्थीयश्च) touches only the continuum, nothing beyond it (सन्तानमेव स्पृशति नातिरिक्तम्)."
+              "en": "And the possessive suffix (मत्वर्थीयश्च) touches only the continuum, nothing beyond it (सन्तानमेव स्पृशति नातिरिक्तम्).",
+              "hi": "और मत्वर्थीय प्रत्यय भी (मत्वर्थीयश्च) केवल सन्तान को ही छूता है, अतिरिक्त को नहीं (सन्तानमेव स्पृशति नातिरिक्तम्)।"
             },
             {
               "text": "तदेतदुक्तम् — ‘अहंप्रतीतिरपि’ शरीरम्, आदिग्रहणात् ज्ञानम्, अवस्यति, संतानरूपतया विकल्पयति अवश्यम्; सदृशापरापरभावभेदग्रहणसामर्थ्यवासनाविष्टत्वात् — इति ।",
-              "en": "Hence it is stated (तदेतदुक्तम्): “even the awareness ‘I’” (अहंप्रतीतिरपि) necessarily determines—i.e., conceptualizes as a continuum (संतानरूपतया विकल्पयति अवश्यम्)—the body (शरीरम्) and, by “and the like” (आदिग्रहणात्), cognition (ज्ञानम्), because it is permeated by latent impressions formed by grasping similar successive discrete entities (सदृशापरापरभावभेदग्रहणसामर्थ्यवासनाविष्टत्वात्)."
+              "en": "Hence it is stated (तदेतदुक्तम्): “even the awareness ‘I’” (अहंप्रतीतिरपि) necessarily determines—i.e., conceptualizes as a continuum (संतानरूपतया विकल्पयति अवश्यम्)—the body (शरीरम्) and, by “and the like” (आदिग्रहणात्), cognition (ज्ञानम्), because it is permeated by latent impressions formed by grasping similar successive discrete entities (सदृशापरापरभावभेदग्रहणसामर्थ्यवासनाविष्टत्वात्).",
+              "hi": "यही कहा गया है (तदेतदुक्तम्)—‘यह अहंप्रतीति भी’ (अहंप्रतीतिरपि) शरीर तथा ‘आदि’ ग्रहण से ज्ञान का (शरीरम् आदिग्रहणात् ज्ञानम्) अवश्य ही सन्तानरूप से विकल्पन/अध्यवसाय करती है (संतानरूपतया विकल्पयति अवश्यम्), क्योंकि वह सदृश उत्तरोत्तर भावभेदों के ग्रहण के सामर्थ्य से बनी वासना से आविष्ट है (सदृशापरापरभावभेदग्रहणसामर्थ्यवासनाविष्टत्वात्)।"
             },
             {
               "text": "‘एषा’ इति न अस्माभिर्निह्नुता, ‘साभिलापं विकल्पाख्यम्’ इत्यनेन संगृहीतत्वात् ।",
-              "en": "By “this” (एषा), we do not deny it (न अस्माभिर्निह्नुता), since it is already included under “called conceptual thought, accompanied by verbal expression” (साभिलापं विकल्पाख्यम्)."
+              "en": "By “this” (एषा), we do not deny it (न अस्माभिर्निह्नुता), since it is already included under “called conceptual thought, accompanied by verbal expression” (साभिलापं विकल्पाख्यम्).",
+              "hi": "‘एषा’ कहकर (एषा इति) हमने उसे अस्वीकार नहीं किया (न अस्माभिर्निह्नुता), क्योंकि ‘साभिलापं विकल्पाख्यम्’ में ही उसका संग्रह हो चुका है (साभिलापं विकल्पाख्यम् इत्यनेन संगृहीतत्वात्)।"
             },
             {
               "text": "एतदुक्तं भवति — अहंप्रतीतिरेव तावत् न आत्मा, तस्या अपि विकल्परूपत्वात् अस्थैर्याच्च ।",
-              "en": "The point is this (एतदुक्तं भवति): first of all, the awareness “I” itself is not the Self (अहंप्रतीतिरेव न आत्मा), because it too is conceptual in nature (विकल्परूपत्वात्) and impermanent (अस्थैर्याच्च)."
+              "en": "The point is this (एतदुक्तं भवति): first of all, the awareness “I” itself is not the Self (अहंप्रतीतिरेव न आत्मा), because it too is conceptual in nature (विकल्परूपत्वात्) and impermanent (अस्थैर्याच्च).",
+              "hi": "तात्पर्य यह है (एतदुक्तं भवति)—पहले तो अहंप्रतीति ही आत्मा नहीं है (अहंप्रतीतिरेव तावत् न आत्मा), क्योंकि वह भी विकल्परूप और अस्थिर है (विकल्परूपत्वात् अस्थैर्याच्च)।"
             },
             {
               "text": "एतत्प्रतीतिप्रत्ययोऽपि नास्ति अन्यः शरीरादेः, भवन्नपि वा वेद्यपक्षपतितः स्यात् — इति तथापि संवित्संवेद्यव्यतिरिक्तस्य आत्मनो न सिद्धिः — इत्येतत् अपिशब्देन द्योतितम् ।",
-              "en": "Nor is there any other cognition of this awareness distinct from the body and the like (एतत्प्रतीतिप्रत्ययोऽपि नास्ति अन्यः शरीरादेः); and even if there were, it would fall on the side of the known object (वेद्यपक्षपतितः स्यात्). Thus even so, no Self distinct from cognition and the cognized is established (संवित्संवेद्यव्यतिरिक्तस्य आत्मनो न सिद्धिः)—that is indicated by the word “even” (अपि)."
+              "en": "Nor is there any other cognition of this awareness distinct from the body and the like (एतत्प्रतीतिप्रत्ययोऽपि नास्ति अन्यः शरीरादेः); and even if there were, it would fall on the side of the known object (वेद्यपक्षपतितः स्यात्). Thus even so, no Self distinct from cognition and the cognized is established (संवित्संवेद्यव्यतिरिक्तस्य आत्मनो न सिद्धिः)—that is indicated by the word “even” (अपि).",
+              "hi": "इस प्रतीति का कोई शरीर आदि से भिन्न अन्य प्रत्यय भी नहीं है (एतत्प्रतीतिप्रत्ययोऽपि नास्ति अन्यः शरीरादेः); और यदि हो भी तो वह वेद्य के पक्ष में जा गिरेगा (भवन्नपि वा वेद्यपक्षपतितः स्यात्)। इस प्रकार फिर भी संवित् और संवेद्य से अतिरिक्त आत्मा सिद्ध नहीं होता (संवित्संवेद्यव्यतिरिक्तस्य आत्मनो न सिद्धिः)—यही ‘अपि’ शब्द से द्योतित है (अपिशब्देन द्योतितम्)।"
             },
             {
               "text": "एवं नास्ति आत्मा संवित्संवेद्यव्यतिरिक्तो दृश्यस्य तस्यानुपलब्धेः — इति ॥ १२ ॥",
-              "en": "Thus there is no Self distinct from cognition and the cognized (एवं नास्ति आत्मा संवित्संवेद्यव्यतिरिक्तः), because that perceptible entity is not apprehended (दृश्यस्य तस्यानुपलब्धेः). (१.२.१–२)"
+              "en": "Thus there is no Self distinct from cognition and the cognized (एवं नास्ति आत्मा संवित्संवेद्यव्यतिरिक्तः), because that perceptible entity is not apprehended (दृश्यस्य तस्यानुपलब्धेः). (१.२.१–२)",
+              "hi": "इस प्रकार (एवम्) संवित् और संवेद्य से अतिरिक्त कोई आत्मा नहीं है (नास्ति आत्मा संवित्संवेद्यव्यतिरिक्तः), क्योंकि उस दृश्य की अनुपलब्धि है (दृश्यस्य तस्यानुपलब्धेः)। (१.२.१–२)"
             }
           ]
         }
@@ -336,7 +375,8 @@
           "sentences": [
             {
               "text": "अत्र आत्मवाद्यनुमानमुत्थापयति —",
-              "en": "Here the proponent of the Self raises an inference (अत्र आत्मवाद्यनुमानमुत्थापयति)—"
+              "en": "Here the proponent of the Self raises an inference (अत्र आत्मवाद्यनुमानमुत्थापयति)—",
+              "hi": "यहाँ आत्मवादी अनुमान उठाते हैं (अत्र आत्मवाद्यनुमानमुत्थापयति)—"
             }
           ]
         }
@@ -350,7 +390,8 @@
       "verses": [
         {
           "text": "अथानुभवविध्वंसे स्मृतिस्तदनुरोधिनी ।\nकथं भवेन्न नित्यः स्यादात्मा यद्यनुभावकः ॥ ३ ॥",
-          "en": "“Now, when direct experience has perished (अथानुभवविध्वंसे), how could a memory conforming to it arise (स्मृतिस्तदनुरोधिनी कथं भवेत्), if there were no permanent Self who is the experiencer (न नित्यः स्यादात्मा यद्यनुभावकः)?” (१.२.३)"
+          "en": "“Now, when direct experience has perished (अथानुभवविध्वंसे), how could a memory conforming to it arise (स्मृतिस्तदनुरोधिनी कथं भवेत्), if there were no permanent Self who is the experiencer (न नित्यः स्यादात्मा यद्यनुभावकः)?” (१.२.३)",
+          "hi": "अब प्रत्यक्ष अनुभव के नष्ट हो जाने पर (अथानुभवविध्वंसे), उसके अनुरूप होने वाली स्मृति (स्मृतिस्तदनुरोधिनी) भला कैसे हो सकती है (कथं भवेत्), यदि नित्य अनुभवकर्ता आत्मा न हो (न नित्यः स्यादात्मा यद्यनुभावकः)? (१.२.३)"
         }
       ],
       "vimarsini": [
@@ -359,35 +400,43 @@
           "sentences": [
             {
               "text": "इह स्मृतिकाले सुस्मूर्षितोऽर्थो भवतु, ध्वंसतां वा — इति किन्तेन, अनुभवस्तावत् ध्वस्तः — इत्यत्र सर्वस्य अविवादः, तमेव च अनुरुन्धाना स्मृतिर्जायते ।",
-              "en": "Here (इह), whether at the time of memory the object desired to be recalled still exists or has perished (सुस्मूर्षितोऽर्थो भवतु ध्वंसतां वा), what does that matter (किन्तेन)? That the direct experience has perished (अनुभवस्तावत् ध्वस्तः) is undisputed by all (सर्वस्य अविवादः), and memory arises conforming precisely to it (तमेव अनुरुन्धाना स्मृतिर्जायते)."
+              "en": "Here (इह), whether at the time of memory the object desired to be recalled still exists or has perished (सुस्मूर्षितोऽर्थो भवतु ध्वंसतां वा), what does that matter (किन्तेन)? That the direct experience has perished (अनुभवस्तावत् ध्वस्तः) is undisputed by all (सर्वस्य अविवादः), and memory arises conforming precisely to it (तमेव अनुरुन्धाना स्मृतिर्जायते).",
+              "hi": "यहाँ स्मृति के समय (इह स्मृतिकाले) स्मर्यमाण वस्तु रहे या नष्ट हो जाए (सुस्मूर्षितोऽर्थो भवतु ध्वंसतां वा), इससे क्या प्रयोजन (किन्तेन)? अनुभव तो नष्ट हो चुका है (अनुभवस्तावत् ध्वस्तः)—इसमें सबकी सहमति है (सर्वस्य अविवादः), और उसी का अनुसरण करती हुई स्मृति उत्पन्न होती है (तमेव अनुरुन्धाना स्मृतिर्जायते)।"
             },
             {
               "text": "तथा हि — स्मृतौ न अर्थस्य प्रकाशः, न अध्यवसायः, नापि अनुभवस्य अर्थस्य च अङ्गुलिद्वयवत्, नापि अनुभवविशिष्टस्य अर्थस्य दण्डिवत्, सर्वत्र अयम् — इति प्रत्ययप्रसङ्गात्; किंतु अनुभवप्रकाश एव स्मृतौ प्रधानम्, अनुभवस्य तु अर्थप्रकाशात्मकत्वात् अनुभवप्रकाशनान्तरीयकोऽर्थावभासः इति ।",
-              "en": "Indeed (तथा हि), in memory there is neither pure illumination of the object (न अर्थस्य प्रकाशः), nor mere judgment (न अध्यवसायः), nor experience and object side by side like two fingers (न अङ्गुलिद्वयवत्), nor an object qualified by experience like a staff-bearer (न दण्डिवत्)—for in all those cases the awareness “this” (अयम्) would arise! Rather (किंतु), the illumination of the experience itself is primary in memory (अनुभवप्रकाश एव स्मृतौ प्रधानम्); and because experience has the nature of illuminating the object (अर्थप्रकाशात्मकत्वात्), the appearance of the object follows invariably upon the illumination of the experience (अनुभवप्रकाशनान्तरीयकोऽर्थावभासः)."
+              "en": "Indeed (तथा हि), in memory there is neither pure illumination of the object (न अर्थस्य प्रकाशः), nor mere judgment (न अध्यवसायः), nor experience and object side by side like two fingers (न अङ्गुलिद्वयवत्), nor an object qualified by experience like a staff-bearer (न दण्डिवत्)—for in all those cases the awareness “this” (अयम्) would arise! Rather (किंतु), the illumination of the experience itself is primary in memory (अनुभवप्रकाश एव स्मृतौ प्रधानम्); and because experience has the nature of illuminating the object (अर्थप्रकाशात्मकत्वात्), the appearance of the object follows invariably upon the illumination of the experience (अनुभवप्रकाशनान्तरीयकोऽर्थावभासः).",
+              "hi": "क्योंकि (तथा हि) स्मृति में न अर्थ का प्रकाश होता है (न अर्थस्य प्रकाशः), न अध्यवसाय (न अध्यवसायः), न दो अंगुलियों की तरह अनुभव और अर्थ का साथ-साथ भान (न अङ्गुलिद्वयवत्), और न दण्डी की तरह अनुभव-विशिष्ट अर्थ का भान (न दण्डिवत्)—क्योंकि इन सब में ‘अयम्’ (यह) ऐसी प्रतीति होने का प्रसंग आएगा (सर्वत्र अयम् इति प्रत्ययप्रसङ्गात्); बल्कि स्मृति में अनुभव का प्रकाश ही प्रधान है (अनुभवप्रकाश एव स्मृतौ प्रधानम्), और अनुभव के अर्थप्रकाशात्मक होने से (अर्थप्रकाशात्मकत्वात्) अर्थ का अवभास अनुभव के प्रकाश का आनुषंगिक है (अनुभवप्रकाशनान्तरीयकोऽर्थावभासः)।"
             },
             {
               "text": "सर्वथा यदि अनुभवो ध्वस्तः, तदा तत्प्रकाशरूपा कथं स्मृतिस्तद्द्वारेण अर्थविषया स्यात्, तया च सर्वो व्यवहारः क्रियमाणो दृष्टः इत्यसौ स्वरूपेण अनपह्नवनीया सती अनुभवस्य नाशे किंचित् अविनष्टम् आवेदयति ।",
-              "en": "If experience has utterly perished (सर्वथा यदि अनुभवो ध्वस्तः), then how could memory—whose nature is the illumination of it (तत्प्रकाशरूपा)—have the object as its content through it (तद्द्वारेण अर्थविषया स्यात्)? And since all worldly conduct is seen to be carried out through memory (तया सर्वो व्यवहारः क्रियमाणो दृष्टः), being undeniable in its own nature (अनपह्नवनीया सती), it announces something unperished even amid the destruction of the experience (अनुभवस्य नाशे किंचित् अविनष्टम् आवेदयति)."
+              "en": "If experience has utterly perished (सर्वथा यदि अनुभवो ध्वस्तः), then how could memory—whose nature is the illumination of it (तत्प्रकाशरूपा)—have the object as its content through it (तद्द्वारेण अर्थविषया स्यात्)? And since all worldly conduct is seen to be carried out through memory (तया सर्वो व्यवहारः क्रियमाणो दृष्टः), being undeniable in its own nature (अनपह्नवनीया सती), it announces something unperished even amid the destruction of the experience (अनुभवस्य नाशे किंचित् अविनष्टम् आवेदयति).",
+              "hi": "यदि अनुभव सर्वथा नष्ट हो गया है (सर्वथा यदि अनुभवो ध्वस्तः), तो उसके प्रकाशस्वरूपा स्मृति (तत्प्रकाशरूपा स्मृतिः) उसके द्वारा अर्थ को कैसे विषय बनाएगी (कथं तद्द्वारेण अर्थविषया स्यात्)? और उसी स्मृति से सारा व्यवहार होता देखा जाता है (तया सर्वो व्यवहारः क्रियमाणो दृष्टः)—अतः वह स्वरूपतः अस्वीकरणीय न होने से (अनपह्नवनीया सती) अनुभव के नाश में भी किसी अविनष्ट तत्त्व की सूचना देती है (अनुभवस्य नाशे किंचित् अविनष्टम् आवेदयति)।"
             },
             {
               "text": "तदेव च अनुभवकर्तृ — अनुभवितृरूपम्, आत्मा अनुभावको नित्यः — इति ।",
-              "en": "And that very thing—the maker/subject of experience (अनुभवकर्तृ-अनुभवितृरूपम्)—is the permanent Self, the experiencer (आत्मा अनुभावको नित्यः)."
+              "en": "And that very thing—the maker/subject of experience (अनुभवकर्तृ-अनुभवितृरूपम्)—is the permanent Self, the experiencer (आत्मा अनुभावको नित्यः).",
+              "hi": "और वही अनुभवकर्ता/अनुभवितृ रूप (अनुभवकर्तृ-अनुभवितृरूपम्) नित्य अनुभवक आत्मा है (आत्मा अनुभावको नित्यः)।"
             },
             {
               "text": "इयदेव च आत्मसिद्धेर्जीवितम् ।",
-              "en": "And this alone is the lifeblood of establishing the Self (इयदेव आत्मसिद्धेर्जीवितम्)."
+              "en": "And this alone is the lifeblood of establishing the Self (इयदेव आत्मसिद्धेर्जीवितम्).",
+              "hi": "और इतना ही आत्मसिद्धि का प्राण है (इयदेव आत्मसिद्धेर्जीवितम्)।"
             },
             {
               "text": "तत्तु न अधिकम् इहैव उन्मीलितम् आचार्येण, वक्तव्यशेषविवक्षया पूर्वपक्षो मा तावत् समापत् इत्याशयेन ।",
-              "en": "Yet the Ācārya did not unfold it further right here (तत्तु न अधिकम् इहैव उन्मीलितम् आचार्येण), intending to leave room for what remains to be stated so the prima facie view does not end too soon (पूर्वपक्षो मा तावत् समापत् इत्याशयेन)."
+              "en": "Yet the Ācārya did not unfold it further right here (तत्तु न अधिकम् इहैव उन्मीलितम् आचार्येण), intending to leave room for what remains to be stated so the prima facie view does not end too soon (पूर्वपक्षो मा तावत् समापत् इत्याशयेन).",
+              "hi": "परन्तु आचार्य ने इसे यहीं अधिक नहीं खोला (तत्तु न अधिकम् इहैव उन्मीलितम् आचार्येण), इस आशय से कि जो शेष कहना है उसकी विवक्षा में पूर्वपक्ष अभी समाप्त न हो जाए (पूर्वपक्षो मा तावत् समापत् इत्याशयेन)।"
             },
             {
               "text": "‘कथं भवेत्’ इति ।",
-              "en": "As for “how could it arise” (कथं भवेत्)—"
+              "en": "As for “how could it arise” (कथं भवेत्)—",
+              "hi": "‘कैसे हो’ (कथं भवेत् इति)—"
             },
             {
               "text": "अर्थस्तावत् तस्याम् अकिंचित्करः, अनुभवश्च ध्वस्तः इति न केनचित्प्रकारेण स्मृतिः स्यात्, तदभावे च संकेतशब्दस्मृत्यायत्ता अपि अस्तङ्गताः सर्वे विकल्पाः, निर्विकल्पं च अन्धबधिरमूकप्रायम् इति हन्त निराक्रन्दम् अवसीदेत् विश्वम् — इति ॥ ३ ॥",
-              "en": "the object is useless in memory (अर्थस्तावत् तस्याम् अकिंचित्करः), and experience has perished (अनुभवश्च ध्वस्तः), so memory could not arise in any way (न केनचित्प्रकारेण स्मृतिः स्यात्). In its absence (तदभावे), all conceptual thoughts—depending on memory of conventions and words (संकेतशब्दस्मृत्यायत्ताः)—would also perish (अस्तङ्गताः); and with only non-conceptual perception left, like the blind, deaf, and mute (अन्धबधिरमूकप्रायम्), alas! the universe would collapse without a cry (निराक्रन्दम् अवसीदेत् विश्वम्). (१.२.३)"
+              "en": "the object is useless in memory (अर्थस्तावत् तस्याम् अकिंचित्करः), and experience has perished (अनुभवश्च ध्वस्तः), so memory could not arise in any way (न केनचित्प्रकारेण स्मृतिः स्यात्). In its absence (तदभावे), all conceptual thoughts—depending on memory of conventions and words (संकेतशब्दस्मृत्यायत्ताः)—would also perish (अस्तङ्गताः); and with only non-conceptual perception left, like the blind, deaf, and mute (अन्धबधिरमूकप्रायम्), alas! the universe would collapse without a cry (निराक्रन्दम् अवसीदेत् विश्वम्). (१.२.३)",
+              "hi": "उसमें अर्थ तो कुछ कर नहीं सकता (अर्थस्तावत् तस्याम् अकिंचित्करः), और अनुभव नष्ट हो चुका है (अनुभवश्च ध्वस्तः)—अतः किसी प्रकार स्मृति न हो सकेगी (न केनचित्प्रकारेण स्मृतिः स्यात्); उसके अभाव में (तदभावे) संकेत और शब्द की स्मृति पर आश्रित सभी विकल्प भी अस्त हो जाएँगे (संकेतशब्दस्मृत्यायत्ता अपि अस्तङ्गताः सर्वे विकल्पाः), और केवल निर्विकल्पक बच रहने से (निर्विकल्पं च) यह विश्व अन्धा-बहरा-गूँगा सा होकर (अन्धबधिरमूकप्रायम्) हाय! निराक्रन्द नष्ट हो जाए (हन्त निराक्रन्दम् अवसीदेत् विश्वम्)। (१.२.३)"
             }
           ]
         }
@@ -424,19 +473,23 @@
           "sentences": [
             {
               "text": "इह कार्यातिरेकेण तादृक् कल्पनीयं यत् कार्यसिद्धये पर्याप्नोति, न चैवम् आत्मा, अर्थो हि तावत् स्मर्यते, स च अनुभवप्रकाशमुखेन, अनुभवश्च ध्वस्तः — इत्युक्तम्; यदि आत्मा कश्चिदस्ति, किं तेन ।",
-              "en": "Here (इह), beyond the effect itself (कार्यातिरेकेण), one should posit only such a cause as suffices to produce the effect (तादृक् कल्पनीयं यत् कार्यसिद्धये पर्याप्नोति). The Self is not like that (न चैवम् आत्मा): the object is recalled through the illumination of experience (अनुभवप्रकाशमुखेन), and experience has perished (अनुभवश्च ध्वस्तः). If some Self exists, what use is it (किं तेन)?"
+              "en": "Here (इह), beyond the effect itself (कार्यातिरेकेण), one should posit only such a cause as suffices to produce the effect (तादृक् कल्पनीयं यत् कार्यसिद्धये पर्याप्नोति). The Self is not like that (न चैवम् आत्मा): the object is recalled through the illumination of experience (अनुभवप्रकाशमुखेन), and experience has perished (अनुभवश्च ध्वस्तः). If some Self exists, what use is it (किं तेन)?",
+              "hi": "यहाँ कार्य के अतिरिक्त (कार्यातिरेकेण) ऐसा ही कारण कल्पनीय है जो कार्यसिद्धि के लिए पर्याप्त हो (तादृक् कल्पनीयं यत् कार्यसिद्धये पर्याप्नोति); आत्मा वैसा नहीं है (न चैवम् आत्मा), क्योंकि अर्थ अनुभवप्रकाश के मुख से स्मरण किया जाता है (अनुभवप्रकाशमुखेन) और अनुभव नष्ट हो चुका है (अनुभवश्च ध्वस्तः)। यदि कोई आत्मा हो भी, तो उससे क्या (यदि आत्मा कश्चिदस्ति किं तेन)?"
             },
             {
               "text": "एतदपि हि वक्तव्यम् — आकाशमपि अस्ति इति ।",
-              "en": "One might just as well say: “Ether also exists!” (आकाशमपि अस्ति इति)."
+              "en": "One might just as well say: “Ether also exists!” (आकाशमपि अस्ति इति).",
+              "hi": "फिर तो यह भी कहना चाहिए कि आकाश भी है (आकाशमपि अस्ति इति)!"
             },
             {
               "text": "अथ उच्यते — न केवलेन आत्मना एतत् सिद्ध्यति, अपि तु अनुभवसंस्कारोऽपि अत्र उपयोगी — इति, तर्हि स एवास्तु, किम् अनेन ?",
-              "en": "If it is said (अथ उच्यते): “This is not accomplished by the Self alone, for the latent impression of the experience is also useful here (अनुभवसंस्कारोऽपि अत्र उपयोगी)”—then let that alone be accepted (स एवास्तु)! What need is there for this Self (किम् अनेन)?"
+              "en": "If it is said (अथ उच्यते): “This is not accomplished by the Self alone, for the latent impression of the experience is also useful here (अनुभवसंस्कारोऽपि अत्र उपयोगी)”—then let that alone be accepted (स एवास्तु)! What need is there for this Self (किम् अनेन)?",
+              "hi": "यदि कहें (अथ उच्यते)—केवल आत्मा से यह सिद्ध नहीं होता, बल्कि अनुभव-संस्कार भी यहाँ उपयोगी है (अनुभवसंस्कारोऽपि अत्र उपयोगी)—तो वही स्वीकार करो (स एवास्तु), इस आत्मा से क्या लेना-देना (किम् अनेन)?"
             },
             {
               "text": "तदेतत् दर्शयति —",
-              "en": "He shows this (तदेतत् दर्शयति)—"
+              "en": "He shows this (तदेतत् दर्शयति)—",
+              "hi": "इसी बात को दिखाते हैं (तदेतत् दर्शयति)—"
             }
           ]
         }
@@ -450,7 +503,8 @@
       "verses": [
         {
           "text": "सत्यप्यात्मनि दृङ्नाशात्तद्द्वारा दृष्टवस्तुषु ।\nस्मृतिः केनाथ यत्रैवानुभवस्तत्पदैव सा ॥ ४ ॥",
-          "en": "“Even if the Self exists (सत्यप्यात्मनि), since sight has perished (दृङ्नाशात्), how could memory arise through it with respect to perceived objects (तद्द्वारा दृष्टवस्तुषु स्मृतिः केन)? And where the direct experience itself occurs (यत्रैवानुभवः), memory has that very thing as its object (तत्पदैव सा).” (१.२.४)"
+          "en": "“Even if the Self exists (सत्यप्यात्मनि), since sight has perished (दृङ्नाशात्), how could memory arise through it with respect to perceived objects (तद्द्वारा दृष्टवस्तुषु स्मृतिः केन)? And where the direct experience itself occurs (यत्रैवानुभवः), memory has that very thing as its object (तत्पदैव सा).” (१.२.४)",
+          "hi": "आत्मा के रहने पर भी (सत्यप्यात्मनि), दृष्टि (अनुभव) के नाश से (दृङ्नाशात्) उसके द्वारा देखे गए वस्तुओं में (तद्द्वारा दृष्टवस्तुषु) स्मृति किससे हो (स्मृतिः केन)? और जहाँ ही अनुभव हुआ (यत्रैवानुभवः), वह स्मृति उसी पद (विषय) वाली है (तत्पदैव सा)। (१.२.४)"
         }
       ],
       "vimarsini": [
@@ -459,15 +513,18 @@
           "sentences": [
             {
               "text": "‘दृष्टेषु’ अनुभूतेषु ‘वस्तुषु’ या ‘स्मृतिः’ तस्याम् अनुभवो दृगात्मा ‘द्वारम्’ अर्थांशस्पर्शे, स च ‘सत्यपि आत्मनि’ नष्टोऽनुभवः, तस्य हि अनाशे इदम् — इत्येष एव अत्रुटितः प्रकाशः इति का स्मृतिः, तदनुभविता किं स्मृतेः कुर्यात् — इति ।",
-              "en": "In the “memory” (स्मृतिः) of “perceived” (दृष्टेषु—अनुभूतेषु) “objects” (वस्तुषु), direct experience—whose nature is sight (दृगात्मा अनुभवः)—is the “door” (द्वारम्) for touching the object-aspect (अर्थांशस्पर्शे). And “even if the Self exists” (सत्यपि आत्मनि), that experience has perished (नष्टोऽनुभवः): if it had not perished, there would only be the unbroken illumination “this” (इदम् इत्येष एव अत्रुटितः प्रकाशः)—so what memory could exist (का स्मृतिः), and what could its experiencer do for memory (तदनुभविता किं स्मृतेः कुर्यात्)?"
+              "en": "In the “memory” (स्मृतिः) of “perceived” (दृष्टेषु—अनुभूतेषु) “objects” (वस्तुषु), direct experience—whose nature is sight (दृगात्मा अनुभवः)—is the “door” (द्वारम्) for touching the object-aspect (अर्थांशस्पर्शे). And “even if the Self exists” (सत्यपि आत्मनि), that experience has perished (नष्टोऽनुभवः): if it had not perished, there would only be the unbroken illumination “this” (इदम् इत्येष एव अत्रुटितः प्रकाशः)—so what memory could exist (का स्मृतिः), and what could its experiencer do for memory (तदनुभविता किं स्मृतेः कुर्यात्)?",
+              "hi": "‘दृष्ट’ अर्थात् अनुभूत वस्तुओं की (दृष्टेषु अनुभूतेषु वस्तुषु) जो स्मृति है (या स्मृतिः), उसमें अर्थांश के स्पर्श में (अर्थांशस्पर्शे) दृग्रूप अनुभव ही ‘द्वार’ है (अनुभवो दृगात्मा द्वारम्); और ‘आत्मा के रहते भी’ (सत्यपि आत्मनि) वह अनुभव नष्ट हो चुका है (नष्टोऽनुभवः)—क्योंकि यदि वह नष्ट न हो तो ‘इदम्’ यही अखण्ड प्रकाश बना रहे (इदम् इत्येष एव अत्रुटितः प्रकाशः), तब कैसी स्मृति (का स्मृतिः), और उसका अनुभविता स्मृति के लिए क्या करेगा (तदनुभविता किं स्मृतेः कुर्यात्)?"
             },
             {
               "text": "‘यत्रैव’ विषये ‘अनुभवो’ वृत्तः ‘तदेव’ तस्याः स्मृतेः ‘पदं’ स्मर्यमाणम् ।",
-              "en": "The very object “where” (यत्रैव विषये) direct experience occurred (अनुभवो वृत्तः) is alone the “locus/object” (पदम्—स्मर्यमाणम्) of that memory (तस्याः स्मृतेः)."
+              "en": "The very object “where” (यत्रैव विषये) direct experience occurred (अनुभवो वृत्तः) is alone the “locus/object” (पदम्—स्मर्यमाणम्) of that memory (तस्याः स्मृतेः).",
+              "hi": "जिस विषय में अनुभव हुआ (यत्रैव विषये अनुभवो वृत्तः), वही उस स्मृति का स्मर्यमाण ‘पद’ (विषय) है (तदेव तस्याः स्मृतेः पदं स्मर्यमाणम्)।"
             },
             {
               "text": "तत्पदा — इति बहुव्रीहिः, ‘सा’ इति स्मृतिः ॥ ४ ॥",
-              "en": "“Having that as its object” (तत्पदा) is a bahuvrīhi compound, and “it” (सा) refers to memory (स्मृतिः). (१.२.४)"
+              "en": "“Having that as its object” (तत्पदा) is a bahuvrīhi compound, and “it” (सा) refers to memory (स्मृतिः). (१.२.४)",
+              "hi": "‘तत्पदा’ यह बहुव्रीहि समास है (तत्पदा इति बहुव्रीहिः), और ‘सा’ का अर्थ स्मृति है (सा इति स्मृतिः)। (१.२.४)"
             }
           ]
         }
@@ -496,7 +553,8 @@
           "sentences": [
             {
               "text": "ननु ज्ञानान्तरस्य विषयेण कथं तस्याः विषयित्वाभिमानः — इत्याशङ्क्याह —",
-              "en": "Anticipating the objection “How can memory presume to take as its object what was the object of another cognition?” (ज्ञानान्तरस्य विषयेण कथं तस्याः विषयित्वाभिमानः), he says—"
+              "en": "Anticipating the objection “How can memory presume to take as its object what was the object of another cognition?” (ज्ञानान्तरस्य विषयेण कथं तस्याः विषयित्वाभिमानः), he says—",
+              "hi": "शङ्का (ननु)—किसी अन्य ज्ञान के विषय को लेकर उस स्मृति को विषयित्व का अभिमान कैसे होता है (ज्ञानान्तरस्य विषयेण कथं तस्याः विषयित्वाभिमानः)?—इस पर कहते हैं (इत्याशङ्क्याह)—"
             }
           ]
         }
@@ -510,7 +568,8 @@
       "verses": [
         {
           "text": "यतो हि पूर्वानुभवसंस्कारात्स्मृतिसंभवः ।\nयद्येवमन्तर्गडुना कोर्थः स्यात्स्थायिनात्मना ॥ ५ ॥",
-          "en": "“Because memory arises from the latent impression of the earlier experience (यतो हि पूर्वानुभवसंस्कारात्स्मृतिसंभवः). If that is so (यद्येवम्), what use is a permanent Self—like an inner hunchback’s hump (अन्तर्गडुना कोऽर्थः स्यात्स्थायिनात्मना)?” (१.२.५)"
+          "en": "“Because memory arises from the latent impression of the earlier experience (यतो हि पूर्वानुभवसंस्कारात्स्मृतिसंभवः). If that is so (यद्येवम्), what use is a permanent Self—like an inner hunchback’s hump (अन्तर्गडुना कोऽर्थः स्यात्स्थायिनात्मना)?” (१.२.५)",
+          "hi": "क्योंकि पूर्वानुभव के संस्कार से ही स्मृति सम्भव है (यतो हि पूर्वानुभवसंस्कारात्स्मृतिसंभवः); यदि ऐसा है (यद्येवम्), तो स्थायी आत्मा से भला क्या प्रयोजन—वह तो भीतर के गडु (कूबड़) के समान है (अन्तर्गडुना कोर्थः स्यात्स्थायिनात्मना)? (१.२.५)"
         }
       ],
       "vimarsini": [
@@ -519,11 +578,13 @@
           "sentences": [
             {
               "text": "अनुभवेन हि संस्कारो जन्यते स्वोचितः, संस्कारश्च प्राक्तनरूपां स्थितिं स्थापयति, आकृष्टशाखादेश्चिरसंवर्तितस्य विवर्त्यमानस्य भूर्जादेः ।",
-              "en": "For direct experience produces a latent impression suited to itself (अनुभवेन हि संस्कारो जन्यते स्वोचितः), and an impression restores a prior state (प्राक्तनरूपां स्थितिं स्थापयति)—like a bent branch pulled back or a birch-bark scroll long rolled up and then unrolled (आकृष्टशाखादेश्चिरसंवर्तितस्य विवर्त्यमानस्य भूर्जादेः)."
+              "en": "For direct experience produces a latent impression suited to itself (अनुभवेन हि संस्कारो जन्यते स्वोचितः), and an impression restores a prior state (प्राक्तनरूपां स्थितिं स्थापयति)—like a bent branch pulled back or a birch-bark scroll long rolled up and then unrolled (आकृष्टशाखादेश्चिरसंवर्तितस्य विवर्त्यमानस्य भूर्जादेः).",
+              "hi": "क्योंकि अनुभव अपने अनुरूप संस्कार उत्पन्न करता है (अनुभवेन हि संस्कारो जन्यते स्वोचितः), और संस्कार पूर्वकालीन स्थिति को पुनः स्थापित करता है (प्राक्तनरूपां स्थितिं स्थापयति)—जैसे खींची गई शाखा (आकृष्टशाखादेः) या बहुत काल तक लपेटकर खोले गए भोजपत्र आदि में (चिरसंवर्तितस्य विवर्त्यमानस्य भूर्जादेः)।"
             },
             {
               "text": "तेन अत्रापि संस्कारः तां स्मृतिं पूर्वानुभवानुकारिणीं करोति इति तद्विषय एव स्मृतेर्विषयः ।",
-              "en": "Therefore here too (तेन अत्रापि), the impression makes memory conform to the earlier experience (तां स्मृतिं पूर्वानुभवानुकारिणीं करोति)—hence the object of that experience alone is the object of memory (तद्विषय एव स्मृतेर्विषयः)."
+              "en": "Therefore here too (तेन अत्रापि), the impression makes memory conform to the earlier experience (तां स्मृतिं पूर्वानुभवानुकारिणीं करोति)—hence the object of that experience alone is the object of memory (तद्विषय एव स्मृतेर्विषयः).",
+              "hi": "अतः यहाँ भी (तेन अत्रापि) संस्कार उस स्मृति को पूर्वानुभव के अनुकूल बनाता है (तां स्मृतिं पूर्वानुभवानुकारिणीं करोति)—इसलिए उसी का विषय स्मृति का विषय होता है (तद्विषय एव स्मृतेर्विषयः)।"
             }
           ]
         },
@@ -532,7 +593,8 @@
           "sentences": [
             {
               "text": "एवं तर्हि ‘अन्तर्गडुः’ यथा आयासाय परम्, तद्वत् आत्मा स्थिरः कल्पनायासमात्रफलः इति किं तेन, सर्वं हि संस्कारेण जगद्व्यवहारकुटुम्बकं कृतकरावलम्बम् — इति ॥ ५ ॥",
-              "en": "Then (एवं तर्हि), just as an “inner hump” (अन्तर्गडुः) serves only as a burden (आयासाय परम्), so a permanent Self has as its sole fruit the fatigue of imagining it (कल्पनायासमात्रफलः)! What use is it (किं तेन), when the entire household of worldly conduct (सर्वं जगद्व्यवहारकुटुम्बकम्) is already lent a helping hand by latent impressions alone (संस्कारेण कृतकरावलम्बम्)? (१.२.५)"
+              "en": "Then (एवं तर्हि), just as an “inner hump” (अन्तर्गडुः) serves only as a burden (आयासाय परम्), so a permanent Self has as its sole fruit the fatigue of imagining it (कल्पनायासमात्रफलः)! What use is it (किं तेन), when the entire household of worldly conduct (सर्वं जगद्व्यवहारकुटुम्बकम्) is already lent a helping hand by latent impressions alone (संस्कारेण कृतकरावलम्बम्)? (१.२.५)",
+              "hi": "तब तो (एवं तर्हि) जैसे ‘अन्तर्गडु’ केवल कष्ट के लिए होता है (अन्तर्गडुः यथा आयासाय परम्), वैसे ही स्थिर आत्मा कल्पना के परिश्रममात्र के फल वाला है (कल्पनायासमात्रफलः)—अतः उससे क्या प्रयोजन (किं तेन), जब समस्त जगद्व्यवहार का कुटुम्ब (सर्वं जगद्व्यवहारकुटुम्बकम्) संस्कार से ही अवलम्बित है (संस्कारेण कृतकरावलम्बम्)? (१.२.५)"
             }
           ]
         }
@@ -569,7 +631,8 @@
           "sentences": [
             {
               "text": "ननु तस्यैव संस्कारस्य आश्रयो वक्तव्यः, स हि गुणत्वाद् आश्रयमपेक्षते, य आश्रयः स आत्मा स्यात् — इत्याशङ्क्याह —",
-              "en": "Anticipating the objection “You must state a substrate for that very impression (तस्यैव संस्कारस्य आश्रयो वक्तव्यः); being a quality, it requires a substrate (गुणत्वाद् आश्रयमपेक्षते), and that substrate would be the Self!”—he says—"
+              "en": "Anticipating the objection “You must state a substrate for that very impression (तस्यैव संस्कारस्य आश्रयो वक्तव्यः); being a quality, it requires a substrate (गुणत्वाद् आश्रयमपेक्षते), and that substrate would be the Self!”—he says—",
+              "hi": "शङ्का (ननु)—उसी संस्कार का आश्रय बताना होगा (तस्यैव संस्कारस्य आश्रयो वक्तव्यः); वह गुण होने से आश्रय की अपेक्षा रखता है (गुणत्वाद् आश्रयमपेक्षते), और जो आश्रय हो वही आत्मा होगा (य आश्रयः स आत्मा स्यात्)—इस शङ्का पर कहते हैं (इत्याशङ्क्याह)—"
             }
           ]
         }
@@ -583,7 +646,8 @@
       "verses": [
         {
           "text": "ततो भिन्नेषु धर्मेषु तत्स्वरूपाविशेषतः ।\nसंस्कारात्स्मृतिसिद्धौ स्यात्स्मर्ता द्रष्टेव कल्पितः ॥ ६ ॥",
-          "en": "“When attributes are distinct from it (ततो भिन्नेषु धर्मेषु), since its own nature undergoes no modification (तत्स्वरूपाविशेषतः), and memory is accomplished through the impression (संस्कारात्स्मृतिसिद्धौ), the ‘rememberer’ is merely imagined, just like the ‘seer’ (स्यात्स्मर्ता द्रष्टेव कल्पितः).” (१.२.६)"
+          "en": "“When attributes are distinct from it (ततो भिन्नेषु धर्मेषु), since its own nature undergoes no modification (तत्स्वरूपाविशेषतः), and memory is accomplished through the impression (संस्कारात्स्मृतिसिद्धौ), the ‘rememberer’ is merely imagined, just like the ‘seer’ (स्यात्स्मर्ता द्रष्टेव कल्पितः).” (१.२.६)",
+          "hi": "उससे भिन्न धर्म मानने पर (ततो भिन्नेषु धर्मेषु), उसके स्वरूप में कोई विशेष न आने से (तत्स्वरूपाविशेषतः), संस्कार से स्मृति सिद्ध होने पर (संस्कारात्स्मृतिसिद्धौ) स्मर्ता भी द्रष्टा की तरह कल्पित ही होगा (स्यात्स्मर्ता द्रष्टेव कल्पितः)। (१.२.६)"
         }
       ],
       "vimarsini": [
@@ -592,73 +656,88 @@
           "sentences": [
             {
               "text": "इह संस्कारे जायमाने, यदि आत्मनो विशेषः, स तर्हि अव्यतिरिक्तः इति न नित्यः स्यात्; अथ न कश्चित् अस्य विशेषः, तेन तर्हि किम् ।",
-              "en": "Here (इह), when an impression arises (संस्कारे जायमाने): if it produces a modification in the Self (यदि आत्मनो विशेषः), then being non-different from the Self, the Self would not be permanent (अव्यतिरिक्तः इति न नित्यः स्यात्); if it produces no modification (अथ न कश्चित् अस्य विशेषः), then what use is the Self (तेन तर्हि किम्)?"
+              "en": "Here (इह), when an impression arises (संस्कारे जायमाने): if it produces a modification in the Self (यदि आत्मनो विशेषः), then being non-different from the Self, the Self would not be permanent (अव्यतिरिक्तः इति न नित्यः स्यात्); if it produces no modification (अथ न कश्चित् अस्य विशेषः), then what use is the Self (तेन तर्हि किम्)?",
+              "hi": "यहाँ संस्कार उत्पन्न होने पर (संस्कारे जायमाने): यदि आत्मा में कोई विशेष (परिवर्तन) आता है (यदि आत्मनो विशेषः), तो वह अव्यतिरिक्त होने से नित्य न रहेगा (अव्यतिरिक्तः इति न नित्यः स्यात्); और यदि इसमें कोई विशेष नहीं आता (अथ न कश्चित् अस्य विशेषः), तो फिर उससे क्या प्रयोजन (तेन तर्हि किम्)?"
             },
             {
               "text": "अथ संस्कार एव अस्य विशेषः, तर्हि न व्यतिरिक्तोऽसौ इति पुनरपि अनित्ये ज्ञाने संस्कारः — इत्यायातम् ।",
-              "en": "If the impression itself is its modification (अथ संस्कार एव अस्य विशेषः), then it is not distinct from it—so once again we are left with an impression in impermanent cognition (पुनरपि अनित्ये ज्ञाने संस्कारः)."
+              "en": "If the impression itself is its modification (अथ संस्कार एव अस्य विशेषः), then it is not distinct from it—so once again we are left with an impression in impermanent cognition (पुनरपि अनित्ये ज्ञाने संस्कारः).",
+              "hi": "यदि संस्कार ही इसका विशेष है (अथ संस्कार एव अस्य विशेषः), तो वह उससे भिन्न नहीं है—अतः फिर वही बात आ गई कि अनित्य ज्ञान में ही संस्कार है (पुनरपि अनित्ये ज्ञाने संस्कारः)।"
             },
             {
               "text": "अनुभवाद्विशिष्टं विशिष्टस्मृत्याख्यकार्यकारि ज्ञानं परम्परया जायते — इति इयानेव संस्कारार्थः ।",
-              "en": "The entire meaning of “impression” (इयानेव संस्कारार्थः) is simply that from experience there arises, by succession (परम्परया), a differentiated cognition capable of producing the specific effect called memory (विशिष्टस्मृत्याख्यकार्यकारि ज्ञानम्)."
+              "en": "The entire meaning of “impression” (इयानेव संस्कारार्थः) is simply that from experience there arises, by succession (परम्परया), a differentiated cognition capable of producing the specific effect called memory (विशिष्टस्मृत्याख्यकार्यकारि ज्ञानम्).",
+              "hi": "अनुभव से विशिष्ट (अनुभवाद्विशिष्टम्), विशिष्ट स्मृतिरूप कार्य करने वाला ज्ञान परम्परा से उत्पन्न होता है (विशिष्टस्मृत्याख्यकार्यकारि ज्ञानं परम्परया जायते)—बस इतना ही संस्कार का अर्थ है (इयानेव संस्कारार्थः)।"
             },
             {
               "text": "अथ संस्कारात्मा व्यतिरिक्तो विशेषः, तस्य तर्हि किमसौ ।",
-              "en": "If the modification consisting in the impression is distinct from the Self (व्यतिरिक्तो विशेषः), then what is it to the Self (तस्य तर्हि किमसौ)?"
+              "en": "If the modification consisting in the impression is distinct from the Self (व्यतिरिक्तो विशेषः), then what is it to the Self (तस्य तर्हि किमसौ)?",
+              "hi": "यदि संस्कारात्मक विशेष उससे व्यतिरिक्त है (अथ संस्कारात्मा व्यतिरिक्तो विशेषः), तो वह उस आत्मा का क्या लगता है (तस्य तर्हि किमसौ)?"
             },
             {
               "text": "संबन्धश्च व्यतिरिक्तो निराकरिष्यते ।",
-              "en": "And any distinct relation will be refuted shortly (संबन्धश्च व्यतिरिक्तो निराकरिष्यते)."
+              "en": "And any distinct relation will be refuted shortly (संबन्धश्च व्यतिरिक्तो निराकरिष्यते).",
+              "hi": "और व्यतिरिक्त सम्बन्ध का निराकरण आगे किया जाएगा (संबन्धश्च व्यतिरिक्तो निराकरिष्यते)।"
             },
             {
               "text": "एवं ज्ञानसुखदुःखेच्छाद्वेषप्रयत्नधर्माधर्मा अपि विकल्पनीयाः ।",
-              "en": "Knowledge, pleasure, pain, desire, aversion, effort, merit, and demerit (ज्ञानसुखदुःखेच्छाद्वेषप्रयत्नधर्माधर्माः) are all to be analyzed in the same way (एवं विकल्पनीयाः)."
+              "en": "Knowledge, pleasure, pain, desire, aversion, effort, merit, and demerit (ज्ञानसुखदुःखेच्छाद्वेषप्रयत्नधर्माधर्माः) are all to be analyzed in the same way (एवं विकल्पनीयाः).",
+              "hi": "इसी प्रकार ज्ञान, सुख, दुःख, इच्छा, द्वेष, प्रयत्न, धर्म और अधर्म (ज्ञानसुखदुःखेच्छाद्वेषप्रयत्नधर्माधर्माः) भी विकल्पनीय हैं (एवं विकल्पनीयाः)।"
             },
             {
               "text": "एतदाह — ‘ततः’ इति आत्मनो ‘भिन्नेषु धर्मेषु’ अङ्गीक्रियमाणेषु तेषु सत्स्वपि, आत्मनः ‘स्वरूपे’ विशेषाभावात् स तावत् आत्मा स्मृतौ न व्याप्रियेत, अस्मर्तृरूपासंस्कृतरूपादिप्राच्यरूपानपायात्, इति ‘संस्कारादेव स्मृतेः सिद्धिः’ — इति ।",
-              "en": "This is what he states: even when attributes “distinct from it” (ततो भिन्नेषु धर्मेषु) are accepted, since there is no modification in the Self’s “own nature” (आत्मनः स्वरूपे विशेषाभावात्), that Self cannot operate in memory (स्मृतौ न व्याप्रियेत)—because its prior non-remembering, unimpressed nature never departs (अस्मर्तृरूपासंस्कृतरूपादिप्राच्यरूपानपायात्)—hence “memory is accomplished from the impression alone” (संस्कारादेव स्मृतेः सिद्धिः)."
+              "en": "This is what he states: even when attributes “distinct from it” (ततो भिन्नेषु धर्मेषु) are accepted, since there is no modification in the Self’s “own nature” (आत्मनः स्वरूपे विशेषाभावात्), that Self cannot operate in memory (स्मृतौ न व्याप्रियेत)—because its prior non-remembering, unimpressed nature never departs (अस्मर्तृरूपासंस्कृतरूपादिप्राच्यरूपानपायात्)—hence “memory is accomplished from the impression alone” (संस्कारादेव स्मृतेः सिद्धिः).",
+              "hi": "यही कहते हैं (एतदाह)—आत्मा से भिन्न धर्म मानने पर भी (ततो भिन्नेषु धर्मेषु अङ्गीक्रियमाणेषु), आत्मा के स्वरूप में विशेष के अभाव से (आत्मनः स्वरूपे विशेषाभावात्) वह आत्मा स्मृति में व्यापार नहीं कर सकता (स्मृतौ न व्याप्रियेत), क्योंकि उसका अस्मर्तृरूप असंस्कृत पूर्व रूप नष्ट नहीं होता (अस्मर्तृरूपासंस्कृतरूपादिप्राच्यरूपानपायात्)—अतः ‘संस्कार से ही स्मृति की सिद्धि’ होती है (संस्कारादेव स्मृतेः सिद्धिः)।"
             },
             {
               "text": "अहं स्मरामि — इति यः ‘स्मर्ता’ सोऽपि शरीरसंतानो ज्ञानसंतानश्च अध्यवसीयते, ‘यथा द्रष्टा’ ।",
-              "en": "The “rememberer” (स्मर्ता) referred to in “I remember” (अहं स्मरामि) is also determined as the bodily continuum or the cognitive continuum (शरीरसंतानो ज्ञानसंतानश्च अध्यवसीयते), “just like the seer” (यथा द्रष्टा)."
+              "en": "The “rememberer” (स्मर्ता) referred to in “I remember” (अहं स्मरामि) is also determined as the bodily continuum or the cognitive continuum (शरीरसंतानो ज्ञानसंतानश्च अध्यवसीयते), “just like the seer” (यथा द्रष्टा).",
+              "hi": "‘मैं स्मरण करता हूँ’ (अहं स्मरामि) में जो ‘स्मर्ता’ है, वह भी शरीर-सन्तान या ज्ञान-सन्तान के रूप में अध्यवसित होता है (शरीरसंतानो ज्ञानसंतानश्च अध्यवसीयते), ‘द्रष्टा की भाँति’ (यथा द्रष्टा)।"
             },
             {
               "text": "पूर्वं हि उक्तम् —",
-              "en": "For it was already said earlier (पूर्वं हि उक्तम्)—"
+              "en": "For it was already said earlier (पूर्वं हि उक्तम्)—",
+              "hi": "पहले कहा ही जा चुका है (पूर्वं हि उक्तम्)—"
             }
           ]
         },
         {
           "type": "verse",
           "text": "अहंप्रतीतिरप्येषा शरीराद्यवसायिनी । (१.२.२)",
-          "en": "“And even this awareness ‘I’ simply determines the body and the like.” (१.२.२)"
+          "en": "“And even this awareness ‘I’ simply determines the body and the like.” (१.२.२)",
+          "hi": "“और यह अहंप्रतीति भी (अहंप्रतीतिरप्येषा) शरीर आदि का ही अध्यवसाय करने वाली है (शरीराद्यवसायिनी)।” (१.२.२)"
         },
         {
           "type": "prose",
           "sentences": [
             {
               "text": "इति ।",
-              "en": "so it is stated (इति)."
+              "en": "so it is stated (इति).",
+              "hi": "ऐसा कहा गया है (इति)।"
             },
             {
               "text": "एवम् आत्मनि साधकं प्रमाणं प्रत्यक्षमनुमानं च पराकृतम्, बाधकं च सूचितम् — धर्मयोगे नित्यताहानिः, अन्यथा किं तेन ।",
-              "en": "Thus both perception and inference (प्रत्यक्षमनुमानं च), the proofs meant to establish a Self, have been refuted (पराकृतम्); and the sublating proof has been indicated (बाधकं सूचितम्): if connected with attributes, permanence is lost (धर्मयोगे नित्यताहानिः); otherwise what use is it (अन्यथा किं तेन)?"
+              "en": "Thus both perception and inference (प्रत्यक्षमनुमानं च), the proofs meant to establish a Self, have been refuted (पराकृतम्); and the sublating proof has been indicated (बाधकं सूचितम्): if connected with attributes, permanence is lost (धर्मयोगे नित्यताहानिः); otherwise what use is it (अन्यथा किं तेन)?",
+              "hi": "इस प्रकार आत्मा के साधक प्रमाण—प्रत्यक्ष और अनुमान—निराकृत कर दिए गए (प्रत्यक्षमनुमानं च पराकृतम्), और बाधक भी सूचित कर दिया गया (बाधकं च सूचितम्): धर्मयोग होने पर नित्यता की हानि (धर्मयोगे नित्यताहानिः), अन्यथा उससे क्या प्रयोजन (अन्यथा किं तेन)?"
             },
             {
               "text": "तदुक्तम् —",
-              "en": "As has been said (तदुक्तम्)—"
+              "en": "As has been said (तदुक्तम्)—",
+              "hi": "जैसा कहा गया है (तदुक्तम्)—"
             }
           ]
         },
         {
           "type": "verse",
           "text": "चर्मोपमश्चेत्सोऽनित्यः स्वतुल्यश्चेदसत्समः ।\nवर्षातपाभ्यां किं व्योम्नश्चर्मण्यस्ति हि तत्फलम् ॥",
-          "en": "“If it is like leather (चर्मोपमश्चेत्), it is impermanent (अनित्यः); if it remains equal to itself like space (स्वतुल्यश्चेत्), it is as good as non-existent (असत्समः)! What do rain and sun do to the sky (वर्षातपाभ्यां किं व्योम्नः)? Their effect appears on leather (चर्मण्यस्ति हि तत्फलम्)!”"
+          "en": "“If it is like leather (चर्मोपमश्चेत्), it is impermanent (अनित्यः); if it remains equal to itself like space (स्वतुल्यश्चेत्), it is as good as non-existent (असत्समः)! What do rain and sun do to the sky (वर्षातपाभ्यां किं व्योम्नः)? Their effect appears on leather (चर्मण्यस्ति हि तत्फलम्)!”",
+          "hi": "“यदि वह चमड़े के समान है (चर्मोपमश्चेत्), तो अनित्य है (स अनित्यः); यदि आकाश के समान अपने ही तुल्य बना रहे (स्वतुल्यश्चेत्), तो असत् के समान है (असत्समः)। वर्षा और धूप से आकाश का क्या बिगड़ता है (वर्षातपाभ्यां किं व्योम्नः)? उनका फल तो चमड़े पर ही दिखता है (चर्मण्यस्ति हि तत्फलम्)!”"
         },
         {
           "type": "colophon",
           "text": "इति ॥ ६ ॥",
-          "en": "Thus (इति). (१.२.६)"
+          "en": "Thus (इति). (१.२.६)",
+          "hi": "इति (इति)। (१.२.६)"
         }
       ],
       "bhaskari": [
@@ -685,7 +764,8 @@
           "sentences": [
             {
               "text": "इत्थम् आत्मानं निराकृत्य, तस्य ऐश्वर्यमपि निराकर्तुं ज्ञानशक्तिमेव परीक्षितुमाह —",
-              "en": "Having thus refuted the Self (आत्मानं निराकृत्य), in order to refute its sovereignty as well (ऐश्वर्यमपि निराकर्तुम्), he examines the power of knowledge itself (ज्ञानशक्तिमेव परीक्षितुमाह)—"
+              "en": "Having thus refuted the Self (आत्मानं निराकृत्य), in order to refute its sovereignty as well (ऐश्वर्यमपि निराकर्तुम्), he examines the power of knowledge itself (ज्ञानशक्तिमेव परीक्षितुमाह)—",
+              "hi": "इस प्रकार आत्मा का निराकरण करके (इत्थम् आत्मानं निराकृत्य), उसके ऐश्वर्य का भी निराकरण करने के लिए (तस्य ऐश्वर्यमपि निराकर्तुम्) ज्ञानशक्ति की ही परीक्षा करने को कहते हैं (ज्ञानशक्तिमेव परीक्षितुमाह)—"
             }
           ]
         }
@@ -699,7 +779,8 @@
       "verses": [
         {
           "text": "ज्ञानं च चित्स्वरूपं चेत् तद् अनित्यं किमात्मवत् ।\nअथापि जडमेतस्य कथमर्थप्रकाशता ॥ ७ ॥",
-          "en": "“And if knowledge has the nature of consciousness (ज्ञानं च चित्स्वरूपं चेत्), how could it be impermanent, just like the Self (तद् अनित्यं किमात्मवत्)? And if instead it is insentient (अथापि जडम्), how could it illuminate objects (एतस्य कथमर्थप्रकाशता)?” (१.२.७)"
+          "en": "“And if knowledge has the nature of consciousness (ज्ञानं च चित्स्वरूपं चेत्), how could it be impermanent, just like the Self (तद् अनित्यं किमात्मवत्)? And if instead it is insentient (अथापि जडम्), how could it illuminate objects (एतस्य कथमर्थप्रकाशता)?” (१.२.७)",
+          "hi": "और यदि ज्ञान चित्स्वरूप है (ज्ञानं च चित्स्वरूपं चेत्), तो वह आत्मा के समान अनित्य कैसे हो सकता है (तद् अनित्यं किमात्मवत्)? और यदि जड है (अथापि जडम्), तो इसमें अर्थ का प्रकाश कैसे हो सकता है (एतस्य कथमर्थप्रकाशता)? (१.२.७)"
         }
       ],
       "vimarsini": [
@@ -708,27 +789,33 @@
           "sentences": [
             {
               "text": "पराभ्युपगमेन प्रसङ्गापादनम् एतत् पूर्वपक्षवादी करोति — प्रसङ्गविपर्ययलाभो मे भविष्यति — इति ।",
-              "en": "The prima facie opponent here applies a reductio by adopting the rival’s premise (पराभ्युपगमेन प्रसङ्गापादनम्), thinking “I shall gain the desired opposite conclusion” (प्रसङ्गविपर्ययलाभो मे भविष्यति)."
+              "en": "The prima facie opponent here applies a reductio by adopting the rival’s premise (पराभ्युपगमेन प्रसङ्गापादनम्), thinking “I shall gain the desired opposite conclusion” (प्रसङ्गविपर्ययलाभो मे भविष्यति).",
+              "hi": "यहाँ पूर्वपक्षवादी पर-अभ्युपगम से प्रसङ्ग का आपादन करते हैं (पराभ्युपगमेन प्रसङ्गापादनं करोति)—मुझे प्रसङ्ग के विपर्यय का लाभ मिलेगा (प्रसङ्गविपर्ययलाभो मे भविष्यति)।"
             },
             {
               "text": "तत्र आत्मवादी नित्यत्वम् आत्मन इत्थं ब्रूते — इह कालो नाम इदंभावविशिष्टस्य विशेषणताम् अवलम्बमानः तं विशिष्टीकुर्वन् तत्संकोचात् अनित्यं संपादयति ।",
-              "en": "There (तत्र), the proponent of the Self argues for the Self’s permanence thus (नित्यत्वम् आत्मन इत्थं ब्रूते): time (कालो नाम) attaches as a qualifier to what is qualified by “this-ness” (इदंभावविशिष्टस्य विशेषणताम् अवलम्बमानः); qualifying it, time renders it impermanent through temporal limitation (तत्संकोचात् अनित्यं संपादयति)."
+              "en": "There (तत्र), the proponent of the Self argues for the Self’s permanence thus (नित्यत्वम् आत्मन इत्थं ब्रूते): time (कालो नाम) attaches as a qualifier to what is qualified by “this-ness” (इदंभावविशिष्टस्य विशेषणताम् अवलम्बमानः); qualifying it, time renders it impermanent through temporal limitation (तत्संकोचात् अनित्यं संपादयति).",
+              "hi": "वहाँ आत्मवादी आत्मा का नित्यत्व इस प्रकार कहता है (नित्यत्वम् आत्मन इत्थं ब्रूते)—यहाँ ‘काल’ नामक तत्त्व (कालो नाम) इदंभाव-विशिष्ट का विशेषण बनकर (इदंभावविशिष्टस्य विशेषणताम् अवलम्बमानः) उसे विशिष्ट बनाता हुआ अपने संकोच से उसे अनित्य कर देता है (तत्संकोचात् अनित्यं संपादयति)।"
             },
             {
               "text": "आत्मनश्च चित्स्वभावत्वात् इदम् — इति प्रथनाभावेन विशेष्यत्वं नास्ति, विशेषणविशेष्यभावो हि योजकायत्तः, न च स्वप्रकाशे योजकान्तरम् अस्ति ।",
-              "en": "Because the Self has the nature of consciousness (चित्स्वभावत्वात्), it does not shine as “this” (इदम् इति प्रथनाभावेन), so it cannot be a qualified substrate (विशेष्यत्वं नास्ति): the qualifier-qualified relation depends on a unifier (योजकायत्तः), and there is no other unifier for self-luminosity (न च स्वप्रकाशे योजकान्तरम् अस्ति)."
+              "en": "Because the Self has the nature of consciousness (चित्स्वभावत्वात्), it does not shine as “this” (इदम् इति प्रथनाभावेन), so it cannot be a qualified substrate (विशेष्यत्वं नास्ति): the qualifier-qualified relation depends on a unifier (योजकायत्तः), and there is no other unifier for self-luminosity (न च स्वप्रकाशे योजकान्तरम् अस्ति).",
+              "hi": "और आत्मा के चित्स्वभाव होने से (चित्स्वभावत्वात्) ‘इदम्’ ऐसा प्रथन न होने के कारण (इदम् इति प्रथनाभावेन) उसमें विशेष्यत्व नहीं है (विशेष्यत्वं नास्ति)—क्योंकि विशेषण-विशेष्यभाव किसी योजक पर आश्रित है (योजकायत्तः), और स्वप्रकाश में कोई अन्य योजक नहीं है (न च स्वप्रकाशे योजकान्तरम् अस्ति)।"
             },
             {
               "text": "स इत्थं ब्रुवाणः पर्यनुयुज्यते — ‘ज्ञानमपि’ तर्हि स्वप्रकाशम् इति तत्रापि एषैव वार्ता इति तदपि कस्मात् न नित्यम् ?",
-              "en": "Speaking thus, he is challenged (स इत्थं ब्रुवाणः पर्यनुयुज्यते): then “knowledge too” (ज्ञानमपि) is self-luminous (स्वप्रकाशम्), so the very same logic applies to it (तत्रापि एषैव वार्ता)—why is it too not permanent (तदपि कस्मात् न नित्यम्)?"
+              "en": "Speaking thus, he is challenged (स इत्थं ब्रुवाणः पर्यनुयुज्यते): then “knowledge too” (ज्ञानमपि) is self-luminous (स्वप्रकाशम्), so the very same logic applies to it (तत्रापि एषैव वार्ता)—why is it too not permanent (तदपि कस्मात् न नित्यम्)?",
+              "hi": "ऐसा कहने वाले पर यह आक्षेप किया जाता है (स इत्थं ब्रुवाणः पर्यनुयुज्यते)—तब तो ‘ज्ञान भी’ (ज्ञानमपि) स्वप्रकाश है (स्वप्रकाशम्), अतः वहाँ भी यही बात लागू होगी (तत्रापि एषैव वार्ता)—फिर वह भी नित्य क्यों नहीं (तदपि कस्मात् न नित्यम्)?"
             },
             {
               "text": "न च द्वयोर्नित्ययोः कश्चित् संबन्धः, कार्यकारणभावो हि असौ नान्यः, तत आत्मनो ज्ञानं शक्तिः इति अवसन्नम् अदः ।",
-              "en": "And between two permanent entities there can be no relation (न च द्वयोर्नित्ययोः कश्चित् संबन्धः), for relation is solely cause and effect and nothing else (कार्यकारणभावो हि असौ नान्यः); therefore the claim that knowledge is a power of the Self collapses (आत्मनो ज्ञानं शक्तिः इति अवसन्नम् अदः)."
+              "en": "And between two permanent entities there can be no relation (न च द्वयोर्नित्ययोः कश्चित् संबन्धः), for relation is solely cause and effect and nothing else (कार्यकारणभावो हि असौ नान्यः); therefore the claim that knowledge is a power of the Self collapses (आत्मनो ज्ञानं शक्तिः इति अवसन्नम् अदः).",
+              "hi": "और दो नित्य वस्तुओं में कोई सम्बन्ध नहीं हो सकता (न च द्वयोर्नित्ययोः कश्चित् संबन्धः), क्योंकि वह कार्यकारणभाव ही है और कुछ नहीं (कार्यकारणभावो हि असौ नान्यः); अतः ‘ज्ञान आत्मा की शक्ति है’ (आत्मनो ज्ञानं शक्तिः) यह कथन ध्वस्त हो गया (अवसन्नम् अदः)।"
             },
             {
               "text": "अथ न स्वप्रकाशं ज्ञानं तर्हि परस्यापि अदो न प्रकाशः, स्वप्रकाशरूपावेशनं हि असौ परस्य विदधत् बोधः प्रकाशो भवति परस्यापि, ततः स्वप्रकाशताशून्यो न असौ अर्थस्य प्रकाशः स्यात् भावान्तरवत् ॥ ७ ॥",
-              "en": "And if knowledge is not self-luminous (अथ न स्वप्रकाशं ज्ञानम्), then it cannot illuminate anything else either (परस्यापि अदो न प्रकाशः): for awareness illuminates another only by infusing it with its own self-luminous form (स्वप्रकाशरूपावेशनं परस्य विदधत्); hence devoid of self-luminosity, it cannot illuminate an object, just like any other insentient entity (भावान्तरवत्). (१.२.७)"
+              "en": "And if knowledge is not self-luminous (अथ न स्वप्रकाशं ज्ञानम्), then it cannot illuminate anything else either (परस्यापि अदो न प्रकाशः): for awareness illuminates another only by infusing it with its own self-luminous form (स्वप्रकाशरूपावेशनं परस्य विदधत्); hence devoid of self-luminosity, it cannot illuminate an object, just like any other insentient entity (भावान्तरवत्). (१.२.७)",
+              "hi": "यदि ज्ञान स्वप्रकाश नहीं है (अथ न स्वप्रकाशं ज्ञानम्), तो वह दूसरे का भी प्रकाशक नहीं हो सकता (परस्यापि अदो न प्रकाशः)—क्योंकि बोध दूसरे में अपने स्वप्रकाश रूप का आवेशन करते हुए ही उसका प्रकाशक बनता है (स्वप्रकाशरूपावेशनं परस्य विदधत्); अतः स्वप्रकाशता से शून्य होकर (स्वप्रकाशताशून्यः) वह किसी अन्य भाव की भाँति (भावान्तरवत्) अर्थ का प्रकाश नहीं बन सकता (न असौ अर्थस्य प्रकाशः स्यात्)। (१.२.७)"
             }
           ]
         }
@@ -757,7 +844,8 @@
           "sentences": [
             {
               "text": "जडोऽप्यसौ इत्थम् अर्थस्य प्रकाशो भविष्यति — इति सांख्यमतम् आशङ्कते —",
-              "en": "Anticipating the Sāṃkhya view (सांख्यमतम् आशङ्कते) that “even though insentient, it will illuminate objects in this way”—"
+              "en": "Anticipating the Sāṃkhya view (सांख्यमतम् आशङ्कते) that “even though insentient, it will illuminate objects in this way”—",
+              "hi": "जड होते हुए भी वह इस प्रकार अर्थ का प्रकाश हो जाएगा (जडोऽप्यसौ इत्थम् अर्थस्य प्रकाशो भविष्यति)—इस प्रकार सांख्यमत की आशङ्का करते हैं (सांख्यमतम् आशङ्कते)—"
             }
           ]
         }
@@ -771,7 +859,8 @@
       "verses": [
         {
           "text": "अथार्थस्य यथा रूपं धत्ते बुद्धिस्तथात्मनः ।\nचैतन्यमजडा सैवं जाड्ये नार्थप्रकाशता ॥ ८ ॥",
-          "en": "“Or if, just as the intellect takes on the form of the object (अथार्थस्य यथा रूपं धत्ते बुद्धिः), it likewise receives the consciousness of the Self (तथात्मनः चैतन्यम्)—then it becomes non-insentient itself (अजडा सा एवं); if it remains insentient, it cannot illuminate objects (जाड्ये नार्थप्रकाशता).” (१.२.८)"
+          "en": "“Or if, just as the intellect takes on the form of the object (अथार्थस्य यथा रूपं धत्ते बुद्धिः), it likewise receives the consciousness of the Self (तथात्मनः चैतन्यम्)—then it becomes non-insentient itself (अजडा सा एवं); if it remains insentient, it cannot illuminate objects (जाड्ये नार्थप्रकाशता).” (१.२.८)",
+          "hi": "अथवा जैसे बुद्धि अर्थ का रूप धारण करती है (अथार्थस्य यथा रूपं धत्ते बुद्धिः), वैसे ही वह आत्मा के चैतन्य को धारण कर ले (तथात्मनः चैतन्यम्)—तो इस प्रकार वह स्वयं अजड हो जाएगी (अजडा सा एवम्); और यदि जड रहे, तो अर्थ का प्रकाश नहीं हो सकता (जाड्ये नार्थप्रकाशता)। (१.२.८)"
         }
       ],
       "vimarsini": [
@@ -780,63 +869,78 @@
           "sentences": [
             {
               "text": "इह तावत् अर्थं जानामि — इत्यस्ति व्यवहारः ।",
-              "en": "Here (इह), there is indeed the convention “I know the object” (अर्थं जानामि इति व्यवहारः)."
+              "en": "Here (इह), there is indeed the convention “I know the object” (अर्थं जानामि इति व्यवहारः).",
+              "hi": "यहाँ ‘मैं अर्थ को जानता हूँ’ (अर्थं जानामि) ऐसा व्यवहार तो है ही (अस्ति व्यवहारः)।"
             },
             {
               "text": "तत्र अर्थस्य प्रकाशः — इत्येतावानेव परमार्थः तत् न अर्थस्य स्वं रूपम्, सर्वं प्रति तथात्वप्रसङ्गात्, न कंचित्प्रति वा इति सर्वज्ञम् अज्ञं वा जगत् स्यात् ।",
-              "en": "In this, the reality is simply “the illumination of the object” (अर्थस्य प्रकाशः इत्येतावानेव परमार्थः). That cannot be the object’s own nature (न अर्थस्य स्वं रूपम्), for then either it would shine for everyone (सर्वं प्रति तथात्वप्रसङ्गात्) or for no one (न कंचित्प्रति वा)—making the whole world either omniscient or ignorant (सर्वज्ञम् अज्ञं वा जगत् स्यात्)."
+              "en": "In this, the reality is simply “the illumination of the object” (अर्थस्य प्रकाशः इत्येतावानेव परमार्थः). That cannot be the object’s own nature (न अर्थस्य स्वं रूपम्), for then either it would shine for everyone (सर्वं प्रति तथात्वप्रसङ्गात्) or for no one (न कंचित्प्रति वा)—making the whole world either omniscient or ignorant (सर्वज्ञम् अज्ञं वा जगत् स्यात्).",
+              "hi": "उसमें परमार्थ बस इतना है कि ‘अर्थ का प्रकाश’ (अर्थस्य प्रकाशः इत्येतावानेव परमार्थः); वह अर्थ का अपना रूप नहीं हो सकता (न अर्थस्य स्वं रूपम्), क्योंकि तब या तो सबके प्रति वैसा होने का प्रसंग होगा (सर्वं प्रति तथात्वप्रसङ्गात्) या किसी के प्रति नहीं (न कंचित्प्रति वा)—जिससे सारा जगत् सर्वज्ञ या अज्ञ हो जाएगा (सर्वज्ञम् अज्ञं वा जगत् स्यात्)।"
             },
             {
               "text": "नापि अर्थे अन्यत एतद्रूपम् उपनिपतितम्, एष एव हि दोषः स्यात् ।",
-              "en": "Nor has this form descended upon the object from elsewhere (नापि अन्यत एतद्रूपम् उपनिपतितम्), for the very same flaw would apply (एष एव हि दोषः स्यात्)."
+              "en": "Nor has this form descended upon the object from elsewhere (नापि अन्यत एतद्रूपम् उपनिपतितम्), for the very same flaw would apply (एष एव हि दोषः स्यात्).",
+              "hi": "न ही कहीं अन्य से यह रूप अर्थ में उतर आया है (नापि अर्थे अन्यत एतद्रूपम् उपनिपतितम्), क्योंकि तब भी यही दोष होगा (एष एव हि दोषः स्यात्)।"
             },
             {
               "text": "तत् नूनम् अन्यत्रैव अयं धर्मः तत्त्वान्तरे, तत्रापि कथम् अर्थस्य प्रकाशः स्यात् इति नूनं तत्र तत्त्वान्तरे सोऽर्थः प्रतिबिम्बत्वेन उपसंक्रामति ।",
-              "en": "Therefore this property must reside elsewhere, in another principle (तत्त्वान्तरे); and for that principle to illuminate the object, the object must pass into it as a reflection (प्रतिबिम्बत्वेन उपसंक्रामति)."
+              "en": "Therefore this property must reside elsewhere, in another principle (तत्त्वान्तरे); and for that principle to illuminate the object, the object must pass into it as a reflection (प्रतिबिम्बत्वेन उपसंक्रामति).",
+              "hi": "अतः निश्चय ही यह धर्म किसी अन्य तत्त्व में रहता है (अन्यत्रैव अयं धर्मः तत्त्वान्तरे); और वहाँ भी अर्थ का प्रकाश कैसे हो—निश्चय ही उस तत्त्व में वह अर्थ प्रतिबिम्ब के रूप में संक्रान्त होता है (प्रतिबिम्बत्वेन उपसंक्रामति)।"
             },
             {
               "text": "तत् तत्त्वान्तरं सत्त्वप्राधान्यात् प्रतिबिम्बग्रहयोग्यं तमसाच्छादितत्वात् सकलप्रतिबिम्बनतो व्यावर्तितम्, भागे रजसा तमसोऽपसारणात् किंचिदेव प्रतिबिम्बकं गृह्णाति, तदेव बुद्धितत्त्वम् उच्यते ।",
-              "en": "That other principle, being fit to receive reflections through predominance of sattva (सत्त्वप्राधान्यात्), is prevented from reflecting everything because it is veiled by tamas (तमसाच्छादितत्वात्); when rajas removes tamas in one part (भागे रजसा तमसोऽपसारणात्), it receives just a particular reflection—and that is called the intellect-principle (बुद्धितत्त्वम्)."
+              "en": "That other principle, being fit to receive reflections through predominance of sattva (सत्त्वप्राधान्यात्), is prevented from reflecting everything because it is veiled by tamas (तमसाच्छादितत्वात्); when rajas removes tamas in one part (भागे रजसा तमसोऽपसारणात्), it receives just a particular reflection—and that is called the intellect-principle (बुद्धितत्त्वम्).",
+              "hi": "वह दूसरा तत्त्व सत्त्व की प्रधानता से प्रतिबिम्ब ग्रहण करने योग्य है (सत्त्वप्राधान्यात् प्रतिबिम्बग्रहयोग्यम्), तमस् से ढका होने के कारण सबके प्रतिबिम्बन से रुका रहता है (तमसाच्छादितत्वात् सकलप्रतिबिम्बनतो व्यावर्तितम्), और कहीं रजोगुण द्वारा तमस् के हटाए जाने से (भागे रजसा तमसोऽपसारणात्) कुछ ही प्रतिबिम्ब ग्रहण करता है—वही ‘बुद्धितत्त्व’ कहलाता है (तदेव बुद्धितत्त्वम् उच्यते)।"
             },
             {
               "text": "अर्थप्रतिबिम्बग्रहश्च ज्ञानम् अस्य वृत्तिरूपं पूर्वव्यपदेशतिरोधायाकदध्यादिपरिणामविलक्षणपरिणतिविशेषात्मकम् ।",
-              "en": "Its reception of the object’s reflection (अर्थप्रतिबिम्बग्रहः) is cognition (ज्ञानम्)—a modification (वृत्तिरूपम्) distinct from transformations like milk-into-curd that erase the earlier name (पूर्वव्यपदेशतिरोधायाकदध्यादिपरिणामविलक्षणपरिणतिविशेषात्मकम्)."
+              "en": "Its reception of the object’s reflection (अर्थप्रतिबिम्बग्रहः) is cognition (ज्ञानम्)—a modification (वृत्तिरूपम्) distinct from transformations like milk-into-curd that erase the earlier name (पूर्वव्यपदेशतिरोधायाकदध्यादिपरिणामविलक्षणपरिणतिविशेषात्मकम्).",
+              "hi": "अर्थ के प्रतिबिम्ब का ग्रहण ही (अर्थप्रतिबिम्बग्रहः) इस बुद्धि का वृत्तिरूप ज्ञान है (अस्य वृत्तिरूपं ज्ञानम्), जो पूर्व नाम को मिटा देने वाले दही आदि परिणाम से विलक्षण एक परिणतिविशेष है (पूर्वव्यपदेशतिरोधायाकदध्यादिपरिणामविलक्षणपरिणतिविशेषात्मकम्)।"
             },
             {
               "text": "एवम् ‘अर्थस्य’ तावत् ‘रूपं बुद्धिः’ धारयति ।",
-              "en": "Thus “the intellect holds the form of the object” (अर्थस्य रूपं बुद्धिः धारयति)."
+              "en": "Thus “the intellect holds the form of the object” (अर्थस्य रूपं बुद्धिः धारयति).",
+              "hi": "इस प्रकार ‘बुद्धि’ (बुद्धिः) ‘अर्थ का रूप’ (अर्थस्य रूपम्) धारण करती है (धारयति)।"
             },
             {
               "text": "इयच्च सत्त्वादीनां सुखदुःखमोहरूपतया भोग्यत्वात् जडम् इति दर्पणवत् अप्रकाशम् ।",
-              "en": "Yet all this, being composed of sattva, rajas, and tamas in the form of pleasure, pain, and delusion (सुखदुःखमोहरूपतया), is an object of enjoyment (भोग्यत्वात्), hence insentient and non-luminous like a mirror (दर्पणवत् अप्रकाशम्)."
+              "en": "Yet all this, being composed of sattva, rajas, and tamas in the form of pleasure, pain, and delusion (सुखदुःखमोहरूपतया), is an object of enjoyment (भोग्यत्वात्), hence insentient and non-luminous like a mirror (दर्पणवत् अप्रकाशम्).",
+              "hi": "और यह सब सत्त्व आदि के सुख-दुःख-मोहरूप होने से (सुखदुःखमोहरूपतया) भोग्य होने के कारण (भोग्यत्वात्) जड है (जडम्)—अतः दर्पण की तरह अप्रकाश है (दर्पणवत् अप्रकाशम्)।"
             },
             {
               "text": "न च भोग्यस्य अप्रकाशस्य तद्विरुद्धभोक्तृतारूपप्रकाशात्मकस्वभावसंभवो युक्त्यनुपाती इति तद्विलक्षणेन भोक्त्रा भवितव्यम् ।",
-              "en": "Nor is it reasonable (न युक्त्यनुपाती) for an insentient, non-luminous object of enjoyment to possess the opposite nature of a luminous enjoyer (भोक्तृतारूपप्रकाशात्मकस्वभावः)—so there must exist an enjoyer distinct from it (तद्विलक्षणेन भोक्त्रा भवितव्यम्)."
+              "en": "Nor is it reasonable (न युक्त्यनुपाती) for an insentient, non-luminous object of enjoyment to possess the opposite nature of a luminous enjoyer (भोक्तृतारूपप्रकाशात्मकस्वभावः)—so there must exist an enjoyer distinct from it (तद्विलक्षणेन भोक्त्रा भवितव्यम्).",
+              "hi": "अप्रकाश भोग्य में उसके विरुद्ध भोक्तृतारूप प्रकाशात्मक स्वभाव की सम्भावना युक्तियुक्त नहीं है (न युक्त्यनुपाती)—अतः उससे विलक्षण भोक्ता होना चाहिए (तद्विलक्षणेन भोक्त्रा भवितव्यम्)।"
             },
             {
               "text": "स च प्रकाशः — इत्येतावत्स्वभावः, स्वभावान्तरं हि अप्रकाशरूपं भोग्यं कथं भोक्तुः स्वभावतया संभाव्येत ।",
-              "en": "And that enjoyer has solely luminosity as its nature (प्रकाश इत्येतावत्स्वभावः); for how could another non-luminous, enjoyable nature be possible for the enjoyer?"
+              "en": "And that enjoyer has solely luminosity as its nature (प्रकाश इत्येतावत्स्वभावः); for how could another non-luminous, enjoyable nature be possible for the enjoyer?",
+              "hi": "और वह केवल प्रकाशस्वभाव है (प्रकाश इत्येतावत्स्वभावः)—अन्य अप्रकाशरूप भोग्य स्वभाव भला भोक्ता के स्वभाव के रूप में कैसे सम्भावित होगा (कथं भोक्तुः स्वभावतया संभाव्येत)?"
             },
             {
               "text": "स च प्रकाशमात्रस्वभावत्वेनैव यदि विश्वस्य प्रकाशः, तर्हि विश्वं युगपदेव प्रकाशेत, घटप्रकाशोऽपि पटप्रकाशः स्यात् इति विश्वं संकीर्येत ।",
-              "en": "If he illuminated the universe merely by having the nature of light (प्रकाशमात्रस्वभावत्वेनैव), then the entire universe would shine all at once (युगपदेव प्रकाशेत), and the cognition of a pot would be the cognition of a cloth—making the whole world confused (विश्वं संकीर्येत)."
+              "en": "If he illuminated the universe merely by having the nature of light (प्रकाशमात्रस्वभावत्वेनैव), then the entire universe would shine all at once (युगपदेव प्रकाशेत), and the cognition of a pot would be the cognition of a cloth—making the whole world confused (विश्वं संकीर्येत).",
+              "hi": "यदि वह केवल प्रकाशमात्र स्वभाव से ही विश्व का प्रकाश हो (प्रकाशमात्रस्वभावत्वेनैव), तो सारा विश्व एक साथ ही चमक उठे (विश्वं युगपदेव प्रकाशेत), और घटप्रकाश भी पटप्रकाश हो जाए—सारा विश्व संकीर्ण हो जाए (विश्वं संकीर्येत)।"
             },
             {
               "text": "स च अर्थात् अर्थप्रतिबिम्बात् तदाधाराच्च बुद्धितत्त्वात् अन्यः कथम् अर्थस्य प्रकाशः स्यात् असंबन्धात् ।",
-              "en": "And being distinct from the object-reflection and from the intellect supporting it (अर्थप्रतिबिम्बात् तदाधाराच्च बुद्धितत्त्वात् अन्यः), how could he illuminate the object, having no relation to it (असंबन्धात्)?"
+              "en": "And being distinct from the object-reflection and from the intellect supporting it (अर्थप्रतिबिम्बात् तदाधाराच्च बुद्धितत्त्वात् अन्यः), how could he illuminate the object, having no relation to it (असंबन्धात्)?",
+              "hi": "और वह अर्थप्रतिबिम्ब तथा उसके आधार बुद्धितत्त्व से भिन्न होकर (अर्थप्रतिबिम्बात् तदाधाराच्च बुद्धितत्त्वात् अन्यः) असम्बन्ध के कारण (असंबन्धात्) अर्थ का प्रकाश कैसे बने (कथम् अर्थस्य प्रकाशः स्यात्)?"
             },
             {
               "text": "तस्मात् बुद्धिरेव स्वच्छत्वात् प्रकाशप्रतिबिम्बमपि गृह्णाति ।",
-              "en": "Therefore the intellect itself (बुद्धिरेव), being clear (स्वच्छत्वात्), receives the reflection of light as well (प्रकाशप्रतिबिम्बमपि गृह्णाति)."
+              "en": "Therefore the intellect itself (बुद्धिरेव), being clear (स्वच्छत्वात्), receives the reflection of light as well (प्रकाशप्रतिबिम्बमपि गृह्णाति).",
+              "hi": "इसलिए बुद्धि ही (बुद्धिरेव) स्वच्छ होने से (स्वच्छत्वात्) प्रकाश का प्रतिबिम्ब भी ग्रहण करती है (प्रकाशप्रतिबिम्बमपि गृह्णाति)।"
             },
             {
               "text": "ततः प्रकाशप्रतिबिम्बपरिग्रहमहिमोपनतप्रकाशावेशबुद्धितत्त्वावेशितप्रतिबिम्बकनीलाद्यर्थपर्यन्तसंक्रान्तेः प्रकाशावेशस्य अर्थः प्रकाशते इति सिद्धो व्यवहारः ।",
-              "en": "Then, through the infusion of light reaching all the way to the reflected blue and other objects lodged in the intellect—which itself has received the infusion of light by virtue of holding the reflection of light—the object shines (अर्थः प्रकाशते), and worldly convention is established (सिद्धो व्यवहारः)."
+              "en": "Then, through the infusion of light reaching all the way to the reflected blue and other objects lodged in the intellect—which itself has received the infusion of light by virtue of holding the reflection of light—the object shines (अर्थः प्रकाशते), and worldly convention is established (सिद्धो व्यवहारः).",
+              "hi": "तब प्रकाश-प्रतिबिम्ब के ग्रहण की महिमा से प्राप्त प्रकाशावेश वाले बुद्धितत्त्व में आविष्ट नील आदि अर्थ-प्रतिबिम्ब तक प्रकाशावेश के संक्रमण से (प्रकाशावेशस्य) अर्थ प्रकाशित होता है (अर्थः प्रकाशते)—इस प्रकार व्यवहार सिद्ध होता है (सिद्धो व्यवहारः)।"
             },
             {
               "text": "तदेवं ज्ञानं जडबुद्धितत्त्वाव्यतिरेकात् जडमपि चित्प्रतिबिम्बयोगात् विषयस्य प्रकाशः — इति ।",
-              "en": "Thus knowledge, though insentient as non-different from the insentient intellect (जडबुद्धितत्त्वाव्यतिरेकात् जडमपि), illuminates the object through connection with the reflection of consciousness (चित्प्रतिबिम्बयोगात्)."
+              "en": "Thus knowledge, though insentient as non-different from the insentient intellect (जडबुद्धितत्त्वाव्यतिरेकात् जडमपि), illuminates the object through connection with the reflection of consciousness (चित्प्रतिबिम्बयोगात्).",
+              "hi": "इस प्रकार ज्ञान जड बुद्धितत्त्व से अव्यतिरिक्त होने के कारण जड होते हुए भी (जडबुद्धितत्त्वाव्यतिरेकात् जडमपि) चित्प्रतिबिम्ब के योग से (चित्प्रतिबिम्बयोगात्) विषय का प्रकाशक है (विषयस्य प्रकाशः)।"
             }
           ]
         },
@@ -845,7 +949,8 @@
           "sentences": [
             {
               "text": "एतदेव तावत् अनुचितम् — यत् प्रकाशात्मा पुमान् बुद्धौ प्रतिबिम्बम् अर्पयति, समानगुणे बिम्बकापेक्षया च विमले प्रतिबिम्बसंक्रान्तिदर्शनात्, रूपवति आदर्शे घटरूपप्रतिबिम्बवत्; आत्मबुद्ध्योश्च अतिवैलक्षण्यम्, आत्मापेक्षया च न बुद्धिर्विमला तत् भवतु तावत् एतत् — इति ‘अथ’ शब्देन सूचयति ।",
-              "en": "First of all, this very claim is improper (एतदेव तावत् अनुचितम्)—that the luminous Person casts a reflection into the intellect (प्रकाशात्मा पुमान् बुद्धौ प्रतिबिम्बम् अर्पयति): for reflections are seen to pass only into something sharing the same quality and clearer than the original (समानगुणे बिम्बकापेक्षया विमले), like a pot’s form in a mirror (आदर्शे घटरूपप्रतिबिम्बवत्). Yet Self and intellect are utterly dissimilar (अतिवैलक्षण्यम्), and compared to the Self the intellect is not pure (आत्मापेक्षया न बुद्धिर्विमला). Nevertheless, “let that pass for now” (भवतु तावत् एतत्)—this is hinted by the word “or if” (अथ)."
+              "en": "First of all, this very claim is improper (एतदेव तावत् अनुचितम्)—that the luminous Person casts a reflection into the intellect (प्रकाशात्मा पुमान् बुद्धौ प्रतिबिम्बम् अर्पयति): for reflections are seen to pass only into something sharing the same quality and clearer than the original (समानगुणे बिम्बकापेक्षया विमले), like a pot’s form in a mirror (आदर्शे घटरूपप्रतिबिम्बवत्). Yet Self and intellect are utterly dissimilar (अतिवैलक्षण्यम्), and compared to the Self the intellect is not pure (आत्मापेक्षया न बुद्धिर्विमला). Nevertheless, “let that pass for now” (भवतु तावत् एतत्)—this is hinted by the word “or if” (अथ).",
+              "hi": "पहले तो यही बात अनुचित है (एतदेव तावत् अनुचितम्) कि प्रकाशात्मा पुरुष बुद्धि में प्रतिबिम्ब अर्पित करता है (प्रकाशात्मा पुमान् बुद्धौ प्रतिबिम्बम् अर्पयति), क्योंकि प्रतिबिम्ब का संक्रमण समान गुण वाले और बिम्ब की अपेक्षा निर्मल पदार्थ में ही देखा जाता है (समानगुणे बिम्बकापेक्षया विमले प्रतिबिम्बसंक्रान्तिदर्शनात्)—जैसे दर्पण में घट के रूप का प्रतिबिम्ब (आदर्शे घटरूपप्रतिबिम्बवत्); जबकि आत्मा और बुद्धि में अत्यन्त विलक्षणता है (अतिवैलक्षण्यम्) और आत्मा की अपेक्षा बुद्धि निर्मल भी नहीं है (आत्मापेक्षया न बुद्धिर्विमला)। फिर भी ‘यह ठीक मान लें’ (भवतु तावत् एतत्)—यही ‘अथ’ शब्द से सूचित है (अथ शब्देन सूचयति)।"
             }
           ]
         },
@@ -854,7 +959,8 @@
           "sentences": [
             {
               "text": "किंतु प्रतिबिम्बवादेनापि न किंचित् प्रतिसमाहितं भवेत् — इति दर्शयति —",
-              "en": "Yet he shows that even by the reflection doctrine nothing is resolved (प्रतिबिम्बवादेनापि न किंचित् प्रतिसमाहितं भवेत्)—"
+              "en": "Yet he shows that even by the reflection doctrine nothing is resolved (प्रतिबिम्बवादेनापि न किंचित् प्रतिसमाहितं भवेत्)—",
+              "hi": "किन्तु प्रतिबिम्बवाद से भी कुछ समाधान नहीं होगा (प्रतिबिम्बवादेनापि न किंचित् प्रतिसमाहितं भवेत्)—यह दिखाते हैं (दर्शयति)—"
             }
           ]
         },
@@ -863,35 +969,43 @@
           "sentences": [
             {
               "text": "चैतन्यप्रतिबिम्बयोगे यदि तावत् तत्प्रतिबिम्बकमपि मुख्यं प्रकाशरूपमेव न भवति, तेनापि न किंचित् कृतं स्यात्, न हि प्रतिबिम्बितवह्निपुञ्ज आदर्शो दाह्यं दहेत् ।",
-              "en": "When connected with the reflection of consciousness (चैतन्यप्रतिबिम्बयोगे): if that reflection itself is not truly of the nature of primary light (मुख्यं प्रकाशरूपमेव न भवति), then it accomplishes nothing (न किंचित् कृतं स्यात्)—for a mirror reflecting a mass of fire does not burn fuel (न हि प्रतिबिम्बितवह्निपुञ्ज आदर्शो दाह्यं दहेत्)!"
+              "en": "When connected with the reflection of consciousness (चैतन्यप्रतिबिम्बयोगे): if that reflection itself is not truly of the nature of primary light (मुख्यं प्रकाशरूपमेव न भवति), then it accomplishes nothing (न किंचित् कृतं स्यात्)—for a mirror reflecting a mass of fire does not burn fuel (न हि प्रतिबिम्बितवह्निपुञ्ज आदर्शो दाह्यं दहेत्)!",
+              "hi": "चैतन्य-प्रतिबिम्ब के योग में (चैतन्यप्रतिबिम्बयोगे): यदि वह प्रतिबिम्ब मुख्य प्रकाशरूप ही नहीं है (मुख्यं प्रकाशरूपमेव न भवति), तो उससे कुछ भी नहीं सधेगा (तेनापि न किंचित् कृतं स्यात्)—क्योंकि आग का प्रतिबिम्ब धारण करने वाला दर्पण दाह्य (ईंधन) को नहीं जला सकता (न हि प्रतिबिम्बितवह्निपुञ्ज आदर्शो दाह्यं दहेत्)।"
             },
             {
               "text": "अथ मुख्यप्रकाशरूपमेव तत्प्रतिबिम्बकम्, तत् तर्हि बुद्धेरव्यतिरिक्तम् इति मुख्यप्रकाशरूपैव बुद्धिर्जाता इति ।",
-              "en": "If on the other hand that reflection really is of the nature of primary light (मुख्यप्रकाशरूपमेव), then being non-different from the intellect (बुद्धेरव्यतिरिक्तम्), the intellect itself becomes primary light (मुख्यप्रकाशरूपैव बुद्धिर्जाता)!"
+              "en": "If on the other hand that reflection really is of the nature of primary light (मुख्यप्रकाशरूपमेव), then being non-different from the intellect (बुद्धेरव्यतिरिक्तम्), the intellect itself becomes primary light (मुख्यप्रकाशरूपैव बुद्धिर्जाता)!",
+              "hi": "और यदि वह प्रतिबिम्ब मुख्य प्रकाशरूप ही है (अथ मुख्यप्रकाशरूपमेव तत्प्रतिबिम्बकम्), तो बुद्धि से अव्यतिरिक्त होने से (बुद्धेरव्यतिरिक्तम्) बुद्धि ही मुख्य प्रकाशरूप हो गई (मुख्यप्रकाशरूपैव बुद्धिर्जाता)!"
             },
             {
               "text": "यतो विरुद्धधर्माध्यासात् भीरुभिः एतत् कल्पितम् ।",
-              "en": "After all, timid thinkers invented this only out of fear of superimposing contradictory properties (विरुद्धधर्माध्यासात् भीरुभिः एतत् कल्पितम्)."
+              "en": "After all, timid thinkers invented this only out of fear of superimposing contradictory properties (विरुद्धधर्माध्यासात् भीरुभिः एतत् कल्पितम्).",
+              "hi": "विरुद्ध धर्मों के अध्यास से डरने वाले लोगों ने ही तो (विरुद्धधर्माध्यासात् भीरुभिः) यह कल्पना की थी (एतत् कल्पितम्)।"
             },
             {
               "text": "स एव पुनः जाज्वल्यमानं निजम् ओजो जृम्भयति, ततश्च सा बुद्धिरेव चिन्मयी स्यात्, किं पुरुषेण ।",
-              "en": "Yet that very flaw blazes forth again in full vigor (जाज्वल्यमानं निजम् ओजो जृम्भयति)—so the intellect itself would be made of consciousness (बुद्धिरेव चिन्मयी स्यात्); what need of a Puruṣa (किं पुरुषेण)?"
+              "en": "Yet that very flaw blazes forth again in full vigor (जाज्वल्यमानं निजम् ओजो जृम्भयति)—so the intellect itself would be made of consciousness (बुद्धिरेव चिन्मयी स्यात्); what need of a Puruṣa (किं पुरुषेण)?",
+              "hi": "वही दोष फिर से अपने प्रज्वलित ओज के साथ फैल रहा है (जाज्वल्यमानं निजम् ओजो जृम्भयति)—जिससे वह बुद्धि ही चिन्मयी हो जाएगी (बुद्धिरेव चिन्मयी स्यात्); तब पुरुष से क्या काम (किं पुरुषेण)?"
             },
             {
               "text": "एवम् अर्थप्रतिबिम्बकद्वारेण अर्थमयी — इत्यपि आयातो विज्ञानवादः ।",
-              "en": "Likewise, by holding the object’s reflection it becomes made of the object (अर्थमयी)—thus landing straight in Buddhist idealism (आयातो विज्ञानवादः)!"
+              "en": "Likewise, by holding the object’s reflection it becomes made of the object (अर्थमयी)—thus landing straight in Buddhist idealism (आयातो विज्ञानवादः)!",
+              "hi": "इसी तरह अर्थप्रतिबिम्ब के द्वार से वह अर्थमयी भी हो जाएगी (अर्थमयी)—तो फिर विज्ञानवाद ही आ गया (आयातो विज्ञानवादः)!"
             },
             {
               "text": "कुत एतस्याः तद्रूपत्वम् — इति, पूर्वकारणपरम्परातः — इति उत्तरं वाच्यम् ।",
-              "en": "If asked “whence does it acquire that object-form?” (कुत एतस्याः तद्रूपत्वम्), one must answer “from the preceding chain of causes” (पूर्वकारणपरम्परातः)."
+              "en": "If asked “whence does it acquire that object-form?” (कुत एतस्याः तद्रूपत्वम्), one must answer “from the preceding chain of causes” (पूर्वकारणपरम्परातः).",
+              "hi": "‘इसे वह रूप कहाँ से मिला’ (कुत एतस्याः तद्रूपत्वम्)—इसका उत्तर ‘पूर्व कारण-परम्परा से’ (पूर्वकारणपरम्परातः) देना होगा।"
             },
             {
               "text": "एवं सैव चेत् चिद्रूपा, प्राग्वत् नित्यताप्रसङ्गः; न चेत् चिद्रूपस्यापि नित्यता, तर्हि आत्मा न नित्यः कश्चिदस्ति, यस्य ज्ञानं नाम शक्तिः स्यात् — इति ज्ञानमात्रमेव अस्ति ।",
-              "en": "Thus if the intellect itself is conscious, permanence follows as before (प्राग्वत् नित्यताप्रसङ्गः); and if even what is conscious is not permanent (न चेत् चिद्रूपस्यापि नित्यता), then there is no permanent Self possessing a power called knowledge (न आत्मा नित्यः कश्चिदस्ति यस्य ज्ञानं नाम शक्तिः स्यात्)—only cognition itself exists (ज्ञानमात्रमेव अस्ति)."
+              "en": "Thus if the intellect itself is conscious, permanence follows as before (प्राग्वत् नित्यताप्रसङ्गः); and if even what is conscious is not permanent (न चेत् चिद्रूपस्यापि नित्यता), then there is no permanent Self possessing a power called knowledge (न आत्मा नित्यः कश्चिदस्ति यस्य ज्ञानं नाम शक्तिः स्यात्)—only cognition itself exists (ज्ञानमात्रमेव अस्ति).",
+              "hi": "इस प्रकार यदि वही बुद्धि चिद्रूपा है (सैव चेत् चिद्रूपा), तो पहले की भाँति नित्यता का प्रसंग आएगा (प्राग्वत् नित्यताप्रसङ्गः); और यदि चिद्रूप में भी नित्यता न हो (न चेत् चिद्रूपस्यापि नित्यता), तो ऐसा कोई नित्य आत्मा नहीं है (आत्मा न नित्यः कश्चिदस्ति) जिसकी ‘ज्ञान’ नाम की शक्ति हो (यस्य ज्ञानं नाम शक्तिः स्यात्)—अर्थात् केवल ज्ञानमात्र ही है (ज्ञानमात्रमेव अस्ति)।"
             },
             {
               "text": "योऽर्थप्रकाशरूपो बोधो यश्च विकल्पस्मृत्यादिरूपः तावता अर्थव्यवहारसिद्धेः — इति प्रसङ्गविपर्ययलाभः ‘ज्ञानं च चित्स्वरूपं चेत्’ इत्यादेः श्लोकद्वयस्य तात्पर्यम् ॥ ८ ॥",
-              "en": "Because all worldly dealings are accomplished solely by object-illuminating awareness and by conceptual thought, memory, and the like (तावता अर्थव्यवहारसिद्धेः)—thus gaining the desired reversal of the reductio (प्रसङ्गविपर्ययलाभः) is the purport of the two verses beginning with “And if knowledge has the nature of consciousness…” (ज्ञानं च चित्स्वरूपं चेत्). (१.२.८)"
+              "en": "Because all worldly dealings are accomplished solely by object-illuminating awareness and by conceptual thought, memory, and the like (तावता अर्थव्यवहारसिद्धेः)—thus gaining the desired reversal of the reductio (प्रसङ्गविपर्ययलाभः) is the purport of the two verses beginning with “And if knowledge has the nature of consciousness…” (ज्ञानं च चित्स्वरूपं चेत्). (१.२.८)",
+              "hi": "जो अर्थप्रकाशरूप बोध है और जो विकल्प-स्मृति आदि रूप हैं, उतने से ही अर्थव्यवहार की सिद्धि हो जाती है (तावता अर्थव्यवहारसिद्धेः)—इस प्रकार प्रसङ्गविपर्यय का लाभ (प्रसङ्गविपर्ययलाभः) ‘ज्ञानं च चित्स्वरूपं चेत्’ आदि दो श्लोकों का तात्पर्य है (श्लोकद्वयस्य तात्पर्यम्)। (१.२.८)"
             }
           ]
         }
@@ -956,7 +1070,8 @@
           "sentences": [
             {
               "text": "एवं ज्ञानं परीक्ष्य क्रियां परीक्षते —",
-              "en": "Having thus examined knowledge (एवं ज्ञानं परीक्ष्य), he now examines action (क्रियां परीक्षते)—"
+              "en": "Having thus examined knowledge (एवं ज्ञानं परीक्ष्य), he now examines action (क्रियां परीक्षते)—",
+              "hi": "इस प्रकार ज्ञान की परीक्षा करके (एवं ज्ञानं परीक्ष्य) अब क्रिया की परीक्षा करते हैं (क्रियां परीक्षते)—"
             }
           ]
         }
@@ -970,7 +1085,8 @@
       "verses": [
         {
           "text": "क्रियाप्यर्थस्य कायादेस्तत्तद्देशादिजातता ।\nनान्याऽदृष्टेर्न साप्येका क्रमिकैकस्य चोचिता ॥ ९ ॥",
-          "en": "“Action too is merely an entity’s—such as a body’s—arising in this or that place and so on (क्रियाप्यर्थस्य कायादेस्तत्तद्देशादिजातता), nothing else, since nothing else is seen (नान्याऽदृष्टेः); nor is a single sequential action fitting for a single substrate (न साप्येका क्रमिकैकस्य चोचिता).” (१.२.९)"
+          "en": "“Action too is merely an entity’s—such as a body’s—arising in this or that place and so on (क्रियाप्यर्थस्य कायादेस्तत्तद्देशादिजातता), nothing else, since nothing else is seen (नान्याऽदृष्टेः); nor is a single sequential action fitting for a single substrate (न साप्येका क्रमिकैकस्य चोचिता).” (१.२.९)",
+          "hi": "क्रिया भी शरीर आदि पदार्थ की उस-उस देश आदि में उत्पन्नता मात्र है (क्रियाप्यर्थस्य कायादेस्तत्तद्देशादिजातता), उससे अन्य नहीं—क्योंकि वैसी देखी नहीं जाती (नान्याऽदृष्टेः); और न ही क्रमवाली एक क्रिया एक आश्रय में उचित है (न साप्येका क्रमिकैकस्य चोचिता)। (१.२.९)"
         }
       ],
       "vimarsini": [
@@ -979,31 +1095,38 @@
           "sentences": [
             {
               "text": "इह परिस्पन्दरूपं तावत् गच्छति, चलति, पतति — इत्यादि यत् प्रतिभासगोचरम्, तत्र गृहदेशगतदेवदत्तस्वरूपात् अनन्तरं बाह्यदेशवर्तिदेवदत्तस्वरूपम् — इत्येतावत् उपलभ्यते, न तु तत्स्वरूपातिरिक्तां कांचित् अन्यां क्रियां प्रतीमः ।",
-              "en": "Here (इह), in what appears as physical motion—going, moving, falling, and the like (गच्छति, चलति, पतति)—we apprehend only Devadatta’s form in the house followed immediately by Devadatta’s form outside (बाह्यदेशवर्तिदेवदत्तस्वरूपम्); we perceive no other entity called “action” distinct from those forms (न तत्स्वरूपातिरिक्तां कांचित् अन्यां क्रियां प्रतीमः)."
+              "en": "Here (इह), in what appears as physical motion—going, moving, falling, and the like (गच्छति, चलति, पतति)—we apprehend only Devadatta’s form in the house followed immediately by Devadatta’s form outside (बाह्यदेशवर्तिदेवदत्तस्वरूपम्); we perceive no other entity called “action” distinct from those forms (न तत्स्वरूपातिरिक्तां कांचित् अन्यां क्रियां प्रतीमः).",
+              "hi": "यहाँ ‘जाता है, चलता है, गिरता है’ आदि (गच्छति, चलति, पतति इत्यादि) जो परिस्पन्दरूप प्रतीत होता है, उसमें घर में स्थित देवदत्त के स्वरूप के बाद बाहर स्थित देवदत्त का स्वरूप (बाह्यदेशवर्तिदेवदत्तस्वरूपम्)—इतना ही उपलब्ध होता है; उस स्वरूप से अतिरिक्त कोई अन्य क्रिया हमें नहीं प्रतीत होती (न तु तत्स्वरूपातिरिक्तां कांचित् अन्यां क्रियां प्रतीमः)।"
             },
             {
               "text": "‘देवदत्तो दिनं तिष्ठति’ इत्यत्र तु प्रभातकालाविष्टदेवदत्तस्वरूपं ततः प्रहरकालालिङ्गिततत्स्वरूपम् — इत्यादि भाति, ‘दुग्धं परिणमते’ इत्यत्र मधुरवस्तुरूपम् अम्लवस्तुरूपम् द्रवरूपं कठिनरूपम् — इत्यादि ।",
-              "en": "In “Devadatta stands all day” (देवदत्तो दिनं तिष्ठति), there shines Devadatta’s form qualified by morning, then by mid-day, and so on (प्रभातकालाविष्ट… प्रहरकालालिङ्गित…); in “milk transforms” (दुग्धं परिणमते), there appear sweet, sour, liquid, and solid forms (मधुरवस्तुरूपम् अम्लवस्तुरूपम् द्रवरूपं कठिनरूपम्)."
+              "en": "In “Devadatta stands all day” (देवदत्तो दिनं तिष्ठति), there shines Devadatta’s form qualified by morning, then by mid-day, and so on (प्रभातकालाविष्ट… प्रहरकालालिङ्गित…); in “milk transforms” (दुग्धं परिणमते), there appear sweet, sour, liquid, and solid forms (मधुरवस्तुरूपम् अम्लवस्तुरूपम् द्रवरूपं कठिनरूपम्).",
+              "hi": "‘देवदत्त दिन भर खड़ा रहता है’ (देवदत्तो दिनं तिष्ठति) में प्रातःकाल-विशिष्ट देवदत्त का स्वरूप और फिर प्रहरकाल-विशिष्ट स्वरूप आदि भासते हैं; ‘दूध परिणत होता है’ (दुग्धं परिणमते) में मधुर, अम्ल, द्रव और कठिन आदि रूप (मधुरवस्तुरूपम् अम्लवस्तुरूपम् द्रवरूपं कठिनरूपम्) भासते हैं।"
             },
             {
               "text": "एवं तद्देशतया तत्कालतया तदाकारतया च भाव एव भाति ।",
-              "en": "Thus only the entity itself shines as possessing that place, that time, and that form (तद्देशतया तत्कालतया तदाकारतया भाव एव भाति)."
+              "en": "Thus only the entity itself shines as possessing that place, that time, and that form (तद्देशतया तत्कालतया तदाकारतया भाव एव भाति).",
+              "hi": "इस प्रकार उस-उस देश, काल और आकार वाला (तद्देशतया तत्कालतया तदाकारतया च) केवल भाव ही भासता है (भाव एव भाति)।"
             },
             {
               "text": "सादृश्याच्च तत्र प्रत्यभिज्ञा भिन्नेऽपि कायकेशनखादाविव ।",
-              "en": "And recognition arises there solely through similarity even amid difference (सादृश्यात् प्रत्यभिज्ञा भिन्नेऽपि), as with hair, nails, and body (कायकेशनखादाविव)."
+              "en": "And recognition arises there solely through similarity even amid difference (सादृश्यात् प्रत्यभिज्ञा भिन्नेऽपि), as with hair, nails, and body (कायकेशनखादाविव).",
+              "hi": "और भिन्न होते हुए भी (भिन्नेऽपि) उसमें सादृश्य के कारण प्रत्यभिज्ञा होती है (सादृश्यात् प्रत्यभिज्ञा)—जैसे शरीर, केश और नख आदि में (कायकेशनखादाविव)।"
             },
             {
               "text": "देशाकारान्यत्वे तु कालान्यत्वम् अवश्यंभावि देशकालान्यत्वेऽपि, स्वरूपस्यैव देशत्वात्, कालभेदे च स्वरूपभेदात्, देशकालाकारा आकार एव यद्यपि पर्यवस्यन्ति, तथापि स्थूलदृष्ट्या अस्ति भेदः इति ते हि भेदेन बौद्धैरुच्यन्ते — इति तात्पर्यम् ।",
-              "en": "When place and form differ, time necessarily differs (कालान्यत्वम् अवश्यंभावि); and when place and time differ, form differs too, since place is the entity’s very form and temporal difference implies difference in form. Though place, time, and form all reduce to form alone (आकार एव पर्यवस्यन्ति), Buddhists speak of them separately from the standpoint of ordinary perception (स्थूलदृष्ट्या भेदः)."
+              "en": "When place and form differ, time necessarily differs (कालान्यत्वम् अवश्यंभावि); and when place and time differ, form differs too, since place is the entity’s very form and temporal difference implies difference in form. Though place, time, and form all reduce to form alone (आकार एव पर्यवस्यन्ति), Buddhists speak of them separately from the standpoint of ordinary perception (स्थूलदृष्ट्या भेदः).",
+              "hi": "देश और आकार की भिन्नता होने पर काल-भिन्नता अवश्यंभावी है (कालान्यत्वम् अवश्यंभावि), और देश-काल की भिन्नता में भी स्वरूप ही देश होने तथा कालभेद में स्वरूपभेद होने से आकारभेद भी; यद्यपि देश, काल और आकार सभी आकार में ही पर्यवसित होते हैं (आकार एव पर्यवस्यन्ति), तथापि स्थूल दृष्टि से भेद होने के कारण (स्थूलदृष्ट्या भेदः) बौद्ध लोग उन्हें अलग-अलग कहते हैं (भेदेन बौद्धैरुच्यन्ते)—यही तात्पर्य है।"
             },
             {
               "text": "एवं प्रत्यक्षेण न दृश्यते क्वचित् क्रिया, तदभावात् न तत्पूर्वकेण अनुमानेन, कार्यं च ग्रामप्राप्त्याद्युत्तरक्षणरूपं तद्देशवस्तुरूपादि इति कार्यान्यथानुपपत्त्यापि न सा कल्प्या ।",
-              "en": "Thus action is nowhere seen by perception (प्रत्यक्षेण न दृश्यते); lacking perception, it cannot be known by perception-based inference (न तत्पूर्वकेण अनुमानेन); and since the effect—such as reaching the village—is merely a subsequent moment consisting of the object in that place (तद्देशवस्तुरूपादि), action cannot be posited even by postulation from the effect (कार्यान्यथानुपपत्त्यापि न सा कल्प्या)."
+              "en": "Thus action is nowhere seen by perception (प्रत्यक्षेण न दृश्यते); lacking perception, it cannot be known by perception-based inference (न तत्पूर्वकेण अनुमानेन); and since the effect—such as reaching the village—is merely a subsequent moment consisting of the object in that place (तद्देशवस्तुरूपादि), action cannot be posited even by postulation from the effect (कार्यान्यथानुपपत्त्यापि न सा कल्प्या).",
+              "hi": "इस प्रकार प्रत्यक्ष से कहीं क्रिया नहीं दिखती (प्रत्यक्षेण न दृश्यते); उसके अभाव में प्रत्यक्षपूर्वक अनुमान से भी नहीं (न तत्पूर्वकेण अनुमानेन); और कार्य—ग्रामप्राप्ति आदि—उत्तरक्षणरूप तद्देशवस्तु ही है (तद्देशवस्तुरूपादि), अतः कार्यान्यथानुपपत्ति से भी उसकी कल्पना नहीं की जा सकती (कार्यान्यथानुपपत्त्यापि न सा कल्प्या)।"
             },
             {
               "text": "एवं प्रत्यक्षानुमानाभ्यां तस्या अदृष्टिः — इति साधकप्रमाणाभाव उक्तः ।",
-              "en": "Thus “from non-perception” (अदृष्टेः) states the absence of any establishing proof—whether perception or inference (साधकप्रमाणाभाव उक्तः)."
+              "en": "Thus “from non-perception” (अदृष्टेः) states the absence of any establishing proof—whether perception or inference (साधकप्रमाणाभाव उक्तः).",
+              "hi": "इस प्रकार प्रत्यक्ष और अनुमान द्वारा उसका न दिखना (प्रत्यक्षानुमानाभ्यां तस्या अदृष्टिः)—यही साधक प्रमाण का अभाव कहा गया है (साधकप्रमाणाभाव उक्तः)।"
             }
           ]
         },
@@ -1012,7 +1135,8 @@
           "sentences": [
             {
               "text": "बाधकमपि आह —",
-              "en": "He also states the sublating proof (बाधकमपि आह)—"
+              "en": "He also states the sublating proof (बाधकमपि आह)—",
+              "hi": "बाधक प्रमाण भी कहते हैं (बाधकमपि आह)—"
             }
           ]
         },
@@ -1021,23 +1145,28 @@
           "sentences": [
             {
               "text": "तत्र पूर्वापररूपता क्षणानां विकल्पबुद्ध्यानुसंधानात् न तु स्वात्मनि किंचित् पूर्वम् अपरं वा, वस्तुमात्रं हि तत् ।",
-              "en": "There (तत्र), the before-and-after structure of moments (पूर्वापररूपता क्षणानाम्) comes solely from conceptual synthesis (विकल्पबुद्ध्यानुसंधानात्); in itself no moment is prior or posterior (न स्वात्मनि किंचित् पूर्वम् अपरं वा), for each is bare reality (वस्तुमात्रं हि तत्)."
+              "en": "There (तत्र), the before-and-after structure of moments (पूर्वापररूपता क्षणानाम्) comes solely from conceptual synthesis (विकल्पबुद्ध्यानुसंधानात्); in itself no moment is prior or posterior (न स्वात्मनि किंचित् पूर्वम् अपरं वा), for each is bare reality (वस्तुमात्रं हि तत्).",
+              "hi": "यहाँ क्षणों में पूर्वापर रूपता (पूर्वापररूपता क्षणानाम्) विकल्प-बुद्धि के अनुसन्धान से होती है (विकल्पबुद्ध्यानुसंधानात्); अपने-आप में कोई क्षण न पूर्व है न अपर (न तु स्वात्मनि किंचित् पूर्वम् अपरं वा), क्योंकि वह वस्तुमात्र है (वस्तुमात्रं हि तत्)।"
             },
             {
               "text": "अतो विकल्पप्राणितं पूर्वापरीभूतत्वं क्रमरूपता क्रियायाः किंचित् क्षणं न वस्तु स्पृशति, ते हि क्षणा न अन्योन्यस्वरूपाविष्टाः इति कथम् ‘एका’ क्रिया, क्रमो हि भेदेन व्याप्तः अभिन्ने तदभावात्, भेदस्य विरुद्धम् ऐक्यम् इति कथं ‘क्रमिका एका च’ इति स्यात् ?",
-              "en": "Hence sequence—animated by conceptual thought (विकल्पप्राणितं पूर्वापरीभूतत्वम्)—never touches any real moment (किंचित् क्षणं न वस्तु स्पृशति); those moments never interpenetrate one another (न अन्योन्यस्वरूपाविष्टाः), so how could action be “one” (एका)? Sequence is pervaded by difference (क्रमो हि भेदेन व्याप्तः), being absent in the undivided; and unity is opposed to difference (भेदस्य विरुद्धम् ऐक्यम्)—so how could anything be both “sequential and one” (क्रमिका एका च)?"
+              "en": "Hence sequence—animated by conceptual thought (विकल्पप्राणितं पूर्वापरीभूतत्वम्)—never touches any real moment (किंचित् क्षणं न वस्तु स्पृशति); those moments never interpenetrate one another (न अन्योन्यस्वरूपाविष्टाः), so how could action be “one” (एका)? Sequence is pervaded by difference (क्रमो हि भेदेन व्याप्तः), being absent in the undivided; and unity is opposed to difference (भेदस्य विरुद्धम् ऐक्यम्)—so how could anything be both “sequential and one” (क्रमिका एका च)?",
+              "hi": "अतः विकल्प से प्राणित पूर्वापरीभाव अर्थात् क्रमरूपता (विकल्पप्राणितं पूर्वापरीभूतत्वं क्रमरूपता) किसी वास्तविक क्षण को नहीं छूती (किंचित् क्षणं न वस्तु स्पृशति); वे क्षण परस्पर एक-दूसरे के स्वरूप में आविष्ट नहीं होते (न अन्योन्यस्वरूपाविष्टाः)—तो क्रिया ‘एक’ कैसे होगी (कथम् एका)? क्रम भेद से व्याप्त होता है (क्रमो हि भेदेन व्याप्तः), और भेद का विरोधी ऐक्य है (भेदस्य विरुद्धम् ऐक्यम्)—तो कोई वस्तु ‘क्रमिका और एक’ कैसे हो सकती है (कथं क्रमिका एका च इति स्यात्)?"
             },
             {
               "text": "अथ एकत्र आश्रयेऽवस्थानात् एका, तत्रापि तत्क्षणातिरिक्तो न कश्चित् आश्रयोऽनुभूयते, क्षणा एव हि प्रबन्धवृत्तयो भान्ति ।",
-              "en": "If it is called “one” by resting in a single substrate (एकत्र आश्रयेऽवस्थानात् एका), there too no substrate distinct from those moments is experienced (तत्क्षणातिरिक्तो न कश्चित् आश्रयोऽनुभूयते); only moments in continuous succession shine forth (क्षणा एव प्रबन्धवृत्तयो भान्ति)."
+              "en": "If it is called “one” by resting in a single substrate (एकत्र आश्रयेऽवस्थानात् एका), there too no substrate distinct from those moments is experienced (तत्क्षणातिरिक्तो न कश्चित् आश्रयोऽनुभूयते); only moments in continuous succession shine forth (क्षणा एव प्रबन्धवृत्तयो भान्ति).",
+              "hi": "यदि कहें कि एक आश्रय में रहने से वह एक है (एकत्र आश्रयेऽवस्थानात् एका), तो वहाँ भी उन क्षणों से अतिरिक्त कोई आश्रय नहीं अनुभूत होता (तत्क्षणातिरिक्तो न कश्चित् आश्रयोऽनुभूयते)—केवल लगातार प्रवाहित क्षण ही भासते हैं (क्षणा एव हि प्रबन्धवृत्तयो भान्ति)।"
             },
             {
               "text": "किं च तथाभूतैर्भिन्नदेशकालाकारैः क्रियाक्षणैराविष्ट आश्रयः कथमेकः स्यात् ?",
-              "en": "Moreover (किं च), how could a substrate occupied by action-moments of differing place, time, and form (भिन्नदेशकालाकारैः क्रियाक्षणैराविष्टः) remain one (कथमेकः स्यात्)?"
+              "en": "Moreover (किं च), how could a substrate occupied by action-moments of differing place, time, and form (भिन्नदेशकालाकारैः क्रियाक्षणैराविष्टः) remain one (कथमेकः स्यात्)?",
+              "hi": "और वैसे भिन्न देश-काल-आकार वाले क्रिया-क्षणों से आविष्ट आश्रय (भिन्नदेशकालाकारैः क्रियाक्षणैराविष्ट आश्रयः) एक कैसे हो सकता है (कथमेकः स्यात्)?"
             },
             {
               "text": "अत एव ‘देवदत्तोऽयम्, स एव ग्रामं प्राप्तः’ इति सादृश्यात् भवन्ती प्रत्यभिज्ञा न ऐक्यं वास्तवं गमयितुमलम् ॥ ९ ॥",
-              "en": "Precisely for this reason (अत एव), the recognition “this is that same Devadatta who reached the village” (देवदत्तोऽयम् स एव ग्रामं प्राप्तः), arising from similarity (सादृश्यात्), cannot prove real unity (न ऐक्यं वास्तवं गमयितुमलम्). (१.२.९)"
+              "en": "Precisely for this reason (अत एव), the recognition “this is that same Devadatta who reached the village” (देवदत्तोऽयम् स एव ग्रामं प्राप्तः), arising from similarity (सादृश्यात्), cannot prove real unity (न ऐक्यं वास्तवं गमयितुमलम्). (१.२.९)",
+              "hi": "इसीलिए (अत एव) ‘यह वही देवदत्त है जो ग्राम पहुँचा’ (देवदत्तोऽयम् स एव ग्रामं प्राप्तः)—ऐसी सादृश्यजन्य प्रत्यभिज्ञा (सादृश्यात् भवन्ती प्रत्यभिज्ञा) वास्तविक ऐक्य को सिद्ध करने में समर्थ नहीं है (न ऐक्यं वास्तवं गमयितुमलम्)। (१.२.९)"
             }
           ]
         }
@@ -1074,7 +1203,8 @@
           "sentences": [
             {
               "text": "एवं ज्ञानं क्रियां च परीक्ष्य, यस्मिन् सति ते संबद्धे सर्वज्ञत्वसर्वकर्तृतारूपैश्वर्यप्रसाधनाय प्रभवतः, तं संबन्धं ध्वंसयितुं तद्विषयं प्रमाणाभावं तावदाह —",
-              "en": "Having thus examined knowledge and action (एवं ज्ञानं क्रियां च परीक्ष्य), in order to demolish the relation (संबन्धं ध्वंसयितुम्) through which, once connected, they would establish sovereignty consisting in omniscience and omnipotence (सर्वज्ञत्वसर्वकर्तृतारूपैश्वर्यप्रसाधनाय), he first points out the lack of proof for it (तद्विषयं प्रमाणाभावम्)—"
+              "en": "Having thus examined knowledge and action (एवं ज्ञानं क्रियां च परीक्ष्य), in order to demolish the relation (संबन्धं ध्वंसयितुम्) through which, once connected, they would establish sovereignty consisting in omniscience and omnipotence (सर्वज्ञत्वसर्वकर्तृतारूपैश्वर्यप्रसाधनाय), he first points out the lack of proof for it (तद्विषयं प्रमाणाभावम्)—",
+              "hi": "इस प्रकार ज्ञान और क्रिया की परीक्षा करके (एवं ज्ञानं क्रियां च परीक्ष्य), जिसके होने पर दोनों सम्बद्ध होकर सर्वज्ञत्व-सर्वकर्तृतारूप ऐश्वर्य सिद्ध कर पातीं (सर्वज्ञत्वसर्वकर्तृतारूपैश्वर्यप्रसाधनाय), उस सम्बन्ध को ध्वस्त करने के लिए (तं संबन्धं ध्वंसयितुम्) पहले उसके विषय में प्रमाणाभाव कहते हैं (तद्विषयं प्रमाणाभावं तावदाह)—"
             }
           ]
         }
@@ -1088,7 +1218,8 @@
       "verses": [
         {
           "text": "तत्र तत्र स्थिते तत्तद्भवतीत्येव दृश्यते ।\nनान्यन्नान्योऽस्ति संबन्धः कार्यकारणभावतः ॥ १० ॥",
-          "en": "“When this and that are present, this and that occur—this alone is seen (तत्र तत्र स्थिते तत्तद्भवतीत्येव दृश्यते), nothing more (नान्यत्); and there is no relation other than cause and effect (नान्योऽस्ति संबन्धः कार्यकारणभावतः).” (१.२.१०)"
+          "en": "“When this and that are present, this and that occur—this alone is seen (तत्र तत्र स्थिते तत्तद्भवतीत्येव दृश्यते), nothing more (नान्यत्); and there is no relation other than cause and effect (नान्योऽस्ति संबन्धः कार्यकारणभावतः).” (१.२.१०)",
+          "hi": "वहाँ-वहाँ स्थित होने पर वह-वह होता है—इतना ही देखा जाता है (तत्र तत्र स्थिते तत्तद्भवतीत्येव दृश्यते), अन्य कुछ नहीं (नान्यत्); और कार्यकारणभाव से भिन्न कोई अन्य सम्बन्ध नहीं है (नान्योऽस्ति संबन्धः कार्यकारणभावतः)। (१.२.१०)"
         }
       ],
       "vimarsini": [
@@ -1097,19 +1228,23 @@
           "sentences": [
             {
               "text": "मृत्पिण्डे सति स्तूपकः, तत्र सति शिविको यावत् घटः इत्येवं भावक्षणा एव उपलभ्यन्ते, न अधिकं किंचित् प्रत्यक्षेण अवभासते, नापि अनुमानेन — इति क्रियायामिव वाच्यम् ।",
-              "en": "When there is a lump of clay, a mound arises; when that is present, a rising vessel-form, and finally a pot (मृत्पिण्डे सति स्तूपकः… यावत् घटः)—only such moments of entities are apprehended (भावक्षणा एव उपलभ्यन्ते). Nothing extra shines to perception (न अधिकं किंचित् प्रत्यक्षेण अवभासते), nor to inference (नापि अनुमानेन)—just as argued in the case of action (क्रियायामिव वाच्यम्)."
+              "en": "When there is a lump of clay, a mound arises; when that is present, a rising vessel-form, and finally a pot (मृत्पिण्डे सति स्तूपकः… यावत् घटः)—only such moments of entities are apprehended (भावक्षणा एव उपलभ्यन्ते). Nothing extra shines to perception (न अधिकं किंचित् प्रत्यक्षेण अवभासते), nor to inference (नापि अनुमानेन)—just as argued in the case of action (क्रियायामिव वाच्यम्).",
+              "hi": "मिट्टी के पिण्ड के होने पर स्तूपक (घेरा), उसके होने पर शिविक, और अन्त में घट (मृत्पिण्डे सति स्तूपकः… यावत् घटः)—इस प्रकार भाव-क्षण ही उपलब्ध होते हैं (भावक्षणा एव उपलभ्यन्ते); प्रत्यक्ष से कुछ अतिरिक्त नहीं भासता (न अधिकं किंचित् प्रत्यक्षेण अवभासते) और अनुमान से भी नहीं (नापि अनुमानेन)—ऐसा क्रिया की ही तरह कहना चाहिए (क्रियायामिव वाच्यम्)।"
             },
             {
               "text": "सर्वत्र आधाराधेयभावादौ अयमेव पन्थाः — पृथग्रूपकुण्डबदरक्षणान्तरं निरन्तरात्मकविशिष्टकुण्डबदरोदयः — इति ।",
-              "en": "Everywhere—in container-contained relations and the like (आधाराधेयभावादौ)—the same path holds: after separate moments of bowl and jujube comes the arising of a contiguous qualified bowl-and-jujube moment (पृथग्रूपकुण्डबदरक्षणान्तरं निरन्तरात्मकविशिष्टकुण्डबदरोदयः)."
+              "en": "Everywhere—in container-contained relations and the like (आधाराधेयभावादौ)—the same path holds: after separate moments of bowl and jujube comes the arising of a contiguous qualified bowl-and-jujube moment (पृथग्रूपकुण्डबदरक्षणान्तरं निरन्तरात्मकविशिष्टकुण्डबदरोदयः).",
+              "hi": "सर्वत्र आधार-आधेयभाव आदि में (सर्वत्र आधाराधेयभावादौ) यही मार्ग है (अयमेव पन्थाः)—पृथक्-पृथक् कुण्ड और बेर के क्षणों के बाद निरन्तर संयुक्त विशिष्ट कुण्ड-बेर का उदय (पृथग्रूपकुण्डबदरक्षणान्तरं निरन्तरात्मकविशिष्टकुण्डबदरोदयः)।"
             },
             {
               "text": "अयमेव च भावो भावान्तरेण सह नियतपूर्वापरतया विकल्पेन व्यवह्रियमाणः कार्यकारणभावः — इति अभिधीयते ।",
-              "en": "And this very entity, spoken of conceptually in fixed before-and-after sequence with another entity (नियतपूर्वापरतया विकल्पेन व्यवह्रियमाणः), is called the relation of cause and effect (कार्यकारणभावः)."
+              "en": "And this very entity, spoken of conceptually in fixed before-and-after sequence with another entity (नियतपूर्वापरतया विकल्पेन व्यवह्रियमाणः), is called the relation of cause and effect (कार्यकारणभावः).",
+              "hi": "और यही भाव दूसरे भाव के साथ नियत पूर्वापरता के कारण (नियतपूर्वापरतया) विकल्प से व्यवहृत होता हुआ (विकल्पेन व्यवह्रियमाणः) ‘कार्यकारणभाव’ कहलाता है (कार्यकारणभावः इति अभिधीयते)।"
             },
             {
               "text": "न च ज्ञानक्रियाभ्यां सह आत्मनः कार्यकारणभावः आत्मनस्तत्कार्यत्वाभावात्, ज्ञानस्य च स्वसामग्रीकार्यत्वात्, क्रियायाश्च अभावात् इति न ज्ञानक्रियासंबन्धो यतो ज्ञातृत्वकर्तृत्वे स्याताम् ॥ १० ॥",
-              "en": "Nor does the Self have a causal relation with knowledge and action (न ज्ञानक्रियाभ्यां सह आत्मनः कार्यकारणभावः): the Self is not their effect (तत्कार्यत्वाभावात्), knowledge is the effect of its own causal apparatus (स्वसामग्रीकार्यत्वात्), and action does not exist (क्रियायाश्च अभावात्). Hence there is no relation to knowledge and action from which being a knower and an agent could arise (यतो ज्ञातृत्वकर्तृत्वे स्याताम्). (१.२.१०)"
+              "en": "Nor does the Self have a causal relation with knowledge and action (न ज्ञानक्रियाभ्यां सह आत्मनः कार्यकारणभावः): the Self is not their effect (तत्कार्यत्वाभावात्), knowledge is the effect of its own causal apparatus (स्वसामग्रीकार्यत्वात्), and action does not exist (क्रियायाश्च अभावात्). Hence there is no relation to knowledge and action from which being a knower and an agent could arise (यतो ज्ञातृत्वकर्तृत्वे स्याताम्). (१.२.१०)",
+              "hi": "और ज्ञान तथा क्रिया के साथ आत्मा का कार्यकारणभाव नहीं है (न च ज्ञानक्रियाभ्यां सह आत्मनः कार्यकारणभावः)—क्योंकि आत्मा उनका कार्य नहीं है (आत्मनस्तत्कार्यत्वाभावात्), ज्ञान अपनी सामग्री का कार्य है (ज्ञानस्य च स्वसामग्रीकार्यत्वात्), और क्रिया का तो अभाव ही है (क्रियायाश्च अभावात्)—अतः ज्ञान-क्रिया से कोई सम्बन्ध नहीं जिससे ज्ञातृत्व और कर्तृत्व हो सकें (न ज्ञानक्रियासंबन्धो यतो ज्ञातृत्वकर्तृत्वे स्याताम्)। (१.२.१०)"
             }
           ]
         }
@@ -1138,7 +1273,8 @@
           "sentences": [
             {
               "text": "एवं प्रमाणं पराकृत्य, संबन्धे बाधकं सामान्यविशेषमुखेन निरूपयति —",
-              "en": "Having thus rejected the establishing proof (प्रमाणं पराकृत्य), he sets forth the sublating proof against relation both in general and in particular (सामान्यविशेषमुखेन निरूपयति)—"
+              "en": "Having thus rejected the establishing proof (प्रमाणं पराकृत्य), he sets forth the sublating proof against relation both in general and in particular (सामान्यविशेषमुखेन निरूपयति)—",
+              "hi": "इस प्रकार प्रमाण को निरस्त करके (एवं प्रमाणं पराकृत्य) अब सम्बन्ध में बाधक प्रमाण को सामान्य और विशेष के मुख से निरूपित करते हैं (संबन्धे बाधकं सामान्यविशेषमुखेन निरूपयति)—"
             }
           ]
         }
@@ -1152,7 +1288,8 @@
       "verses": [
         {
           "text": "द्विष्ठस्यानेकरूपत्वात् सिद्धस्यान्यानपेक्षणात् ।\nपारतन्त्र्याद्ययोगाच्च तेन कर्तापि कल्पितः ॥ ११ ॥",
-          "en": "“Because what resides in two things must have multiple natures (द्विष्ठस्यानेकरूपत्वात्), because what is already established depends on nothing else (सिद्धस्यान्यानपेक्षणात्), and because dependence and the like are impossible (पारतन्त्र्याद्ययोगाच्च)—hence the agent too is merely imagined (तेन कर्तापि कल्पितः).” (१.२.११)"
+          "en": "“Because what resides in two things must have multiple natures (द्विष्ठस्यानेकरूपत्वात्), because what is already established depends on nothing else (सिद्धस्यान्यानपेक्षणात्), and because dependence and the like are impossible (पारतन्त्र्याद्ययोगाच्च)—hence the agent too is merely imagined (तेन कर्तापि कल्पितः).” (१.२.११)",
+          "hi": "दो में स्थित वस्तु के अनेकरूप होने से (द्विष्ठस्यानेकरूपत्वात्), सिद्ध वस्तु को किसी अन्य की अपेक्षा न होने से (सिद्धस्यान्यानपेक्षणात्), तथा पारतन्त्र्य आदि की अयोग्यता से (पारतन्त्र्याद्ययोगाच्च)—इसी कारण कर्ता भी कल्पित ही है (तेन कर्तापि कल्पितः)। (१.२.११)"
         }
       ],
       "vimarsini": [
@@ -1161,50 +1298,61 @@
           "sentences": [
             {
               "text": "संबन्धस्तावत् परस्परप्राप्तिरूपो द्वयोः प्राप्तिभाजोरेकस्तिष्ठति — इति सामान्यलक्षणम् ।",
-              "en": "First, the general definition of relation (सामान्यलक्षणम्) is that, having the nature of mutual contact (परस्परप्राप्तिरूपः), it abides as one thing in two related items (द्वयोः प्राप्तिभाजोरेकस्तिष्ठति)."
+              "en": "First, the general definition of relation (सामान्यलक्षणम्) is that, having the nature of mutual contact (परस्परप्राप्तिरूपः), it abides as one thing in two related items (द्वयोः प्राप्तिभाजोरेकस्तिष्ठति).",
+              "hi": "परस्पर प्राप्तिरूप सम्बन्ध (परस्परप्राप्तिरूपः) दो प्राप्तिकर्ताओं में एक होकर रहता है (द्वयोः प्राप्तिभाजोरेकस्तिष्ठति)—यही सामान्यलक्षण है (सामान्यलक्षणम्)।"
             },
             {
               "text": "तच्च कथं ?",
-              "en": "Yet how is that possible (तच्च कथम्)?"
+              "en": "Yet how is that possible (तच्च कथम्)?",
+              "hi": "परन्तु वह कैसे सम्भव है (तच्च कथम्)?"
             },
             {
               "text": "न हि एकत्र विश्रमिताशेषशरीरसारोऽन्यत्र विश्रमितुम् अलम् स्वरूपभेदप्रसङ्गात् ।",
-              "en": "For something whose entire bodily essence rests in one place cannot simultaneously rest in another (एकत्र विश्रमिताशेषशरीरसारोऽन्यत्र विश्रमितुम् अलम्), or else its nature would split in two (स्वरूपभेदप्रसङ्गात्)."
+              "en": "For something whose entire bodily essence rests in one place cannot simultaneously rest in another (एकत्र विश्रमिताशेषशरीरसारोऽन्यत्र विश्रमितुम् अलम्), or else its nature would split in two (स्वरूपभेदप्रसङ्गात्).",
+              "hi": "जिसका समस्त शरीरसार एक स्थान पर विश्रान्त हो चुका है, वह अन्यत्र कैसे विश्रान्त हो सकता है (एकत्र विश्रमिताशेषशरीरसारोऽन्यत्र विश्रमितुम् अलम्)—क्योंकि इससे स्वरूप-भेद का प्रसंग होगा (स्वरूपभेदप्रसङ्गात्)।"
             },
             {
               "text": "एतेन संयोगसमवायौ तन्मूलाश्च अन्येऽपि संबन्धा बाधविधुरां धुरम् अध्यारोपिता मन्तव्याः ।",
-              "en": "By this, conjunction and inherence (संयोगसमवायौ)—and all other relations rooted in them (तन्मूलाश्च अन्येऽपि संबन्धाः)—must be understood as driven to an utterly untenable position (बाधविधुरां धुरम् अध्यारोपिताः)."
+              "en": "By this, conjunction and inherence (संयोगसमवायौ)—and all other relations rooted in them (तन्मूलाश्च अन्येऽपि संबन्धाः)—must be understood as driven to an utterly untenable position (बाधविधुरां धुरम् अध्यारोपिताः).",
+              "hi": "इससे संयोग और समवाय (संयोगसमवायौ) तथा उनके मूल वाले अन्य सभी सम्बन्ध (तन्मूलाश्च अन्येऽपि संबन्धाः) बाध-ग्रस्त असम्भव स्थिति में पड़े हुए समझे जाने चाहिए (बाधविधुरां धुरम् अध्यारोपिता मन्तव्याः)।"
             },
             {
               "text": "योऽपि चेतनेषु तत्कल्पनया च अचेतनेषु पारतन्त्र्यात्मा संबन्धो व्यवह्रियते, तत्र सिद्धस्य न पारतन्त्र्यम् अस्ति सिद्धत्वादेव, असिद्धस्य नतरां निःस्वरूपस्य ताद्धर्म्यायोगात् ।",
-              "en": "And as for the relation of dependence (पारतन्त्र्यात्मा संबन्धः) spoken of in conscious beings—and figuratively in the insentient (तत्कल्पनया अचेतनेषु)—what is already established has no dependence precisely because it is established (सिद्धस्य न पारतन्त्र्यं सिद्धत्वादेव); and what is unestablished even less so, since something without nature cannot possess that property (निःस्वरूपस्य ताद्धर्म्यायोगात्)."
+              "en": "And as for the relation of dependence (पारतन्त्र्यात्मा संबन्धः) spoken of in conscious beings—and figuratively in the insentient (तत्कल्पनया अचेतनेषु)—what is already established has no dependence precisely because it is established (सिद्धस्य न पारतन्त्र्यं सिद्धत्वादेव); and what is unestablished even less so, since something without nature cannot possess that property (निःस्वरूपस्य ताद्धर्म्यायोगात्).",
+              "hi": "चेतनों में तथा उनकी कल्पना से अचेतनों में (चेतनेषु तत्कल्पनया च अचेतनेषु) जो पारतन्त्र्यात्मक सम्बन्ध व्यवहृत होता है (पारतन्त्र्यात्मा संबन्धः व्यवह्रियते), उसमें सिद्ध वस्तु को तो सिद्ध होने के कारण ही पारतन्त्र्य नहीं होता (सिद्धस्य न पारतन्त्र्यं सिद्धत्वादेव); और असिद्ध, निःस्वरूप वस्तु में वह धर्म हो ही नहीं सकता (असिद्धस्य नतरां निःस्वरूपस्य ताद्धर्म्यायोगात्)।"
             },
             {
               "text": "एवमपेक्षायामपि वाच्यम् ।",
-              "en": "The same must be said of “expectation/need” as well (एवमपेक्षायामपि वाच्यम्)."
+              "en": "The same must be said of “expectation/need” as well (एवमपेक्षायामपि वाच्यम्).",
+              "hi": "यही बात ‘अपेक्षा’ के विषय में भी कहनी चाहिए (एवमपेक्षायामपि वाच्यम्)।"
             },
             {
               "text": "द्वे च रूपे कथं श्लिष्यतः ?",
-              "en": "And how can two distinct forms unite (द्वे रूपे कथं श्लिष्यतः)?"
+              "en": "And how can two distinct forms unite (द्वे रूपे कथं श्लिष्यतः)?",
+              "hi": "और दो रूप परस्पर कैसे मिल सकते हैं (द्वे च रूपे कथं श्लिष्यतः)?"
             },
             {
               "text": "द्वयोरेकत्वानुपपत्तेः; एकत्वे वा कः श्लेषः ?",
-              "en": "For two cannot be one (द्वयोरेकत्वानुपपत्तेः); and if they are already one, what union is there (एकत्वे वा कः श्लेषः)?"
+              "en": "For two cannot be one (द्वयोरेकत्वानुपपत्तेः); and if they are already one, what union is there (एकत्वे वा कः श्लेषः)?",
+              "hi": "क्योंकि दो का एक होना अनुपपन्न है (द्वयोरेकत्वानुपपत्तेः), और एक ही होने पर कैसा मेल (एकत्वे वा कः श्लेषः)?"
             },
             {
               "text": "तस्मात् ज्ञानसंबन्धात् ‘ज्ञाता’ इति यथा विकल्पकल्पितोऽर्थो न वस्तु तथा क्रियासंबन्धात् ‘कर्ता’ इत्यपि कल्पनामात्रम् — इति पूर्वपक्षस्य संक्षेपः ।",
-              "en": "Therefore (तस्मात्), just as “knower” (ज्ञाता) through relation to knowledge is a conceptually imagined notion rather than a real thing (विकल्पकल्पितोऽर्थो न वस्तु), so too “agent” (कर्ता) through relation to action is mere imagination (कल्पनामात्रम्)—such is the summary of the prima facie view (पूर्वपक्षस्य संक्षेपः)."
+              "en": "Therefore (तस्मात्), just as “knower” (ज्ञाता) through relation to knowledge is a conceptually imagined notion rather than a real thing (विकल्पकल्पितोऽर्थो न वस्तु), so too “agent” (कर्ता) through relation to action is mere imagination (कल्पनामात्रम्)—such is the summary of the prima facie view (पूर्वपक्षस्य संक्षेपः).",
+              "hi": "इसलिए (तस्मात्) जैसे ज्ञान-सम्बन्ध से ‘ज्ञाता’ विकल्पकल्पित अर्थ है, वास्तविक वस्तु नहीं (विकल्पकल्पितोऽर्थो न वस्तु), वैसे ही क्रिया-सम्बन्ध से ‘कर्ता’ भी कल्पना मात्र है (कल्पनामात्रम्)—यही पूर्वपक्ष का संक्षेप है (पूर्वपक्षस्य संक्षेपः)।"
             },
             {
               "text": "इति शिवम् ॥ ११ ॥",
-              "en": "May all be auspicious (इति शिवम्)! (१.२.११)"
+              "en": "May all be auspicious (इति शिवम्)! (१.२.११)",
+              "hi": "सब कल्याणमय हो (इति शिवम्)! (१.२.११)"
             }
           ]
         },
         {
           "type": "colophon",
           "text": "इति श्रीमदाचार्याभिनवगुप्तविरचितायां प्रत्यभिज्ञासूत्रविमर्शिन्यां ज्ञानाधिकारे पूर्वपक्षविवृतिर्नाम द्वितीयमाह्निकम् ॥ २ ॥",
-          "en": "Thus ends the Second Āhnika entitled “Exposition of the Prima Facie View” (पूर्वपक्षविवृतिर्नाम द्वितीयमाह्निकम्) in the Jñānādhikāra (ज्ञानाधिकारे) of the Pratyabhijñāsūtravimarśinī (प्रत्यभिज्ञासूत्रविमर्शिन्याम्) composed by the illustrious Ācārya Abhinavagupta (श्रीमदाचार्याभिनवगुप्तविरचितायाम्). (२)"
+          "en": "Thus ends the Second Āhnika entitled “Exposition of the Prima Facie View” (पूर्वपक्षविवृतिर्नाम द्वितीयमाह्निकम्) in the Jñānādhikāra (ज्ञानाधिकारे) of the Pratyabhijñāsūtravimarśinī (प्रत्यभिज्ञासूत्रविमर्शिन्याम्) composed by the illustrious Ācārya Abhinavagupta (श्रीमदाचार्याभिनवगुप्तविरचितायाम्). (२)",
+          "hi": "इस प्रकार श्रीमदाचार्य अभिनवगुप्त द्वारा रचित (श्रीमदाचार्याभिनवगुप्तविरचितायाम्) प्रत्यभिज्ञासूत्रविमर्शिनी के (प्रत्यभिज्ञासूत्रविमर्शिन्याम्) ज्ञानाधिकार में (ज्ञानाधिकारे) ‘पूर्वपक्षविवृति’ (पूर्वपक्षविवृतिर्नाम) नामक द्वितीय आह्निक समाप्त हुआ (द्वितीयमाह्निकम् ॥ २ ॥)।"
         }
       ],
       "bhaskari": [
@@ -1220,6 +1368,7 @@
     }
   ],
   "translationNotes": {
-    "en": "Faithful sentence-by-sentence English translation of the kārikās, avataraṇikās, and Vimarśinī of Jñānādhikāra 2nd Āhnika (1.2), with equivalent Sanskrit terms in parentheses."
+    "en": "Faithful sentence-by-sentence English translation of the kārikās, avataraṇikās, and Vimarśinī of Jñānādhikāra 2nd Āhnika (1.2), with equivalent Sanskrit terms in parentheses.",
+    "hi": "ज्ञानाधिकार के द्वितीय आह्निक (१.२) की कारिकाओं, अवतरणिकाओं और विमर्शिनी का कोष्ठकों में मूल संस्कृत पदों सहित वाक्य-दर-वाक्य प्रामाणिक हिन्दी अनुवाद।"
   }
 }

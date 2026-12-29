@@ -1499,11 +1499,69 @@ mark.current {
   margin: 18px 0;
 }
 
+.tp-tr-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.tp-tr-header .tp-section-label {
+  margin-bottom: 0;
+}
+
+.tp-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  padding: 2px;
+  gap: 2px;
+}
+
+.tp-lang-switch[hidden] {
+  display: none;
+}
+
+.tp-lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-muted);
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 500;
+  padding: 2px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.tp-lang-btn[data-tr-lang="hi"] {
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+}
+
+.tp-lang-btn.active {
+  background: var(--bg-elev);
+  color: var(--accent);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
 .tp-english {
   font-family: var(--font-latin), var(--font-body);
   font-size: 1.02rem;
   line-height: 1.78;
   color: var(--ink);
+}
+
+.tp-english.lang-hi {
+  font-family: var(--font-body);
+  font-size: 1.04rem;
+  line-height: 1.88;
+  -webkit-text-stroke: var(--dev-stroke) currentColor;
+  paint-order: stroke fill;
 }
 
 .tp-sa-gloss {
