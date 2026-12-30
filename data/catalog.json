@@ -141,6 +141,49 @@
               "status": "published"
             }
           ]
+        },
+        {
+          "id": "agamadhikara",
+          "number": "३",
+          "title": "आगमाधिकारः",
+          "titleIast": "Āgamādhikāra",
+          "ahnikas": [
+            {
+              "id": "3-1",
+              "number": "१",
+              "title": "प्रथमाह्निकम् (तत्त्वनिरूपणम्)",
+              "titleIast": "Prathamam Āhnikam",
+              "karikaCount": 11,
+              "dataFile": "data/ipk-vimarsini/3-1.json",
+              "status": "published"
+            },
+            {
+              "id": "3-2",
+              "number": "२",
+              "title": "द्वितीयाह्निकम् (प्रमातृतत्त्वम्)",
+              "titleIast": "Dvitīyam Āhnikam",
+              "karikaCount": 20,
+              "dataFile": "data/ipk-vimarsini/3-2.json",
+              "status": "published"
+            }
+          ]
+        },
+        {
+          "id": "tattvasangrahadhikara",
+          "number": "४",
+          "title": "तत्त्वसङ्ग्रहाधिकारः",
+          "titleIast": "Tattvasaṃgrahādhikāra",
+          "ahnikas": [
+            {
+              "id": "4-1",
+              "number": "१",
+              "title": "प्रथमाह्निकम् (तत्त्वसङ्ग्रहः)",
+              "titleIast": "Prathamam Āhnikam",
+              "karikaCount": 18,
+              "dataFile": "data/ipk-vimarsini/4-1.json",
+              "status": "published"
+            }
+          ]
         }
       ]
     }
