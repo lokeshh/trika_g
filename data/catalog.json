@@ -186,6 +186,117 @@
           ]
         }
       ]
+    },
+    {
+      "id": "spanda-pradipika",
+      "title": "स्पन्दप्रदीपिका",
+      "titleIast": "Spandapradīpikā",
+      "subtitle": "भगवदुत्पलाचार्यकृता",
+      "authors": {
+        "mula": "श्रीवसुगुप्तः / श्रीभट्टकल्लटः",
+        "commentary": "भगवदुत्पलाचार्यः (प्रदीपिका)"
+      },
+      "layers": {
+        "mulaLabel": "कारिका",
+        "commentaryLabel": "प्रदीपिका"
+      },
+      "adhikaras": [
+        {
+          "id": "nisyandas",
+          "number": "१–३",
+          "title": "निष्यन्दाः",
+          "titleIast": "Niṣyandāḥ",
+          "ahnikas": [
+            {
+              "id": "1",
+              "number": "१",
+              "title": "प्रथमः निष्यन्दः (स्वरूपस्पन्दः)",
+              "titleIast": "Prathamo Niṣyandaḥ",
+              "karikaCount": 25,
+              "dataFile": "data/spanda-pradipika/1.json",
+              "status": "published"
+            },
+            {
+              "id": "2",
+              "number": "२",
+              "title": "द्वितीयः निष्यन्दः (सहजविद्योदयः)",
+              "titleIast": "Dvitīyo Niṣyandaḥ",
+              "karikaCount": 7,
+              "dataFile": "data/spanda-pradipika/2.json",
+              "status": "published"
+            },
+            {
+              "id": "3",
+              "number": "३",
+              "title": "तृतीयः निष्यन्दः (विभूतिस्पन्दः)",
+              "titleIast": "Tṛtīyo Niṣyandaḥ",
+              "karikaCount": 21,
+              "dataFile": "data/spanda-pradipika/3.json",
+              "status": "published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spanda-nirnaya",
+      "title": "स्पन्दनिर्णयः",
+      "titleIast": "Spandanirṇayaḥ",
+      "subtitle": "श्रीक्षेमराजकृतः",
+      "authors": {
+        "mula": "श्रीवसुगुप्तः / श्रीभट्टकल्लटः",
+        "commentary": "श्रीक्षेमराजः (निर्णयः)"
+      },
+      "layers": {
+        "mulaLabel": "कारिका",
+        "commentaryLabel": "निर्णयः"
+      },
+      "adhikaras": [
+        {
+          "id": "nisyandas",
+          "number": "१–४",
+          "title": "निष्यन्दाः",
+          "titleIast": "Niṣyandāḥ",
+          "ahnikas": [
+            {
+              "id": "1",
+              "number": "१",
+              "title": "प्रथमः निष्यन्दः (स्वरूपस्पन्दः)",
+              "titleIast": "Prathamo Niḥṣyandaḥ",
+              "karikaCount": 25,
+              "dataFile": "data/spanda-nirnaya/1.json",
+              "status": "published"
+            },
+            {
+              "id": "2",
+              "number": "२",
+              "title": "द्वितीयः निष्यन्दः (सहजविद्योदयः)",
+              "titleIast": "Dvitīyo Niḥṣyandaḥ",
+              "karikaCount": 7,
+              "dataFile": "data/spanda-nirnaya/2.json",
+              "status": "published"
+            },
+            {
+              "id": "3",
+              "number": "३",
+              "title": "तृतीयः निष्यन्दः (विभूतिस्पन्दः)",
+              "titleIast": "Tṛtīyo Niḥṣyandaḥ",
+              "karikaCount": 19,
+              "dataFile": "data/spanda-nirnaya/3.json",
+              "status": "published"
+            },
+            {
+              "id": "4",
+              "number": "४",
+              "title": "चतुर्थः निष्यन्दः (उपसंहारः)",
+              "titleIast": "Caturtho Niṣyandaḥ",
+              "karikaCount": 2,
+              "dataFile": "data/spanda-nirnaya/4.json",
+              "status": "published"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

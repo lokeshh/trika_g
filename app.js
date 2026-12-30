@@ -510,39 +510,89 @@ function setActiveNavSection(sectionId) {
 function renderCatalog() {
   if (!state.catalog) return;
   els.siteTitle.textContent = state.catalog.siteTitle || 'त्रिकग्रन्थावली';
-  els.catalogTree.innerHTML = state.catalog.granthas
-    .map((g) => {
-      const adhikarasHtml = g.adhikaras
-        .map((ad) => {
-          const ahnikasHtml = ad.ahnikas
-            .map((ah) => {
-              const isActive = ah.dataFile === state.activeDataFile;
-              return `
-                <button type="button" class="catalog-ahnika-btn ${isActive ? 'active' : ''}" data-file="${escapeHtml(ah.dataFile)}">
-                  <span>${escapeHtml(ah.title)}</span>
-                </button>
-              `;
-            })
-            .join('');
+  const granthas = state.catalog.granthas || [];
+  if (!granthas.length) {
+    els.catalogTree.innerHTML = '';
+    return;
+  }
+
+  let activeGrantha = granthas[0];
+  for (const g of granthas) {
+    const matches = (g.adhikaras || []).some((ad) =>
+      (ad.ahnikas || []).some((ah) => ah.dataFile === state.activeDataFile)
+    );
+    if (matches) {
+      activeGrantha = g;
+      break;
+    }
+  }
+
+  const optionsHtml = granthas
+    .map((g) => `<option value="${escapeHtml(g.id)}" ${g.id === activeGrantha.id ? 'selected' : ''}>${escapeHtml(g.title)}</option>`)
+    .join('');
+
+  const pickerHtml = granthas.length > 1
+    ? `
+      <div class="catalog-grantha-picker">
+        <div class="catalog-select-wrap">
+          <div class="catalog-select-display" aria-hidden="true">
+            <span class="catalog-select-text">${escapeHtml(activeGrantha.title)}</span>
+            <svg class="catalog-select-chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </div>
+          <select id="granthaSelect" class="catalog-grantha-select" aria-label="Select grantha">
+            ${optionsHtml}
+          </select>
+        </div>
+        ${activeGrantha.subtitle ? `<span class="catalog-grantha-sub">${escapeHtml(activeGrantha.subtitle)}</span>` : ''}
+      </div>
+    `
+    : `
+      <div class="catalog-grantha-title">
+        ${escapeHtml(activeGrantha.title)}
+        ${activeGrantha.subtitle ? `<span class="catalog-grantha-sub">${escapeHtml(activeGrantha.subtitle)}</span>` : ''}
+      </div>
+    `;
+
+  const adhikarasHtml = (activeGrantha.adhikaras || [])
+    .map((ad) => {
+      const ahnikasHtml = (ad.ahnikas || [])
+        .map((ah) => {
+          const isActive = ah.dataFile === state.activeDataFile;
           return `
-            <div class="catalog-adhikara">
-              <div class="catalog-adhikara-title">${escapeHtml(ad.title)} (${escapeHtml(ad.number)})</div>
-              ${ahnikasHtml}
-            </div>
+            <button type="button" class="catalog-ahnika-btn ${isActive ? 'active' : ''}" data-file="${escapeHtml(ah.dataFile)}">
+              <span>${escapeHtml(ah.title)}</span>
+            </button>
           `;
         })
         .join('');
       return `
-        <div class="catalog-grantha">
-          <div class="catalog-grantha-title">
-            ${escapeHtml(g.title)}
-            <span class="catalog-grantha-sub">${escapeHtml(g.subtitle || '')}</span>
-          </div>
-          ${adhikarasHtml}
+        <div class="catalog-adhikara">
+          <div class="catalog-adhikara-title">${escapeHtml(ad.title)} (${escapeHtml(ad.number)})</div>
+          ${ahnikasHtml}
         </div>
       `;
     })
     .join('');
+
+  els.catalogTree.innerHTML = `
+    <div class="catalog-grantha">
+      ${pickerHtml}
+      ${adhikarasHtml}
+    </div>
+  `;
+
+  const granthaSelect = els.catalogTree.querySelector('#granthaSelect');
+  if (granthaSelect) {
+    granthaSelect.addEventListener('change', () => {
+      const chosen = granthas.find((g) => g.id === granthaSelect.value);
+      const firstFile = chosen?.adhikaras?.[0]?.ahnikas?.[0]?.dataFile;
+      if (firstFile && firstFile !== state.activeDataFile) {
+        loadChapter(firstFile, { push: true });
+      }
+    });
+  }
 
   els.catalogTree.querySelectorAll('.catalog-ahnika-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -599,9 +649,25 @@ function renderChapter(data) {
   document.title = `${data.granthaTitle} — ${data.ahnikaTitle}`;
   els.topbarBreadcrumb.textContent = `${data.granthaTitle} · ${data.adhikaraTitle} ${data.ahnikaNumber}`;
 
+  const comLabel = data.layers?.commentaryLabel || 'विमर्शिनी';
+  const comIcon = data.layers?.commentaryIcon || 'वि';
+  const comSubtitle = data.layers?.commentarySubtitle || 'श्रीमदाचार्याभिनवगुप्तकृता';
+  const comCollapseLabel = data.layers?.commentaryCollapseLabel || 'विमर्शिनीं बंद करें';
+  const subLabel = data.layers?.subcommentaryLabel !== undefined
+    ? data.layers.subcommentaryLabel
+    : (data.authors?.tika ? 'भास्करीटीका' : null);
+
   const heroHintText = hasTranslations
-    ? 'सर्वाः कारिकाः दृश्यन्ते · किसी कारिका या विमर्शिनी वाक्य पर क्लिक कर आङ्ग्लानुवादः दाहिनी ओर देखें'
-    : 'सर्वाः कारिकाः दृश्यन्ते · अवतरणिका-विमर्शिनी-भास्करीटीकाः पट्टिकानुदनेन उद्घाटयन्तु';
+    ? `सर्वाः कारिकाः दृश्यन्ते · किसी कारिका या ${comLabel} वाक्य पर क्लिक कर आङ्ग्लानुवादः दाहिनी ओर देखें`
+    : (subLabel
+        ? `सर्वाः कारिकाः दृश्यन्ते · अवतरणिका-${comLabel}-${subLabel}ः पट्टिकानुदनेन उद्घाटयन्तु`
+        : `सर्वाः कारिकाः दृश्यन्ते · ${comLabel} पट्टिकानुदनेन उद्घाटयन्तु`);
+
+  const heroAuthorsHtml = [
+    data.authors?.mula ? `<span class="hero-author-item">मूलम् — <strong>${escapeHtml(data.authors.mula)}</strong></span>` : '',
+    data.authors?.vimarsini ? `<span class="hero-author-item">${escapeHtml(comLabel)} — <strong>${escapeHtml(data.authors.vimarsini)}</strong></span>` : '',
+    subLabel && data.authors?.tika ? `<span class="hero-author-item">${escapeHtml(subLabel)} — <strong>${escapeHtml(data.authors.tika)}</strong></span>` : '',
+  ].filter(Boolean).join('\n        ');
 
   const heroHtml = `
     <header class="chapter-hero">
@@ -610,9 +676,7 @@ function renderChapter(data) {
       <p class="hero-adhikara">${escapeHtml(data.adhikaraTitle)}</p>
       <p class="hero-ahnika">${escapeHtml(data.ahnikaTitle)}</p>
       <div class="hero-authors">
-        <span class="hero-author-item">मूलम् — <strong>${escapeHtml(data.authors.mula)}</strong></span>
-        <span class="hero-author-item">विमर्शिनी — <strong>${escapeHtml(data.authors.vimarsini)}</strong></span>
-        <span class="hero-author-item">भास्करीटीका — <strong>${escapeHtml(data.authors.tika)}</strong></span>
+        ${heroAuthorsHtml}
       </div>
       <div class="hero-hint">
         <span>${heroHintText}</span>
@@ -623,13 +687,15 @@ function renderChapter(data) {
   const cardsHtml = data.sections
     .map((sec) => {
       const hasAvataranika = sec.avataranika && sec.avataranika.length > 0;
-      const avTikaHtml = renderTikaDrawer({
-        key: `av-tika-${sec.id}`,
-        title: 'भास्करी — अवतरणिकाटीका',
-        blocks: sec.avataranikaTika,
-        editHtml: renderEditLink(sec.id, 'avataranikaTika', `${sec.number} अवतरणिकाटीका`),
-        isSubBar: true,
-      });
+      const avTikaHtml = subLabel
+        ? renderTikaDrawer({
+            key: `av-tika-${sec.id}`,
+            title: `${subLabel} — अवतरणिकाटीका`,
+            blocks: sec.avataranikaTika,
+            editHtml: renderEditLink(sec.id, 'avataranikaTika', `${sec.number} अवतरणिकाटीका`),
+            isSubBar: true,
+          })
+        : '';
 
       const avTrCtx = hasAvataranika
         ? {
@@ -647,7 +713,7 @@ function renderChapter(data) {
             key: `av-${sec.id}`,
             layer: 'vimarsini',
             title: 'अवतरणिका',
-            subtitle: 'विमर्शिनी · कारिकापूर्वपीठिका',
+            subtitle: `${comLabel} · कारिकापूर्वपीठिका`,
             iconChar: 'अ',
             collapseLabel: 'अवतरणिकां बंद करें',
             bodyHtml: renderBlocks(sec.avataranika, false, avTrCtx),
@@ -694,19 +760,21 @@ function renderChapter(data) {
       const hasVimarsini = sec.vimarsini && sec.vimarsini.length > 0;
       const vimCount = hasVimarsini ? sec.vimarsini.filter((b) => b.type !== 'subheading').length : 0;
       const vimIsLong = hasVimarsini && sec.vimarsini.reduce((n, b) => n + blockTextLength(b), 0) > 1500;
-      const vimTitle = sec.kind === 'mangala' ? 'विमर्शिनी — मङ्गलश्लोकाः' : 'विमर्शिनी';
-      const bhaskariHtml = renderTikaDrawer({
-        key: `tika-${sec.id}`,
-        title: 'भास्करीटीका',
-        blocks: sec.bhaskari,
-        editHtml: renderEditLink(sec.id, 'bhaskari', `${sec.number} भास्करीटीका`),
-        isSubBar: hasVimarsini,
-      });
+      const vimTitle = sec.kind === 'mangala' ? `${comLabel} — मङ्गलश्लोकाः` : comLabel;
+      const bhaskariHtml = subLabel
+        ? renderTikaDrawer({
+            key: `tika-${sec.id}`,
+            title: subLabel,
+            blocks: sec.bhaskari,
+            editHtml: renderEditLink(sec.id, 'bhaskari', `${sec.number} ${subLabel}`),
+            isSubBar: hasVimarsini,
+          })
+        : '';
 
       const vimTrCtx = hasVimarsini
         ? {
             layer: 'vimarsini',
-            layerLabel: 'विमर्शिनी',
+            layerLabel: comLabel,
             sectionId: sec.id,
             sectionNumber: sec.number,
             drawerKeys: [`vim-${sec.id}`],
@@ -719,12 +787,12 @@ function renderChapter(data) {
             key: `vim-${sec.id}`,
             layer: 'vimarsini',
             title: vimTitle,
-            subtitle: `श्रीमदाचार्याभिनवगुप्तकृता · ${toDevanagariDigits(vimCount)} खण्डाः`,
-            iconChar: 'वि',
-            collapseLabel: 'विमर्शिनीं बंद करें',
+            subtitle: `${comSubtitle} · ${toDevanagariDigits(vimCount)} खण्डाः`,
+            iconChar: comIcon,
+            collapseLabel: comCollapseLabel,
             bodyHtml: renderBlocks(sec.vimarsini, false, vimTrCtx),
             extraHtml: bhaskariHtml,
-            editHtml: renderEditLink(sec.id, 'vimarsini', `${sec.number} विमर्शिनी`),
+            editHtml: renderEditLink(sec.id, 'vimarsini', `${sec.number} ${comLabel}`),
             showBottomClose: vimIsLong,
           })
         : bhaskariHtml;

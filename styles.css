@@ -147,6 +147,7 @@ body {
 .card-title,
 .tika-bar-title,
 .catalog-grantha-title,
+.catalog-select-text,
 .catalog-adhikara-title,
 .karika-verse,
 .commentary-prose,
@@ -229,7 +230,7 @@ mark.current {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  line-height: 1.2;
+  line-height: 1.45;
 }
 
 .brand-title {
@@ -239,6 +240,7 @@ mark.current {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  padding-block: 2px;
 }
 
 .brand-sub {
@@ -247,6 +249,7 @@ mark.current {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  padding-block: 1px;
 }
 
 .topbar-actions {
@@ -459,12 +462,77 @@ mark.current {
   margin-bottom: 10px;
 }
 
+.catalog-grantha-picker {
+  padding: 2px 4px 8px;
+}
+
+.catalog-select-wrap {
+  position: relative;
+}
+
+.catalog-select-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  line-height: 1.65;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.catalog-select-text {
+  min-width: 0;
+  padding-block: 2px;
+}
+
+.catalog-grantha-select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.catalog-grantha-select option {
+  background: var(--bg-elev);
+  color: var(--ink);
+}
+
+.catalog-select-wrap:hover .catalog-select-display {
+  border-color: var(--accent);
+}
+
+.catalog-select-wrap:focus-within .catalog-select-display {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.catalog-select-chevron {
+  flex-shrink: 0;
+  pointer-events: none;
+  color: var(--ink-muted);
+}
+
+.catalog-grantha-picker .catalog-grantha-sub {
+  margin-top: 6px;
+  padding-left: 4px;
+}
+
 .catalog-grantha-title {
   padding: 6px 8px;
   font-family: var(--font-display);
   font-size: 0.95rem;
   color: var(--ink);
-  line-height: 1.35;
+  line-height: 1.6;
 }
 
 .catalog-grantha-sub {
@@ -486,6 +554,7 @@ mark.current {
   font-size: 0.8rem;
   color: var(--ink-secondary);
   font-weight: 600;
+  line-height: 1.6;
 }
 
 .catalog-ahnika-btn {
@@ -493,7 +562,7 @@ mark.current {
   flex-direction: column;
   width: 100%;
   text-align: left;
-  padding: 7px 10px;
+  padding: 8px 10px;
   margin-top: 2px;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
@@ -501,6 +570,7 @@ mark.current {
   color: var(--ink-secondary);
   font-family: var(--font-body);
   font-size: 0.85rem;
+  line-height: 1.6;
   cursor: pointer;
   transition: all var(--transition);
 }
@@ -540,7 +610,7 @@ mark.current {
   text-decoration: none;
   color: var(--ink-secondary);
   font-size: 0.84rem;
-  line-height: 1.4;
+  line-height: 1.65;
   border-left: 2px solid transparent;
   transition: all var(--transition);
 }
@@ -568,6 +638,7 @@ mark.current {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+  padding-block: 3px;
 }
 
 /* Main Reader Surface */
@@ -628,7 +699,7 @@ mark.current {
   font-family: var(--font-display);
   font-weight: 400;
   font-size: clamp(1.85rem, 3.6vw, 2.5rem);
-  line-height: 1.3;
+  line-height: 1.5;
   margin: 0 0 8px;
   color: var(--ink);
 }
@@ -743,7 +814,7 @@ mark.current {
   font-size: 1.05rem;
   font-weight: 400;
   color: var(--ink);
-  line-height: 1.3;
+  line-height: 1.5;
 }
 
 .card-subtitle {
@@ -854,6 +925,8 @@ mark.current {
   white-space: pre-line;
   margin: 0 auto;
   max-width: 54ch;
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
 }
 
 .karika-verse + .karika-verse {
@@ -920,6 +993,8 @@ mark.current {
   margin: 0 0 1em;
   text-align: justify;
   text-justify: inter-word;
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
   hyphens: none;
 }
 
@@ -951,6 +1026,8 @@ mark.current {
   font-family: var(--font-display);
   font-size: calc(var(--reader-font-size) * 1.03);
   line-height: 1.82;
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
   color: var(--ink);
   white-space: pre-line;
 }
@@ -1087,7 +1164,7 @@ mark.current {
   font-family: var(--font-display);
   font-size: 1.04rem;
   color: var(--ink);
-  line-height: 1.3;
+  line-height: 1.5;
 }
 
 .tika-bar-meta {
@@ -1175,11 +1252,13 @@ mark.current {
 
 .tika-panel-inner {
   overflow: hidden;
+  min-width: 0;
 }
 
 .tika-content {
   padding: 24px 30px 20px;
   border-left: 4px solid var(--accent-border);
+  min-width: 0;
 }
 
 .tika-collapse-footer {
