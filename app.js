@@ -644,7 +644,6 @@ function renderChapter(data) {
     state.translationItems.push({ ...item, idx });
     return idx;
   };
-  const hasTranslations = data.sections.some(sectionHasTranslations);
 
   document.title = `${data.granthaTitle} — ${data.ahnikaTitle}`;
   els.topbarBreadcrumb.textContent = `${data.granthaTitle} · ${data.adhikaraTitle} ${data.ahnikaNumber}`;
@@ -657,13 +656,6 @@ function renderChapter(data) {
   const subLabel = data.layers?.subcommentaryLabel !== undefined
     ? data.layers.subcommentaryLabel
     : (data.authors?.tika ? 'भास्करीटीका' : null);
-
-  const mulaPlural = mulaLabel === 'सूत्रम्' ? 'सूत्राणि' : 'कारिकाः';
-  const heroHintText = hasTranslations
-    ? `सर्वाः कारिकाः दृश्यन्ते · किसी कारिका या ${comLabel} वाक्य पर क्लिक कर आङ्ग्लानुवादः दाहिनी ओर देखें`
-    : (subLabel
-        ? `${mulaLabel === 'सूत्रम्' ? 'सर्वाणि' : 'सर्वाः'} ${mulaPlural} दृश्यन्ते · अवतरणिका-${comLabel}-${subLabel}ः पट्टिकानुदनेन उद्घाटयन्तु`
-        : `${mulaLabel === 'सूत्रम्' ? 'सर्वाणि' : 'सर्वाः'} ${mulaPlural} दृश्यन्ते · ${comLabel} पट्टिकानुदनेन उद्घाटयन्तु`);
 
   const heroAuthorsHtml = [
     data.authors?.mula ? `<span class="hero-author-item">मूलम् — <strong>${escapeHtml(data.authors.mula)}</strong></span>` : '',
@@ -684,9 +676,6 @@ function renderChapter(data) {
       <p class="hero-ahnika">${escapeHtml(data.ahnikaTitle)}</p>
       <div class="hero-authors">
         ${heroAuthorsHtml}
-      </div>
-      <div class="hero-hint">
-        <span>${heroHintText}</span>
       </div>
     </header>
   `;
