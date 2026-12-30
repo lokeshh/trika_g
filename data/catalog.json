@@ -297,6 +297,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "shivasutra-vimarsini",
+      "title": "शिवसूत्रविमर्शिनी",
+      "titleIast": "Śivasūtravimarśinī",
+      "subtitle": "श्रीक्षेमराजकृता",
+      "authors": {
+        "mula": "श्रीवसुगुप्तः",
+        "commentary": "श्रीक्षेमराजः (विमर्शिनी)"
+      },
+      "layers": {
+        "mulaLabel": "सूत्रम्",
+        "commentaryLabel": "विमर्शिनी"
+      },
+      "adhikaras": [
+        {
+          "id": "unmesas",
+          "number": "१–३",
+          "title": "उन्मेषाः",
+          "titleIast": "Unmeṣāḥ",
+          "ahnikas": [
+            {
+              "id": "1",
+              "number": "१",
+              "title": "प्रथम उन्मेषः (शांभवोपायः)",
+              "titleIast": "Prathama Unmeṣaḥ",
+              "karikaCount": 22,
+              "dataFile": "data/shivasutra-vimarsini/1.json",
+              "status": "published"
+            },
+            {
+              "id": "2",
+              "number": "२",
+              "title": "द्वितीय उन्मेषः (शाक्तोपायः)",
+              "titleIast": "Dvitīya Unmeṣaḥ",
+              "karikaCount": 10,
+              "dataFile": "data/shivasutra-vimarsini/2.json",
+              "status": "published"
+            },
+            {
+              "id": "3",
+              "number": "३",
+              "title": "तृतीय उन्मेषः (आणवोपायः)",
+              "titleIast": "Tṛtīya Unmeṣaḥ",
+              "karikaCount": 45,
+              "dataFile": "data/shivasutra-vimarsini/3.json",
+              "status": "published"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -649,6 +649,7 @@ function renderChapter(data) {
   document.title = `${data.granthaTitle} — ${data.ahnikaTitle}`;
   els.topbarBreadcrumb.textContent = `${data.granthaTitle} · ${data.adhikaraTitle} ${data.ahnikaNumber}`;
 
+  const mulaLabel = data.layers?.mulaLabel || 'कारिका';
   const comLabel = data.layers?.commentaryLabel || 'विमर्शिनी';
   const comIcon = data.layers?.commentaryIcon || 'वि';
   const comSubtitle = data.layers?.commentarySubtitle || 'श्रीमदाचार्याभिनवगुप्तकृता';
@@ -657,11 +658,12 @@ function renderChapter(data) {
     ? data.layers.subcommentaryLabel
     : (data.authors?.tika ? 'भास्करीटीका' : null);
 
+  const mulaPlural = mulaLabel === 'सूत्रम्' ? 'सूत्राणि' : 'कारिकाः';
   const heroHintText = hasTranslations
     ? `सर्वाः कारिकाः दृश्यन्ते · किसी कारिका या ${comLabel} वाक्य पर क्लिक कर आङ्ग्लानुवादः दाहिनी ओर देखें`
     : (subLabel
-        ? `सर्वाः कारिकाः दृश्यन्ते · अवतरणिका-${comLabel}-${subLabel}ः पट्टिकानुदनेन उद्घाटयन्तु`
-        : `सर्वाः कारिकाः दृश्यन्ते · ${comLabel} पट्टिकानुदनेन उद्घाटयन्तु`);
+        ? `${mulaLabel === 'सूत्रम्' ? 'सर्वाणि' : 'सर्वाः'} ${mulaPlural} दृश्यन्ते · अवतरणिका-${comLabel}-${subLabel}ः पट्टिकानुदनेन उद्घाटयन्तु`
+        : `${mulaLabel === 'सूत्रम्' ? 'सर्वाणि' : 'सर्वाः'} ${mulaPlural} दृश्यन्ते · ${comLabel} पट्टिकानुदनेन उद्घाटयन्तु`);
 
   const heroAuthorsHtml = [
     data.authors?.mula ? `<span class="hero-author-item">मूलम् — <strong>${escapeHtml(data.authors.mula)}</strong></span>` : '',
@@ -669,11 +671,16 @@ function renderChapter(data) {
     subLabel && data.authors?.tika ? `<span class="hero-author-item">${escapeHtml(subLabel)} — <strong>${escapeHtml(data.authors.tika)}</strong></span>` : '',
   ].filter(Boolean).join('\n        ');
 
+  const normSa = (s) => (s || '').replace(/[:ः\s]/g, '');
+  const showAdhikara = Boolean(
+    data.adhikaraTitle && !normSa(data.ahnikaTitle).includes(normSa(data.adhikaraTitle))
+  );
+
   const heroHtml = `
     <header class="chapter-hero">
       <div class="hero-ornament">ॐ नमः संविद्वपुषे शिवाय</div>
       <h1 class="hero-title">${escapeHtml(data.granthaTitle)}</h1>
-      <p class="hero-adhikara">${escapeHtml(data.adhikaraTitle)}</p>
+      ${showAdhikara ? `<p class="hero-adhikara">${escapeHtml(data.adhikaraTitle)}</p>` : ''}
       <p class="hero-ahnika">${escapeHtml(data.ahnikaTitle)}</p>
       <div class="hero-authors">
         ${heroAuthorsHtml}
@@ -729,8 +736,8 @@ function renderChapter(data) {
         ? `
           <div class="karika-block">
             <div class="karika-label-row">
-              <div class="layer-label">कारिका</div>
-              ${renderEditLink(sec.id, 'verses', `${sec.number} कारिका`)}
+              <div class="layer-label">${escapeHtml(mulaLabel)}</div>
+              ${renderEditLink(sec.id, 'verses', `${sec.number} ${mulaLabel}`)}
             </div>
             ${sec.verses
               .map((v, vIdx) => {
@@ -740,7 +747,7 @@ function renderChapter(data) {
                 if (en !== undefined || hi !== undefined) {
                   const idx = registerTr({
                     layer: 'karika',
-                    layerLabel: 'कारिका',
+                    layerLabel: mulaLabel,
                     ref: sec.verses.length > 1 ? `${sec.number} · श्लोकः ${toDevanagariDigits(vIdx + 1)}` : sec.number,
                     sa,
                     en,
